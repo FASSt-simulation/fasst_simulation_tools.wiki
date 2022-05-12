@@ -83,6 +83,12 @@ docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:
 -v $host_output_dir:/output $container /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_ad_spinup && ./case.submit'
 ```
 
+If the run begins properly you should see output similar to below in your terminal shell
+
+![Screen Shot 2022-05-12 at 3 44 40 PM](https://user-images.githubusercontent.com/3067369/168155991-fbbe09a8-3234-4435-a343-708024e3d107.png)
+
+
+
 _**Run final spin-up case**_
 ```
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
