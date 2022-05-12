@@ -52,6 +52,7 @@ export repo=/Users/sserbin/Data/GitHub/fasst_simulation_tools
 
 Also define your run settings below. Then past the command into your terminal to setup a case
 
+_**Create AD spin-up case**_
 ```
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
 -v $repo:/scripts -v $host_output_dir:/output $container /scripts/./1x1pt_US-Brw_elm_ad_spinup_cpl_bypass.sh --case_root=/output \
@@ -59,19 +60,31 @@ docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:
 --output_freq=FAST --compset=ICB1850CNPRDCTCBC --rmachine=docker
 ```
 
-This will be a AD spinup case starting on 0001-01-01, running for 250 years, and providing a restart file every 5 years.
+This will be an AD spinup case starting on 0001-01-01, running for 250 years, and providing a restart file every 5 years.
+The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
+
+_**Create final spin-up case**_
+```
+docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
+-v $repo:/scripts -v $host_output_dir:/output $container /scripts/./1x1pt_US-Brw_elm_final_spinup_cpl_bypass.sh \
+--case_root=/output --site_name=1x1pt_US-Brw --start_year='0001-01-01' --num_years=250 --num_rest_years=5 \
+--run_ref_date=0251-01-01 --output_vars=/scripts/output_vars_2.txt --output_freq=FAST \
+--compset=ICB1850CNPRDCTCBC --rmachine=docker
+```
+
+This will be an final spinup case starting on 0001-01-01, running for 250 years, and providing a restart file every 5 years. In this case the run will restart from year 251 from the AD spinup run using the "--run_ref_date=0251-01-01" flag
 The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 
 **6)** Run the test case example.
 
-Replace 1x1pt_US-Brw.ELM.I1850CNPRDCTCBC.1648738374 with the folder name created in step 5 <br>
-
-Then past the command below into your terminal to start the run <br>
-
-Run the AD spinup case
+_**Run the AD spinup case**_
 ```
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
 -v $host_output_dir:/output $container /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_ad_spinup && ./case.submit'
 ```
 
-
+_**Run final spin-up case**_
+```
+docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
+-v $host_output_dir:/output $container /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_final_spinup && ./case.submit'
+```
