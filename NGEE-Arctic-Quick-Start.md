@@ -60,14 +60,7 @@ docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:
 ```
 
 This will be a AD spinup case starting on 0001-01-01, running for 250 years, and providing a restart file every 5 years.
-The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compsent 
-
-Run the AD spinup case
-```
-docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v /Users/sserbin/Data/single_point_cesm_input_datasets:/inputdata \
--v ~/scratch/elm_testruns:/output fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest \
-/bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_ad_spinup && ./case.submit'
-```
+The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 
 **6)** Run the test case example.
 
@@ -75,7 +68,10 @@ Replace 1x1pt_US-Brw.ELM.I1850CNPRDCTCBC.1648738374 with the folder name created
 
 Then past the command below into your terminal to start the run <br>
 
+Run the AD spinup case
 ```
-docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v /Users/sserbin/Data/single_point_cesm_input_datasets:/inputdata \
--v ~/scratch/ctsm_fates:/output test_ngee_elm /bin/sh -c 'cd /output/1x1pt_US-Brw.ELM.I1850CNPRDCTCBC.1648738374/ && ./case.submit'
+docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
+-v $host_output_dir:/output $container /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_ad_spinup && ./case.submit'
 ```
+
+
