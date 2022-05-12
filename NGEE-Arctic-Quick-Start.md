@@ -55,9 +55,11 @@ Also define your run settings below. Then past the command into your terminal to
 _**Create AD spin-up case**_
 ```
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
--v $repo:/scripts -v $host_output_dir:/output $container /scripts/./1x1pt_US-Brw_elm_ad_spinup_cpl_bypass.sh --case_root=/output \
---site_name=1x1pt_US-Brw --start_year='0001-01-01' --num_years=250 --num_rest_years=5 --output_vars=/scripts/output_vars_2.txt \
---output_freq=FAST --compset=ICB1850CNPRDCTCBC --rmachine=docker
+-v $repo:/scripts -v $host_output_dir:/output $container \
+/scripts/./1x1pt_US-Brw_elm_ad_spinup_cpl_bypass.sh --case_root=/output \
+--site_name=1x1pt_US-Brw --start_year='0001-01-01' --num_years=250 --num_rest_years=5 \
+--output_vars=/scripts/output_vars_2.txt --output_freq=FAST --compset=ICB1850CNPRDCTCBC \
+--rmachine=docker
 ```
 
 This will be an AD spinup case starting on 0001-01-01, running for 250 years, and providing a restart file every 5 years.
@@ -66,10 +68,11 @@ The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 _**Create final spin-up case**_
 ```
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
--v $repo:/scripts -v $host_output_dir:/output $container /scripts/./1x1pt_US-Brw_elm_final_spinup_cpl_bypass.sh \
---case_root=/output --site_name=1x1pt_US-Brw --start_year='0001-01-01' --num_years=250 --num_rest_years=5 \
---run_ref_date=0251-01-01 --output_vars=/scripts/output_vars_2.txt --output_freq=FAST \
---compset=ICB1850CNPRDCTCBC --rmachine=docker
+-v $repo:/scripts -v $host_output_dir:/output $container \
+/scripts/./1x1pt_US-Brw_elm_final_spinup_cpl_bypass.sh --case_root=/output --site_name=1x1pt_US-Brw \
+--start_year='0001-01-01' --num_years=250 --num_rest_years=5 --run_ref_date=0251-01-01 \
+--output_vars=/scripts/output_vars_2.txt --output_freq=FAST --compset=ICB1850CNPRDCTCBC \
+--rmachine=docker
 ```
 
 This will be an final spinup case starting on 0001-01-01, running for 250 years, and providing a restart file every 5 years. In this case the run will restart from year 251 from the AD spinup run using the "--run_ref_date=0251-01-01" flag
