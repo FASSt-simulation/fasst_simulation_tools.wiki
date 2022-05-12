@@ -1,1 +1,1 @@
-## NGEE-Arctic 
+## NGEE-Arctic: US-Brw simulation example
