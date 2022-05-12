@@ -4,6 +4,10 @@ Steps to get started:
 
 1) Install the Docker Engine on your host machine: Install the Docker engine: https://www.docker.com/get-started
 
+2) Open your host machine terminal
+
+3) Pull down the latest version of the basic ELM Docker container, In your terminal run: <br>
+```docker pull fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest```
 
 2) Download cpl_bypass met driver data
 
@@ -23,4 +27,3 @@ The location of this repo code on the host machine to "map in" the scripts to th
 
 
 
-2) 
