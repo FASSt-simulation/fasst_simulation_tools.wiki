@@ -54,6 +54,11 @@ Also define your run settings below. Then past the command into your terminal to
 
 _**Create AD spin-up case**_
 ```
+export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
+export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_output_dir=~/scratch/elm_testruns
+export repo=/Users/sserbin/Data/GitHub/fasst_simulation_tools
+
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
 -v $repo:/scripts -v $host_output_dir:/output $container \
 /scripts/./1x1pt_US-Brw_elm_ad_spinup_cpl_bypass.sh --case_root=/output \
@@ -67,6 +72,11 @@ The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 
 _**Create final spin-up case**_
 ```
+export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
+export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_output_dir=~/scratch/elm_testruns
+export repo=/Users/sserbin/Data/GitHub/fasst_simulation_tools
+
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
 -v $repo:/scripts -v $host_output_dir:/output $container \
 /scripts/./1x1pt_US-Brw_elm_final_spinup_cpl_bypass.sh --case_root=/output --site_name=1x1pt_US-Brw \
@@ -82,6 +92,10 @@ The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 
 _**Run the AD spinup case**_
 ```
+export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
+export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_output_dir=~/scratch/elm_testruns
+
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
 -v $host_output_dir:/output $container \
 /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_ad_spinup && ./case.submit'
@@ -95,6 +109,10 @@ If the run begins properly you should see output similar to below in your termin
 
 _**Run final spin-up case**_
 ```
+export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
+export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_output_dir=~/scratch/elm_testruns
+
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
 -v $host_output_dir:/output $container \
 /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_final_spinup && ./case.submit'
