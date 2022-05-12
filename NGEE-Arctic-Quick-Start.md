@@ -34,6 +34,12 @@ After running the command you should see something like this in your terminal ou
 
 ![Screen Shot 2022-05-12 at 3 25 17 PM](https://user-images.githubusercontent.com/3067369/168152948-84d19e21-33e7-4d40-9f68-37ed6a46df23.png)
 
+and then eventually the internal files will be unpacked from the compressed archive file
+
+![Screen Shot 2022-05-12 at 3 28 21 PM](https://user-images.githubusercontent.com/3067369/168153425-cbd46cee-c4e1-4a40-9429-b8d393b7f1c6.png)
+
+
+
 5) Build the test case example. This example consists of a series of 3 different bash scripts that are run within the container to setup the case directory on the host side
 
 Define your localhost:docker paths. Replace: <br>
