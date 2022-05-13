@@ -19,7 +19,7 @@ with a location on your local machine to store the datasets (~1Gb)
 
 ```
 export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
-export host_location=/Users/sserbin/Data/testing
+export host_location=/Users/sserbin/Data/cesm_input_data
 export repo=/Users/sserbin/Data/GitHub/fasst_simulation_tools
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_location:/inputdata \
 -v $repo:/scripts $container scripts/met_scripts/ngeearctic/download_elm_singlesite_forcing_data.sh
