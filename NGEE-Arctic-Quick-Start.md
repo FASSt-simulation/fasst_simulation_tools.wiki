@@ -57,10 +57,10 @@ _**Create AD spin-up case**_
 export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
 export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
 export host_output_dir=~/scratch/elm_testruns
-export repo=/Users/sserbin/Data/GitHub/fasst_simulation_tools
+export scripts=/Users/sserbin/Data/GitHub/fasst_simulation_tools/elm_scripts/ngeearctic_elm_scripts
 
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
--v $repo:/scripts -v $host_output_dir:/output $container \
+-v $scripts:/scripts -v $host_output_dir:/output $container \
 /scripts/./1x1pt_US-Brw_elm_ad_spinup_cpl_bypass.sh --case_root=/output \
 --site_name=1x1pt_US-Brw --start_year='0001-01-01' --num_years=250 --num_rest_years=5 \
 --output_vars=/scripts/output_vars_2.txt --output_freq=FAST --compset=ICB1850CNPRDCTCBC \
