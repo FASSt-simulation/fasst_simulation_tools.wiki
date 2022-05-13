@@ -117,3 +117,7 @@ docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:
 -v $host_output_dir:/output $container \
 /bin/sh -c 'cd /output/1x1pt_US-Brw_ELM_ICB1850CNPRDCTCBC_final_spinup && ./case.submit'
 ```
+
+![Screen Shot 2022-05-13 at 9 09 17 AM](https://user-images.githubusercontent.com/3067369/168290392-bb068706-77a2-4621-805e-4bfa7f2e76e8.png)
+
+NOTE: you should see that the model executable being run for this case is the previously built model from the AD spin-up run
