@@ -55,7 +55,7 @@ Also define your run settings below. Then past the command into your terminal to
 _**Create AD spin-up case**_
 ```
 export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
-export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_input_data=/Users/sserbin/Data/cesm_input_data
 export host_output_dir=~/scratch/elm_testruns
 export scripts=/Users/sserbin/Data/GitHub/fasst_simulation_tools/elm_scripts/ngeearctic_elm_scripts
 
@@ -73,7 +73,7 @@ The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 _**Create final spin-up case**_
 ```
 export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
-export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_input_data=/Users/sserbin/Data/cesm_input_data
 export host_output_dir=~/scratch/elm_testruns
 export scripts=/Users/sserbin/Data/GitHub/fasst_simulation_tools/elm_scripts/ngeearctic_elm_scripts
 
@@ -93,7 +93,7 @@ The case will be built using the ICB1850CNPRDCTCBC cpl_bypass compset
 _**Run the AD spinup case**_
 ```
 export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
-export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_input_data=/Users/sserbin/Data/cesm_input_data
 export host_output_dir=~/scratch/elm_testruns
 
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
@@ -110,7 +110,7 @@ If the run begins properly you should see output similar to below in your termin
 _**Run final spin-up case**_
 ```
 export container=fasstsimulation/elm-builds:release-v1.2.0_ngeearctic-latest
-export host_input_data=/Users/sserbin/Data/single_point_cesm_input_datasets
+export host_input_data=/Users/sserbin/Data/cesm_input_data
 export host_output_dir=~/scratch/elm_testruns
 
 docker run -t -i --hostname=docker --user $(id -u):$(id -g) -v $host_input_data:/inputdata \
