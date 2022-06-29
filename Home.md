@@ -4,3 +4,8 @@ Wiki pages demonstrating how to run example ELM simulations within a Docker envi
 ## NGEE-Arctic Demos
 [KG64 Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/KG64_Demo_Quick_Start)
 A single-pixel ELM simulation example for the Kougarok Mile 64 study site
+
+<br>
+
+[KG64 Custom Run - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/KG64_Custom_Run)
+A custom single-pixel ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT directly to setup a custom KG64 run with a user-selected number of spinup years
