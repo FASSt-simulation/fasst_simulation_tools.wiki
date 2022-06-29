@@ -36,3 +36,18 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 ```
 docker run -p 8888:8888 -v elmoutput:/home/jovyan/output fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
 ```
+
+Running this command will start a Jupyter-Lap Docker environment. e.g. 
+
+![Screen Shot 2022-06-29 at 9 50 36 AM](https://user-images.githubusercontent.com/3067369/176453326-faacd81e-1c2b-4289-ab24-a0b0e792b9ed.png)
+
+To access this environment just copy and paste the "http://127.0.0.1:8888/lab?token=..." URL into your browser.  For example in this case,
+```
+http://127.0.0.1:8888/lab?token=26875ccc8cf654290e7da5c189ce257ef2f4291b2e847d92
+```
+![Screen Shot 2022-06-29 at 9 52 54 AM](https://user-images.githubusercontent.com/3067369/176453749-32fc7031-8175-45f2-ab1a-7c50f5d4f0d4.png)
+
+Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-Lab environment, e.g. 
+
+![Screen Shot 2022-06-29 at 9 53 49 AM](https://user-images.githubusercontent.com/3067369/176454076-ac158856-c052-4fbc-90c9-b3cbe31d27a8.png)
+
