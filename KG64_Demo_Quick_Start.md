@@ -32,6 +32,11 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fassts
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh
 ```
 
+You should see output similar to below once the ELM simulations start
+
+![Screen Shot 2022-06-29 at 9 56 12 AM](https://user-images.githubusercontent.com/3067369/176454719-93ce4652-f5bb-492c-a2e4-c1ab631b28eb.png)
+
+
 **Step 6. Start Jupyter-Lab environment to interact with the simulation outputs. May want to start this in a separate terminal window** <br>
 ```
 docker run -p 8888:8888 -v elmoutput:/home/jovyan/output fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
