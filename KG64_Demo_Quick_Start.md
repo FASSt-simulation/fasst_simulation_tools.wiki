@@ -56,3 +56,13 @@ Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-La
 
 ![Screen Shot 2022-06-29 at 9 53 49 AM](https://user-images.githubusercontent.com/3067369/176454076-ac158856-c052-4fbc-90c9-b3cbe31d27a8.png)
 
+**Step 7. Run the example plotting script in Jupyter-Lab** <br>
+
+![Screen Shot 2022-06-29 at 9 58 03 AM](https://user-images.githubusercontent.com/3067369/176455393-4e22f5ae-304c-42bf-84a4-e457912ed9e5.png)
+
+![Screen Shot 2022-06-29 at 9 58 54 AM](https://user-images.githubusercontent.com/3067369/176455420-d7284dda-a99f-49d3-b754-9a2e526f9318.png)
+
+![Screen Shot 2022-06-29 at 9 59 59 AM](https://user-images.githubusercontent.com/3067369/176455558-9d37aead-2840-4363-8349-80a6762af36f.png)
+
+![Screen Shot 2022-06-29 at 10 00 46 AM](https://user-images.githubusercontent.com/3067369/176455758-6ee00c27-54a3-437e-9124-83d809090a21.png)
+
