@@ -42,6 +42,12 @@ You should see output similar to below once the ELM simulations start
 docker run -p 8888:8888 -v elmoutput:/home/jovyan/output fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
 ```
 
+NOTE: You can download the container ahead of time by running:
+
+```
+docker pull fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
+```
+
 Running this command will start a Jupyter-Lap Docker environment. e.g. 
 
 ![Screen Shot 2022-06-29 at 9 50 36 AM](https://user-images.githubusercontent.com/3067369/176453326-faacd81e-1c2b-4289-ab24-a0b0e792b9ed.png)
