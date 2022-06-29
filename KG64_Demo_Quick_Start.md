@@ -79,7 +79,8 @@ Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-La
 
 ![Screen Shot 2022-06-29 at 9 59 59 AM](https://user-images.githubusercontent.com/3067369/176455558-9d37aead-2840-4363-8349-80a6762af36f.png)
 
-![Screen Shot 2022-06-29 at 10 00 46 AM](https://user-images.githubusercontent.com/3067369/176455758-6ee00c27-54a3-437e-9124-83d809090a21.png)
+![C and N budgets](https://user-images.githubusercontent.com/3067369/176496034-1a81ff71-6301-471d-8eec-56d8cb835a83.png)
+
 
 You can download the plots to your local host machine by right-clicking on the simulation plots and selecting "Download"
 ![Screen Shot 2022-06-29 at 10 02 13 AM](https://user-images.githubusercontent.com/3067369/176456084-4990a25f-a776-426a-b2a3-93f08e2c8253.png)
