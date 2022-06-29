@@ -32,6 +32,11 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fassts
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh
 ```
 
+For a shorter run you can use:
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput_short:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example_short.sh
+```
+
 You should see output similar to below once the ELM simulations start
 
 ![Screen Shot 2022-06-29 at 9 56 12 AM](https://user-images.githubusercontent.com/3067369/176454719-93ce4652-f5bb-492c-a2e4-c1ab631b28eb.png)
