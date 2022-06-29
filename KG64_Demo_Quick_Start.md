@@ -66,3 +66,5 @@ Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-La
 
 ![Screen Shot 2022-06-29 at 10 00 46 AM](https://user-images.githubusercontent.com/3067369/176455758-6ee00c27-54a3-437e-9124-83d809090a21.png)
 
+![Screen Shot 2022-06-29 at 10 02 13 AM](https://user-images.githubusercontent.com/3067369/176456084-4990a25f-a776-426a-b2a3-93f08e2c8253.png)
+
