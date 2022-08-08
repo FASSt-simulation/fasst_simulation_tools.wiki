@@ -1,3 +1,5 @@
+AK-BEOG (Utqiagvik) simulation: non dynamic PFT (i.e. no landuse change)
+
 Example:
 
 ```
