@@ -12,7 +12,7 @@
 *    Go to Setting by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
 *    Select "Filesharing" tab on the left-hand menu under "Advanced"
-*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer./ For Windows this will probably look like "C:\Users\username". For Macs this will probably look like XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 # 4. Defining docker volumes (2 different options)
    Option 1: Graphically
