@@ -1,5 +1,7 @@
 ## Basic single-pixel, one ensemble instructions
 
+NOTE: incomplete - need to update these to be a full recipe for a new user
+
 ```
 conda activate /data2/sserbin/conda_envs/olmt
 module load hdf5/1.12.1-gcc850 netcdf/4.8.1-gcc850
@@ -16,7 +18,9 @@ python3.9 site_fullrun.py \
 ```
 
 # submit the ad spinup
+```
 sbatch --cpus-per-task=1 scripts/SoutheastUS/ad_spinup_group0.pbs
+```
 # NOTE: run gets submitted but then runs as a backgound process, by design
 
 # adjust restarts
