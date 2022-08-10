@@ -5,6 +5,7 @@ Where to get installer
 Installing
 
 Modifying the "resources" options
+- need examples for all OSs or at least Mac and Windows
 
 Defining docker volumes.
 - graphically and using command line
