@@ -48,10 +48,14 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
 ![image](https://user-images.githubusercontent.com/72757494/183972786-a37c5c49-6af4-4f92-b1b6-cdc37c96804a.png)
  
 
+***
+
+*Verity needs help incorporating the code/directions for a Mac (currently XXXXXXXX in text above)*
+
+***
 
 Remaining items on this how-to that Shawn originally listed but verity did not know how to incorporate:
 * What terminal(s) to use on different OSs for running docker commands
 * How to download the docker containers for the workshop
 * Housekeeping
 * How to clean up, e.g. docker system prune
-*Verity also needs help incorporating the code/directions for a Mac (currently XXXXXXXX in text above)*
