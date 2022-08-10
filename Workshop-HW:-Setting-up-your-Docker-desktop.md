@@ -56,6 +56,5 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
 
 Remaining items on this how-to that Shawn originally listed but verity did not know how to incorporate:
 * What terminal(s) to use on different OSs for running docker commands
-* How to download the docker containers for the workshop
 * Housekeeping
 * How to clean up, e.g. docker system prune
