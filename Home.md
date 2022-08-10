@@ -8,6 +8,9 @@ Instructions for getting your local Docker environment setup to run ELM demos
 <br>
 
 ## NGEE-Arctic ELM Docker Demos
+[Downloading Demo Met Data](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data)
+Instructions for downloading the met forcing data for the NGEE Docker demos
+
 [NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/NGEE-Arctic-Demos)
 A collection of examples demonstrating how to run single-pixel ELM simulations at the core NGEE-Arctic study sties
 
