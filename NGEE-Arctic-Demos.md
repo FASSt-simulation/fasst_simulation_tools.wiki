@@ -11,6 +11,7 @@ A single-pixel ELM simulation example for the Utqiagvik BEO study site
 <br>
 
 AK-CLG
+A single-pixel ELM simulation example for the Council Road Mile XX study site
 
 <br>
 
@@ -20,6 +21,7 @@ A single-pixel ELM simulation example for the Kougarok Mile 64 study site
 <br>
 
 AK-TLG
+A single-pixel ELM simulation example for the Teller Road Mile 27 study site
 
 <br>
 <br>
