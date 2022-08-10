@@ -19,7 +19,7 @@ The script should download the driver data into the "elmdata" Docker volume
 
 <br>
 
-#### Advanced: Selecting a custom data director on the host computer
+#### Advanced: Selecting a custom data directory on the host computer
 
 ##### Create a local directory on the host computer to contain the met forcing data
 e.g. 
