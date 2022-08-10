@@ -19,7 +19,6 @@ https://jupyter.org/install
 conda install --quiet --yes \
 'matplotlib' \
 'plotly' \
-'folium' \
 'dask' \
 'pandas' \
 'xarray' \
