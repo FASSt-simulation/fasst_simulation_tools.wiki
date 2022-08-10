@@ -42,15 +42,16 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
  
 * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, XXXXXXXXXXXXX
 * In the terminal window type `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` and hit enter
-* Note that this download will take about 25-35 minutes. If it is going well, your terminal window will show progress with a series of right pointing arrows that extend to the right during each file's download.
+* Note that this download will take about 10 minutes. If it is going well, your terminal window will show progress with a series of right pointing arrows that extend to the right during each file's download.
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
+* When this download is done, you can check that the container made it into your docker app. Select the "Containers" tab in the right-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds:elm_v2-for-ngee"
+![image](https://user-images.githubusercontent.com/72757494/183972786-a37c5c49-6af4-4f92-b1b6-cdc37c96804a.png)
+ 
 
 
-
-
-What terminal(s) to use on different OSs for running docker commands
-
-How to download the docker containers for the workshop
-
-Housekeeping
-How to clean up, e.g. docker system prune
+Remaining items on this how-to that Shawn originally listed but verity did not know how to incorporate:
+* What terminal(s) to use on different OSs for running docker commands
+* How to download the docker containers for the workshop
+* Housekeeping
+* How to clean up, e.g. docker system prune
+*Verity also needs help incorporating the code/directions for a Mac (currently XXXXXXXX in text above)*
