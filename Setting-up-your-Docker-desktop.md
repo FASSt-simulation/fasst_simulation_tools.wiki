@@ -25,7 +25,7 @@
    * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, XXXXXXXXXXXXX
    * In the terminal window type `docker volume create elmdata` and hit enter
    * In the terminal window type `docker volume create elmoutput` and hit enter
-   * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be a new volume visible in the table that is called elmdata
+   * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be 2 new volumes visible in the table that are called elmdata and elmoutput.
 
 Regardless of whether you followed option 1 or two, your Docker desktop volumes should now look like this: 
 ![image](https://user-images.githubusercontent.com/72757494/183954471-658aa0f7-95aa-42f7-9db1-0cba9c39f727.png)
