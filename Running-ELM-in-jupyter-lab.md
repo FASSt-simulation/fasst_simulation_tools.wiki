@@ -30,3 +30,7 @@ conda install --quiet --yes -c conda-forge \
 'nc-time-axis' \
 'netCDF4'
 ```
+
+Step 3. Run jupyter-lab
+
+```jupyter-lab```
