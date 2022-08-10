@@ -15,21 +15,19 @@
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 # 4. Defining docker volumes (2 different options)
-   * Option 1: Graphically
-      a. In the Docker desktop app, select the "Volumes" tab on the left-hand menu
-      b. Click the "Create (+)" button the upper right-hand corner
-      c. In the popup window, name your volume elmdata and hit "Create"
-      d. Make another volume called elmoutput
+   Option 1: Graphically
+   * In the Docker desktop app, select the "Volumes" tab on the left-hand menu
+   * Click the "Create (+)" button the upper right-hand corner
+   * In the popup window, name your volume elmdata and hit "Create"
+   * Make another volume called elmoutput
 
-*    Option 2: Command Line
-      a. Open a terminal window on your computer
-         Windows: go to the search bar on your bottom task bar and search/select "Windows PowerShell"
-         Mac: **XXXXXXXXXXXXX**
-      b. In the terminal window type `docker volume create elmdata`
-         You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be a new volume visible in the table that is called elmdata
-      c. In the terminal window type `docker volume create elmoutput`
+   Option 2: Command Line
+   * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, XXXXXXXXXXXXX
+   * In the terminal window type `docker volume create elmdata` and hit enter
+   * In the terminal window type `docker volume create elmoutput` and hit enter
+   * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be a new volume visible in the table that is called elmdata
 
-*    Regardless of whether you followed option 1 or two, your Docker desktop volumes should now look like this: 
+Regardless of whether you followed option 1 or two, your Docker desktop volumes should now look like this: 
 ![image](https://user-images.githubusercontent.com/72757494/183954471-658aa0f7-95aa-42f7-9db1-0cba9c39f727.png)
 
 # 5. Download Docker containers 
