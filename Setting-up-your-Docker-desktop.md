@@ -8,7 +8,7 @@
 # 2. Install Docker desktop on your computer 
 *    Note that this will require having administrative privileges on your computer
 *    Open the Docker Desktop Installer that you downloaded
-*    When prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
+*    When/if prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
    
 ***
 
@@ -16,7 +16,7 @@
 *    Go to Setting by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
 *    Select "Filesharing" tab on the left-hand menu under "Advanced"
-*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".
 
 ***
 
@@ -28,7 +28,7 @@
    * Make another volume called elmoutput
 
    Option 2: Command Line
-   * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, XXXXXXXXXXXXX
+   * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
    * In the terminal window type `docker volume create elmdata` and hit enter
    * In the terminal window type `docker volume create elmoutput` and hit enter
    * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be 2 new volumes visible in the table that are called elmdata and elmoutput.
@@ -40,17 +40,16 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
 
 # 5. Download Docker container
  
-* Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, XXXXXXXXXXXXX
+* Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
 * In the terminal window type `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` and hit enter
 * Note that this download will take about 10 minutes. If it is going well, your terminal window will show progress with a series of right pointing arrows that extend to the right during each file's download.
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
-* When this download is done, you can check that the container made it into your docker app. Select the "Containers" tab in the right-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds:elm_v2-for-ngee"
+* When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee" (TAG column).
 ![image](https://user-images.githubusercontent.com/72757494/183972786-a37c5c49-6af4-4f92-b1b6-cdc37c96804a.png)
  
 
 ***
 
-*Verity needs help incorporating the code/directions for a Mac (currently XXXXXXXX in text above)*
 *Verity needs to add met data download, aka 
 https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data*
 ***
