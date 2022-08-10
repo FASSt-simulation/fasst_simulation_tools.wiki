@@ -10,3 +10,5 @@ A collection of examples demonstrating how to run single-pixel ELM simulations a
 
 ## FASSt-simulation ELM Ensemble Demos
 placeholder
+
+[Environment setup](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-environment-to-run-OLMT-w--ELM-on-modex)
