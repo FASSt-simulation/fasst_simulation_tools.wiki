@@ -12,3 +12,7 @@ A collection of examples demonstrating how to run single-pixel ELM simulations a
 Instructions for setting up a work environment and running single-pixel, one or many ensemble simulations of ELM on modex.bnl.gov using the [OLMT tool](https://github.com/dmricciuto/OLMT)
 
 [Environment setup](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-environment-to-run-OLMT-w--ELM-on-modex)
+
+<br>
+
+[Basic simulation](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Basic-OLMT-simulation-on-modex.bnl.gov)
