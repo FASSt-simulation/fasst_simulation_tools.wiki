@@ -17,18 +17,16 @@ python3.9 site_fullrun.py \
 --runroot /data2/Model_Output/olmt_seus_ens --no_submit --machine modex
 ```
 
-# submit the ad spinup
+#### submit the ad spinup
 ```
 sbatch --cpus-per-task=1 scripts/SoutheastUS/ad_spinup_group0.pbs
 ```
-# NOTE: run gets submitted but then runs as a backgound process, by design
+NOTE: run gets submitted but then runs as a backgound process, by design
 
-# adjust restarts
+#### adjust restarts
 
-# submit final spinup
+#### submit final spinup
+NOTE: run gets submitted but then runs as a backgound process, by design
 
-# NOTE: run gets submitted but then runs as a backgound process, by design
-
-# submit transient run
-
-# NOTE: run gets submitted but then runs as a backgound process, by design
+#### submit transient run
+NOTE: run gets submitted but then runs as a backgound process, by design
