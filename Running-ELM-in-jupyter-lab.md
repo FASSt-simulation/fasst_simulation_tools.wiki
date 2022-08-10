@@ -16,7 +16,6 @@ https://jupyter.org/install
 ``` pip install jupyterlab ```
 
 ```
-pip install jupyterlab
 conda install --quiet --yes \
 'matplotlib' \
 'plotly' \
