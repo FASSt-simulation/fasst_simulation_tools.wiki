@@ -7,7 +7,7 @@ Step 2. Clone the "fasst" branch of OLMT
 OLMT branch source: https://github.com/FASSt-simulation/OLMT/tree/fasst
 
 ```
-git clone -c http.sslVerify=false -b fasst https://github.com/FASSt-simulation/OLMT\
+git clone -c http.sslVerify=false -b fasst https://github.com/FASSt-simulation/OLMT
 ```
 
 #### Confirm you have the correct branch
