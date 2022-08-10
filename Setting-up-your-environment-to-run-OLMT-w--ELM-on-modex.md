@@ -28,6 +28,9 @@ cd OLMT
 cp -r modex_notes/cime ~/.cime
 ```
 
-Step 5. Run a basic OLMT simulation as a test
+Step 5. Create a new miniconda environment for running OLMT
+placeholder
+
+Step 6. Run a basic OLMT simulation as a test
 
 READ the instructions in OLMT/modex_notes/basic_run.txt
