@@ -4,7 +4,7 @@ Before running the download script, the user needs to define where they would li
 
 e.g.
 
-#### Create the Docker volume
+#### Create a Docker volume
 ```
 docker volume elmdata
 ```
