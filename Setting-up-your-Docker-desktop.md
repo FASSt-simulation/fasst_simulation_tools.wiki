@@ -3,16 +3,22 @@
 *    This can be found at: https://docs.docker.com/get-docker/ 
 *    Note that this download will likely take 2-3 minutes
 
+***
+
 # 2. Install Docker desktop on your computer 
 *    Note that this will require having administrative privileges on your computer
 *    Open the Docker Desktop Installer that you downloaded
 *    When prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
    
+***
+
 # 3. Open Docker Desktop app and modify the "resources" options 
 *    Go to Setting by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
 *    Select "Filesharing" tab on the left-hand menu under "Advanced"
-*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer.\ For Windows this will probably look like "C:\Users\username". For Macs this will probably look like XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+***
 
 # 4. Defining docker volumes (2 different options)
    Option 1: Graphically
@@ -30,7 +36,16 @@
 Regardless of whether you followed option 1 or two, your Docker desktop volumes should now look like this: 
 ![image](https://user-images.githubusercontent.com/72757494/183954471-658aa0f7-95aa-42f7-9db1-0cba9c39f727.png)
 
-# 5. Download Docker containers 
+***
+
+# 5. Download Docker container
+ 
+* Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, XXXXXXXXXXXXX
+* In the terminal window type `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` and hit enter
+* Note that this download will take about 25-35 minutes. If it is going well, your terminal window will show progress with a series of right pointing arrows that extend to the right during each file's download.
+![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
+
+
 
 
 What terminal(s) to use on different OSs for running docker commands
