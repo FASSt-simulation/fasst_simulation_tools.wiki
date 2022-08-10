@@ -1,18 +1,18 @@
 
-1. Download the docker desktop app for your computer from this website: https://docs.docker.com/get-docker/ 
+# 1. Download the docker desktop app for your computer from this website: https://docs.docker.com/get-docker/ 
    Note that this download will likely take 2-3 minutes
 
-2. Install Docker desktop on your computer (this will require having administrative privileges)
+# 2. Install Docker desktop on your computer (this will require having administrative privileges)
    Uncheck the box "Use WSL 2 instead of hyper-V (recommended)"
    
-3. Open Docker Desktop app and modify the "resources" options by opening the gear symbol in the upper right hand corner
+# 3. Open Docker Desktop app and modify the "resources" options by opening the gear symbol in the upper right hand corner
    Select the "Resources" tab on the left-hand menu
    Select "Filesharing" tab on the left-hand menu under "Advanced"
    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer 
       For Windows this will probably look like "C:\Users\username"
       For Macs this will probably look like **XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX**
 
-4. Defining docker volumes (2 different options)
+# 4. Defining docker volumes (2 different options)
    Option 1: Graphically
       a. In the Docker desktop app, select the "Volumes" tab on the left-hand menu
       b. Click the "Create (+)" button the upper right-hand corner
@@ -30,7 +30,7 @@
    Regardless of whether you followed option 1 or two, your Docker desktop volumes should now look like this: 
 ![image](https://user-images.githubusercontent.com/72757494/183954471-658aa0f7-95aa-42f7-9db1-0cba9c39f727.png)
 
-5. Download Docker containers 
+# 5. Download Docker containers 
 
 
 What terminal(s) to use on different OSs for running docker commands
