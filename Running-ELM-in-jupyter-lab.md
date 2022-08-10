@@ -25,3 +25,9 @@ conda install --quiet --yes \
 'xarray' \
 'geopandas'
 ```
+
+```
+conda install --quiet --yes -c conda-forge \
+'nc-time-axis' \
+'netCDF4'
+```
