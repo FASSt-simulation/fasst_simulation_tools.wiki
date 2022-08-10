@@ -51,7 +51,8 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
 ***
 
 *Verity needs help incorporating the code/directions for a Mac (currently XXXXXXXX in text above)*
-
+*Verity needs to add met data download, aka 
+https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data*
 ***
 
 Remaining items on this how-to that Shawn originally listed but verity did not know how to incorporate:
