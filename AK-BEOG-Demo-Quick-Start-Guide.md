@@ -76,6 +76,8 @@ TODO:
 
 Once running, you should see output similar to below once the ELM simulations start
 
+![Screen Shot 2022-08-11 at 9 18 54 AM](https://user-images.githubusercontent.com/3067369/184142515-9248ad13-4e34-4912-8835-372fe873ce2b.png)
+
 
 <br>
 
