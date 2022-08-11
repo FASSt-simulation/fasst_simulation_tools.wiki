@@ -48,6 +48,8 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
 /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30
 ```
 
+After you submit this command, you should see a summary of the run options provided. This should include the site and spinup options you selected.
+
 ![Screen Shot 2022-08-11 at 9 13 36 AM](https://user-images.githubusercontent.com/3067369/184141689-743a2a00-fe64-4ac2-8b8e-c5dc138905c6.png)
 
 
