@@ -64,6 +64,7 @@ Which may be useful for setting up custom ELM run scripts or automating differen
 
 After you submit this command, you should see a summary of the run options provided. This should include the site and spinup options you selected.
 
+![Screen Shot 2022-08-11 at 9 43 28 AM](https://user-images.githubusercontent.com/3067369/184147585-6af5cc2b-caee-4918-a970-bb7fc3b9affc.png)
 
 
 
