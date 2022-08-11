@@ -37,7 +37,7 @@ Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-La
 screenshot here
 
 
-### Step 1. Run the example plotting script in Jupyter-Lab
+### Step 2. Run the example plotting script in Jupyter-Lab
 
 Screenshots here!!
 
