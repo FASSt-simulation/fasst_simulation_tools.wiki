@@ -10,7 +10,7 @@ A single-pixel ELM simulation example for the Utqiagvik BEO study site
 
 <br>
 
-AK-CLG
+[AK-CLG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-CLG-Demo-Quick-Start-Guide)
 A single-pixel ELM simulation example for the Council Road Mile XX study site
 
 <br>
