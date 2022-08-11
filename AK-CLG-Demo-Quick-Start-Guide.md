@@ -77,6 +77,10 @@ TODO:
 Once running, you should see output similar to below once the ELM simulations start
 
 
+Once the transient simulation completes, the script will concatenate all of the annual netCDF files into a single file called "ELM_output.nc". You will see this occur at the end of the run, e.g. 
+
+![Screen Shot 2022-08-11 at 10 47 40 AM](https://user-images.githubusercontent.com/3067369/184162007-e5127f89-d03e-4e46-94f1-4b835337a9af.png)
+
 
 
 <br>
