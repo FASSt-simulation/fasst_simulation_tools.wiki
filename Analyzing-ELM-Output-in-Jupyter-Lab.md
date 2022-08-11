@@ -48,3 +48,7 @@ Show example figures here!
 
 !!! ADD LINKS TO NOTEBOOK EXAMPLES HERE !!!
 
+[Notebook Example: AK K64G](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Notebook-Example---AK-K64G)
+Step-by-step Jupyter Notebook example for analyzing ELM output at the AK-K64G site
+
+!!!  MORE HERE !!!
