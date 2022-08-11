@@ -34,3 +34,7 @@ fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forc
 ```
 
 The script should now download the driver data into the directory located on the host computer
+
+![Screen Shot 2022-08-11 at 9 10 14 AM](https://user-images.githubusercontent.com/3067369/184140969-42694d71-91e1-4c7e-a925-187c3001a441.png)
+
+
