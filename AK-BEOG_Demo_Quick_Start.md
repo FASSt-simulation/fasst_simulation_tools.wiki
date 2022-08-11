@@ -8,10 +8,39 @@ This example runs a single-pixel ELM v2 simulation at the Utqiagvik BEO study si
 docker pull fasstsimulation/elm-builds:elm_v2-for-ngee
 ```
 
-### Step 2. Create docker volume named "elmdata"
+### Step 2. Create docker volume named "elmdata". 
+* This only needs to be done once and can be reused for additional ELM simulation experiments
 
 ```
 docker volume create elmdata
 ```
 
-### Step 3. XX
+### Step 3. Create docker volume named "elmoutput". 
+* This only needs to be done once and can be reused for additional ELM simulation experiments
+
+```
+docker volume create elmoutput
+```
+
+### Step 4. Download the met forcing datasets. 
+* This only needs to be done once and can be reused for subsequent ELM simulations as long as you maintain the elmdata volume
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+```
+
+### Step 5. Run the model using OLMT.
+* This example uses the built-in script OLMT_docker_example.sh to setup the simulation for the AK-BEOG (Utqiagvik BEO site) and set the options, including the number of AD and final spinup simulation years before running the transient simulation
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh
+```
+
+
+
+
+
+
+
+
+
