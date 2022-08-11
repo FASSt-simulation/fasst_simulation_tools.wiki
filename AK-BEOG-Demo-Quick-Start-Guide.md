@@ -26,14 +26,18 @@ docker volume create elmoutput
 * This only needs to be done once and can be reused for subsequent ELM simulations as long as you maintain the elmdata volume
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v \
+elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee \
+/scripts/download_elm_singlesite_forcing_data.sh
 ```
 
 ### Step 5. Run the model using OLMT.
 * This example uses the built-in script OLMT_docker_example.sh to setup the simulation for the AK-BEOG (Utqiagvik BEO site) and set the options, including the number of AD and final spinup simulation years before running the transient simulation
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
+-v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee \
+/scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30
 ```
 
 
