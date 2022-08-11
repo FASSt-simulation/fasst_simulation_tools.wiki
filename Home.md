@@ -14,6 +14,7 @@ Instructions for downloading the met forcing data for the NGEE Docker demos
 [NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/NGEE-Arctic-Demos)
 A collection of examples demonstrating how to run single-pixel ELM simulations at the core NGEE-Arctic study sties
 
+**Note:**
 NGEE-Arctic ELM demos are provided for the Utqiagvik and the Seward Peninsula sites.  The site options are: "beo", "council", "kougarok", and "teller". These are used with the --site_name option in **OLMT_docker_example.sh** script to select the site for each simulation.
 
 <br>
