@@ -1,6 +1,6 @@
 !!!! placeholder: TO BE POPULATED WITH INSTRUCTIONS AND EXAMPLES !!!!
 
-## Running Jupyter-Lab and Analyzing ELM in Notebooks
+## Running Jupyter-Lab and Analyzing ELM Output
 
 ### Step 1. Start Jupyter-Lab environment to interact with the simulation outputs. 
 * May want to start this in a separate terminal window
@@ -37,11 +37,14 @@ Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-La
 screenshot here
 
 
-### Step 2. Run the example plotting script in Jupyter-Lab
+### Step 2. Run the example diagnostic plotting script in Jupyter-Lab
 
 Screenshots here!!
 
 Show example figures here!
 
 
+### Step 3. Analyzing output in a step-by-step Notebook environment
+
+!!! ADD LINKS TO NOTEBOOK EXAMPLES HERE !!!
 
