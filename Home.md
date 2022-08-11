@@ -17,6 +17,9 @@ A collection of examples demonstrating how to run single-pixel ELM simulations a
 **Note:**
 NGEE-Arctic ELM demos are provided for the Utqiagvik and the Seward Peninsula sites.  The site options are: "beo", "council", "kougarok", and "teller". These are used with the --site_name option in **OLMT_docker_example.sh** script to select the site for each simulation.
 
+[Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
+Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/) container to view and analyze model output
+
 <br>
 <br>
 
