@@ -24,6 +24,10 @@ A single-pixel ELM simulation example for the Kougarok Mile 64 study site
 A single-pixel ELM simulation example for the Teller Road Mile 27 study site
 
 <br>
+
+[Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/) container to view and analyze model output
+
+<br>
 <br>
 
 ### Advanced Demos
