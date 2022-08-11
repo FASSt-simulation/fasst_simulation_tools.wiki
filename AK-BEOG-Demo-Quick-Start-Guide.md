@@ -57,8 +57,11 @@ TODO:
 Once running, you should see output similar to below once the ELM simulations start
 
 
+<br>
 
-### Step 6. Run the model using OLMT.
+### Step 6. Analyze the ELM output using the provided jupyter-lab notebook
+
+Follow these instructions for analyzing ELM output: [URL HERE!!!]
 
 
 
