@@ -15,8 +15,10 @@
 # 3. Open Docker Desktop app and modify the "resources" options 
 *    Go to Setting by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
+*    On the main screen modify: CPUs, Memory, Swap, and Disk image size.  The recommended minimum settings are, 4, 12, 1.5, and 32, respectively to ensure you have sufficient harddrive space, memory, and CPUs for running the Docker containers
 *    Select "Filesharing" tab on the left-hand menu under "Advanced"
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".
+
 
 ***
 
