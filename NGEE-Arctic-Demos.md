@@ -5,7 +5,7 @@ These examples are for a single-pixel ELM v2 simulation at an NGEE-Arctic study 
 
 <br>
 
-[AK-BEOG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-BEOG_Demo_Quick_Start)
+[AK-BEOG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-BEOG-Demo-Quick-Start-Guide)
 A single-pixel ELM simulation example for the Utqiagvik BEO study site
 
 <br>
