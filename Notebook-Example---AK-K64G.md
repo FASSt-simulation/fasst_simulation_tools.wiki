@@ -1,11 +1,13 @@
 # HOW TO run Docker/container of Jupyter NoteBook for Visualizing ELM Output
 
-NOTE: 
+***NOTE:*** 
        
-      (1) assuming you've already installed Docker and its Desktop App.
+(1) assuming you've already installed Docker and its Desktop App.
 
-      (2) assuming you've already run ELM docker for ngee site, 'kougarok', with SITE-CODE of 'AK-K64G'. 
-          The outputs are in docker volume named 'VolELM_outputs'. NOTE: you can name whatever volume you'd like.
+(2) assuming you've already run ELM docker for ngee site, 'kougarok', with SITE-CODE of 'AK-K64G'. Such as following instructions in 
+[KG64 Demo run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/KG64_Demo_Quick_Start#ngee-arctic-kg64-simulation-example)
+
+AND, The outputs are in docker volume named ```elmoutput```. NOTE: you can name whatever volume you'd like.
 
 ## **STEP 1. Download** Docker image of 'fasst_simulation_tools'
 Open terminal, and type the following (*NOTE:* the docker image is temporary until final version of ```fasstsimulation/fasst_simulation_tools:latest``` ready):
@@ -16,13 +18,16 @@ docker pull fmyuan2021/fasst_simulation_tools:latest
 
 ## STEP 2. Open Docker Desktop, if installed, and create a Volume for a work directory to save your results.
 
-### Suppose that had already run ELM, and saved all outputs in a docker Volume on disk, named ```VolELM_outputs```, like:
+### Suppose that had already run ELM, and saved all outputs in a docker Volume on disk, named ```elmoutput```, like:
  
-<img width="1106" alt="Screen Shot 2022-08-15 at 10 32 19 AM" src="https://user-images.githubusercontent.com/1952960/184655945-87727777-51f4-4171-b1de-cd7cb671889a.png">
+<img width="1077" alt="Screen Shot 2022-08-15 at 2 38 18 PM" src="https://user-images.githubusercontent.com/1952960/184696808-f939b489-35e0-4385-bc76-32fccc12b327.png">
 
 
-### Click to open 'VolELM_outputs', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
-<img width="1103" alt="Screen Shot 2022-08-15 at 10 43 08 AM" src="https://user-images.githubusercontent.com/1952960/184657201-67957825-5ae8-4bfd-8706-014d38fede31.png">
+
+### Click to open 'elmoutput', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
+<img width="1140" alt="Screen Shot 2022-08-15 at 2 54 02 PM" src="https://user-images.githubusercontent.com/1952960/184698055-40d44256-a218-4a66-8192-e0b4ab679eba.png">
+
+
 
 **NOTE:** the slightly-whiten file ```ELM_output.nc``` is that merged all outputs,and will be for visualizing.
 
