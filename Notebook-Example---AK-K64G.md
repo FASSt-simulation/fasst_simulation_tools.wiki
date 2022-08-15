@@ -25,20 +25,16 @@ docker pull fmyuan2021/fasst_simulation_tools:latest
 
 
 ### Click to open 'elmoutput', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
-<img width="1140" alt="Screen Shot 2022-08-15 at 2 54 02 PM" src="https://user-images.githubusercontent.com/1952960/184698055-40d44256-a218-4a66-8192-e0b4ab679eba.png">
-
-
+<img width="1146" alt="Screen Shot 2022-08-15 at 2 48 43 PM" src="https://user-images.githubusercontent.com/1952960/184700440-1e26da17-4218-49c0-b0b2-252ebaf06311.png">
 
 **NOTE:** the slightly-whiten file ```ELM_output.nc``` is that merged all outputs,and will be for visualizing.
 
-### NOW, click the most LEFT/UPPER```Volumes``` to back to Volumes panel, and click its UPPER/RIGHT button ```Create+``` to create a new volume, named as 'VolELM_work', which will be used to store your analysis results.
+### NOW, click the most LEFT/UPPER```Volumes``` to back to Volumes panel, and click its UPPER/RIGHT button ```Create+``` to create a new volume, named as 'elmwork', which will be used to store your analysis results.
+<img width="1140" alt="Screen Shot 2022-08-15 at 2 54 02 PM" src="https://user-images.githubusercontent.com/1952960/184698055-40d44256-a218-4a66-8192-e0b4ab679eba.png">
  
-<img width="1106" alt="Screen Shot 2022-08-15 at 10 55 41 AM" src="https://user-images.githubusercontent.com/1952960/184659666-d11f9ec4-ca3d-4fa2-9007-19a7c813bb0d.png">
 
 **AND,** you then should see the following:
-<img width="1098" alt="Screen Shot 2022-08-15 at 10 55 59 AM" src="https://user-images.githubusercontent.com/1952960/184659926-eb9962b8-4482-4a21-a125-a699d8c57bf8.png">
-
-
+<img width="1137" alt="Screen Shot 2022-08-15 at 2 54 18 PM" src="https://user-images.githubusercontent.com/1952960/184700729-6dbe1835-1f92-41eb-87c5-ea04fc6f0228.png">
 
 
 
@@ -46,7 +42,7 @@ docker pull fmyuan2021/fasst_simulation_tools:latest
 
 **In Terminal**, type the following command:
 ```
-docker run -t -i -v VolELM_outputs:/home/jovyan/output/ -v VolELM_work:/home/jovyan/work -p 8888:8888 fmyuan2021/fasst_simulation_tools:latest
+docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work -p 8888:8888 fmyuan2021/fasst_simulation_tools:latest
 ```
 
 **if successful**, the following message will show in your terminal window,
