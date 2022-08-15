@@ -42,13 +42,11 @@ docker pull fmyuan2021/fasst_simulation_tools:latest
 
 **In Terminal**, type the following command:
 ```
-docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work -p 8888:8888 fmyuan2021/fasst_simulation_tools:latest
+docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fmyuan2021/fasst_simulation_tools:latest
 ```
 
 **if successful**, the following message will show in your terminal window,
-
-<img width="781" alt="Screen Shot 2022-08-15 at 11 10 36 AM" src="https://user-images.githubusercontent.com/1952960/184662177-323485a0-62ac-44ba-a31b-199bfb813699.png">
-
+<img width="893" alt="Screen Shot 2022-08-15 at 3 14 05 PM" src="https://user-images.githubusercontent.com/1952960/184701942-1266d7c9-a7a0-44ee-b018-4adb840fd449.png">
 
 **AS hinted, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
 
@@ -57,7 +55,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work 
 **NOTE that:** 2 blue-highlighted files, which are two main scripts to be run in this example.
 
 
-## STEP 4 - Example A. Make 2 example Figures of publish-quality from ELM outputs.
+##STEP 4 - Example A. Make 2 example Figures of publish-quality from ELM outputs.
 
 ### (1) click-open the script file, `run_plot_KG64)ELM_output.ipynb`, it shall be showing:
 
@@ -69,9 +67,13 @@ NOTE: in the above screen-shot, there are 4 click-buttons highlighted in a yello
 ![Screen Shot 2022-08-15 at 11 53 00 AM](https://user-images.githubusercontent.com/1952960/184670980-19295de1-f382-4f1a-89b6-3479dc3e5a22.png)
 
 
+
 And after successfully running script, it will show like following in this example.
 
 ![Screen Shot 2022-08-15 at 12 07 35 PM](https://user-images.githubusercontent.com/1952960/184672565-5eff1f1b-9d6f-4fc3-915a-4785ed04ef5d.png)
 
 **NOTE:** You can check if there are 2 images of Figures generated from this script, in Docker Desktop App's VolELM_work directory, AND save them to your local file system if want to. 
 <img width="1102" alt="Screen Shot 2022-08-15 at 12 13 49 PM" src="https://user-images.githubusercontent.com/1952960/184673451-971228f7-e694-4711-8e73-0d735b5bc399.png">
+
+
+##STEP 4 - Example B. User-interactively visualize ELM variable.
