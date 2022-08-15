@@ -36,7 +36,7 @@ elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee \
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
 -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee \
-/scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600
+/scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600
 ```
 
 **Note:** The simulation above will take 2+ hours to complete. To run a shorter simulation you can modify the spinup duration by changing the "--ad_spinup_years=200" and "--final_spinup_years" options.  For example:
@@ -44,13 +44,13 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
 -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee \
-/scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30
+/scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30
 ```
 
 You can also define the run options outside of the full run command:
 
 ```
-site=beo
+site=kougarok
 adspinup=20
 finspinup=30
 
