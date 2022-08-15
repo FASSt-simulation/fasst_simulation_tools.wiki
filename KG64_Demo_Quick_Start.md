@@ -63,9 +63,12 @@ Which may be useful for setting up custom ELM run scripts or automating differen
 
 After you submit this command, you should see a summary of the run options provided. This should include the site and spinup options you selected.
 
+![Screen Shot 2022-08-15 at 4 44 39 PM](https://user-images.githubusercontent.com/3067369/184715197-f8258f9b-d881-4853-a472-58ee198812a3.png)
+
+Once the ELM simulations start running, you should see output similar to below
 
 
-
+![Screen Shot 2022-08-15 at 4 46 04 PM](https://user-images.githubusercontent.com/3067369/184715397-c856c562-5571-401e-8209-161b2ab69f42.png)
 
 
 **Step 6. Start Jupyter-Lab environment to interact with the simulation outputs. May want to start this in a separate terminal window** <br>
