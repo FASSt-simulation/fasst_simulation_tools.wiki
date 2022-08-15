@@ -6,7 +6,7 @@
 * May want to start this in a separate terminal window
 ```
 docker run -p 8888:8888 -v elmoutput:/home/jovyan/output \
-fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
+fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
 ```
 
 <br>
@@ -14,7 +14,7 @@ fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
 NOTE: You can download the container ahead of time by running:
 
 ```
-docker pull fasstsimulation/fasst_simulation_tools:fasst_jupyterlab
+docker pull fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
 ```
 
 <br>
