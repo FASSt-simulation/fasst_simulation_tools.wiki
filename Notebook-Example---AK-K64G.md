@@ -1,1 +1,76 @@
-placeholder for notebook showing step by step plotting of kougarok
+# HOW TO run Docker/container of Jupyter NoteBook for Visualizing ELM Output
+
+NOTE: 
+       
+      (1) assuming you've already installed Docker and its Desktop App.
+
+      (2) assuming you've already run ELM docker for ngee site, 'kougarok', with SITE-CODE of 'AK-K64G'. 
+          The outputs are in docker volume named 'VolELM_outputs'. NOTE: you can name whatever volume you'd like.
+
+## **STEP 1. Download** Docker image of 'fasst_simulation_tools'
+Open terminal, and type the following (*NOTE:* the docker image is temporary until final version of ```fasstsimulation/fasst_simulation_tools:latest``` ready):
+```
+docker pull fmyuan2021/fasst_simulation_tools:latest
+```
+
+
+## STEP 2. Open Docker Desktop, if installed, and create a Volume for a work directory to save your results.
+
+### Suppose that had already run ELM, and saved all outputs in a docker Volume on disk, named ```VolELM_outputs```, like:
+ 
+<img width="1106" alt="Screen Shot 2022-08-15 at 10 32 19 AM" src="https://user-images.githubusercontent.com/1952960/184655945-87727777-51f4-4171-b1de-cd7cb671889a.png">
+
+
+### Click to open 'VolELM_outputs', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
+<img width="1103" alt="Screen Shot 2022-08-15 at 10 43 08 AM" src="https://user-images.githubusercontent.com/1952960/184657201-67957825-5ae8-4bfd-8706-014d38fede31.png">
+
+**NOTE:** the slightly-whiten file ```ELM_output.nc``` is that merged all outputs,and will be for visualizing.
+
+### NOW, click the most LEFT/UPPER```Volumes``` to back to Volumes panel, and click its UPPER/RIGHT button ```Create+``` to create a new volume, named as 'VolELM_work', which will be used to store your analysis results.
+ 
+<img width="1106" alt="Screen Shot 2022-08-15 at 10 55 41 AM" src="https://user-images.githubusercontent.com/1952960/184659666-d11f9ec4-ca3d-4fa2-9007-19a7c813bb0d.png">
+
+**AND,** you then should see the following:
+<img width="1098" alt="Screen Shot 2022-08-15 at 10 55 59 AM" src="https://user-images.githubusercontent.com/1952960/184659926-eb9962b8-4482-4a21-a125-a699d8c57bf8.png">
+
+
+
+
+
+## STEP 3. Launch/run docker 'fasst_simuation_tools' 
+
+**In Terminal**, type the following command:
+```
+docker run -t -i -v VolELM_outputs:/home/jovyan/output/ -v VolELM_work:/home/jovyan/work -p 8888:8888 fmyuan2021/fasst_simulation_tools:latest
+```
+
+**if successful**, the following message will show in your terminal window,
+
+<img width="781" alt="Screen Shot 2022-08-15 at 11 10 36 AM" src="https://user-images.githubusercontent.com/1952960/184662177-323485a0-62ac-44ba-a31b-199bfb813699.png">
+
+
+**AS hinted, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
+
+![Screen Shot 2022-08-15 at 11 25 39 AM](https://user-images.githubusercontent.com/1952960/184664973-a49114d5-6098-4d83-90d1-1360d9ae0b4a.png)
+
+**NOTE that:** 2 blue-highlighted files, which are two main scripts to be run in this example.
+
+
+## STEP 4 - Example A. Make 2 example Figures of publish-quality from ELM outputs.
+
+### (1) click-open the script file, `run_plot_KG64)ELM_output.ipynb`, it shall be showing:
+
+![Screen Shot 2022-08-15 at 11 39 07 AM](https://user-images.githubusercontent.com/1952960/184668708-65e1aaee-86a6-4460-b1f6-34771c924fdf.png)
+
+NOTE: in the above screen-shot, there are 4 click-buttons highlighted in a yellow circle. Those 4 buttons are for running jupyter notebook scripts - if your mouse pointer hover on each one, it will show what would happen when click. 
+
+### (2) For an example, if click that fast-forward-like button, it will run script in all-steps (blocks of scripts indiced in [], called cells in ipynb) at once. 
+![Screen Shot 2022-08-15 at 11 53 00 AM](https://user-images.githubusercontent.com/1952960/184670980-19295de1-f382-4f1a-89b6-3479dc3e5a22.png)
+
+
+And after successfully running script, it will show like following in this example.
+
+![Screen Shot 2022-08-15 at 12 07 35 PM](https://user-images.githubusercontent.com/1952960/184672565-5eff1f1b-9d6f-4fc3-915a-4785ed04ef5d.png)
+
+**NOTE:** You can check if there are 2 images of Figures generated from this script, in Docker Desktop App's VolELM_work directory, AND save them to your local file system if want to. 
+<img width="1102" alt="Screen Shot 2022-08-15 at 12 13 49 PM" src="https://user-images.githubusercontent.com/1952960/184673451-971228f7-e694-4711-8e73-0d735b5bc399.png">
