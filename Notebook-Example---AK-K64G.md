@@ -10,9 +10,9 @@
 AND, The outputs are in docker volume named ```elmoutput```. NOTE: you can name whatever volume you'd like.
 
 ## **STEP 1. Download** Docker image of 'fasst_simulation_tools'
-Open terminal, and type the following (*NOTE:* the docker image is temporary until final version of ```fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2``` ready):
+Open terminal, and type the following:
 ```
-docker pull fmyuan2021/fasst_simulation_tools:latest
+docker pull fasstsimulation/fasst_simulation_tools:fasst_jupterlab_3.3.2
 ```
 
 
