@@ -55,7 +55,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 **NOTE that:** 2 blue-highlighted files, which are two main scripts to be run in this example.
 
 
-##STEP 4 - Example A. Make 2 example Figures of publish-quality from ELM outputs.
+## STEP 4 - *Example A.* Make 2 example Figures of publish-quality from ELM outputs.
 
 ### (1) click-open the script file, `run_plot_KG64)ELM_output.ipynb`, it shall be showing:
 
@@ -76,4 +76,4 @@ And after successfully running script, it will show like following in this examp
 <img width="1102" alt="Screen Shot 2022-08-15 at 12 13 49 PM" src="https://user-images.githubusercontent.com/1952960/184673451-971228f7-e694-4711-8e73-0d735b5bc399.png">
 
 
-##STEP 4 - Example B. User-interactively visualize ELM variable.
+## STEP 4 - *Example B.* User-interactively visualize ELM variable.
