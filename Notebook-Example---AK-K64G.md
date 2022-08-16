@@ -42,7 +42,7 @@ docker pull fasstsimulation/fasst_simulation_tools:fasst_jupterlab_3.3.2
 
 **In Terminal**, type the following command:
 ```
-docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fmyuan2021/fasst_simulation_tools:latest
+docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
 ```
 
 **if successful**, the following message will show in your terminal window,
