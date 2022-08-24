@@ -6,17 +6,17 @@ These examples are for a single-pixel ELM v2 simulation at an NGEE-Arctic study 
 <br>
 
 [AK-BEOG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-BEOG-Demo-Quick-Start-Guide)
-A single-pixel ELM simulation example for the Utqiagvik BEO study site
+A single-pixel (half-degree) ELM simulation example for the Utqiagvik BEO study site
 
 <br>
 
 [AK-CLG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-CLG-Demo-Quick-Start-Guide)
-A single-pixel ELM simulation example for the Council Road Mile 71 study site
+A single-pixel (half-degree) ELM simulation example for the Council Road Mile 71 study site
 
 <br>
 
-[AK-K64G Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/KG64_Demo_Quick_Start)
-A single-pixel ELM simulation example for the Kougarok Mile 64 study site
+[AK-K64G Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide)
+A single-pixel (half-degree) ELM simulation example for the Kougarok Road Mile 64 study site
 
 <br>
 
@@ -33,8 +33,8 @@ A single-pixel ELM simulation example for the Teller Road Mile 27 study site
 ### Advanced Demos
 NOTE!! These instructions will need to change with the modification of the input driver datasets !!
 
-[AK-KG64 Custom Run - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-KG64-Customized-Run)
-A custom single-pixel ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT directly to setup a custom KG64 run with a user-selected number of spinup years
+[AK-K64 NGEE-site Custom Run - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64-Customized-Run)
+A custom single-pixel ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT directly to setup a custom K64 run with a user-selected number of spinup years
 
 [AK-KG64 OLMT Ensemble - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Ensemble-Demo)
 A single-pixel ensemble ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT to setup a custom ensemble AK-KG64 run with a user-selected number of spinup years and the provided OLMT example parameter option file
