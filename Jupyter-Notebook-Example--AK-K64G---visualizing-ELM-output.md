@@ -80,7 +80,7 @@ And after successfully running script, it will show like following in this examp
 
 ## STEP 4 - *Example B.* User-interactively visualize ELM variable.
 
-### (1) click-open the script file, `ELM_plotting.ipynb`, it shall be showing:
+### (1) click-open the script file, `Plotting_ELM_variable.ipynb`, it shall be showing:
 ![Screen Shot 2022-08-15 at 3 37 37 PM](https://user-images.githubusercontent.com/1952960/184705596-a36b1da4-5f9e-4924-ac90-ec7330119752.png)
 
 ### (2) For an example, if click that fast-forward-like button, it will run script in all-steps at once, and will plot ```**GPP**``` by default.
