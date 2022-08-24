@@ -1,11 +1,11 @@
-# HOW TO run Docker/container of Jupyter NoteBook for Visualizing ELM Output
+# HOW TO run Docker/container of Jupyter NoteBook for Visualizing ELM Output - AK-K64G example
 
 ***NOTE:*** 
        
 (1) assuming you've already installed Docker and its Desktop App.
 
 (2) assuming you've already run ELM docker for ngee site, 'kougarok', with SITE-CODE of 'AK-K64G'. Such as following instructions in 
-[KG64 Demo run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/KG64_Demo_Quick_Start#ngee-arctic-kg64-simulation-example)
+[AK K64G Demo Quick Start Guide](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example)
 
 AND, The outputs are in docker volume named ```elmoutput```. NOTE: you can name whatever volume you'd like.
 
