@@ -71,7 +71,7 @@ Show example figures here!!! Use versions based on proper spinup length
 
 !!! ADD LINKS TO NOTEBOOK EXAMPLES HERE !!!
 
-[Jupyter Notebook Example: AK K64G](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Notebook-Example--AK-K64G---visualizing-ELM-output#how-to-run-dockercontainer-of-jupyter-notebook-for-visualizing-elm-output)
+[Jupyter Notebook Example: AK K64G](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example))
 Step-by-step Jupyter Notebook example for analyzing ELM output at the AK-K64G site
 
 !!!  MORE HERE !!!
