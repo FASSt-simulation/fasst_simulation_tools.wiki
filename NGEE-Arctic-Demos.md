@@ -33,8 +33,8 @@ A single-pixel ELM simulation example for the Teller Road Mile 27 study site
 ### Advanced Demos
 NOTE!! These instructions will need to change with the modification of the input driver datasets !!
 
-[AK-K64 NGEE-site Custom Run - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64-Customized-Run)
-A custom single-pixel ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT directly to setup a custom K64 run with a user-selected number of spinup years
+[AK-K64 NGEE-site Custom Run - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64-NGEE-site-Customized-Run)
+A custom single-pixel ELM simulation example for the Kougarok Mile 64 study site, using data partially from intensive studies and GSWP3/Daymet4 meteorological data. This example shows how to run OLMT directly to setup a custom K64 run with a user-selected number of spinup years
 
-[AK-KG64 OLMT Ensemble - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Ensemble-Demo)
+[AK-K64G OLMT Ensemble - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Ensemble-Demo)
 A single-pixel ensemble ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT to setup a custom ensemble AK-KG64 run with a user-selected number of spinup years and the provided OLMT example parameter option file
