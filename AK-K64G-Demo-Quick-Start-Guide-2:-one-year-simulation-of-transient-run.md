@@ -9,7 +9,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 (4) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
-(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within. 
+(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within. AND you may notice that simulations would not be good if comparing to site-level observations. 
 
 **FIELD/LAB Researchers** can contribute a lot to make model reasonably well.
 
@@ -170,15 +170,28 @@ So, for this demo, it should be from 1850 to 1850, and showing like following, i
 <br>
 <br>
 
-**STEP 4. Interactively choose a variable from a dropdown box.** <br>
+**STEP 4. Interactively choose a variable, e.g. plant leaf Vcmax, from a dropdown box.** <br>
 
-- Scrolling up to move your mouse pointer to cell [4], like
+- Scrolling up to move your mouse pointer to cell `[4]`, like
+<br>
+![Screen Shot 2022-08-30 at 11 25 58 AM](https://user-images.githubusercontent.com/1952960/187477648-d77c02fe-60ee-4cf3-bcaf-7f6dcbfa7cd5.png)
 
-- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```VCMAX25TOP```, Canopy Top VcMax at 25 degree C:  
+<br>
+
+- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```VCMAX25TOP```, Canopy Top Vcmax at 25 degree C:  
+<br>
+![Screen Shot 2022-08-30 at 11 21 31 AM](https://user-images.githubusercontent.com/1952960/187476670-b3294190-453d-442c-a6a2-e41f043bec9d.png)
+
+<br>
 
 
 - AND, then Clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, it will plot like following:
+![Screen Shot 2022-08-30 at 11 27 54 AM](https://user-images.githubusercontent.com/1952960/187478127-609ef34f-2921-4de3-aa63-d0bbf0737ccd.png)
 
+***NOTE***, the above Figure appears only 2 PFTs, but actually 3 PFTs, two of which are exactly same (overlapped).
+
+<br>
+**AND**, NEXT we will try to modify parameters relevant to VCMAX25TOP, to match up with field measurements IF ANY. [See]().
 
 
 
