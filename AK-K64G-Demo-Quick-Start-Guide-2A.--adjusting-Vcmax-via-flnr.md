@@ -1,6 +1,6 @@
 ## NGEE-Arctic: AK-K64G simulation example 2A
 
-This example 2A runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `flnr`, fraction of leaf nitrogen in Rubisco, for adjusting leaf Vcmax.
+This example 2A runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `flnr`, fraction of leaf nitrogen in Rubisco, for adjusting leaf `Vcmax`.
 
 (1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
 
@@ -16,7 +16,7 @@ REPEAT (2)-(4), for purpose to obtain a reasonbly well Vcmax for targetting PFT(
 ### I. Parametering ELM Demo Example 2A
 
 
-**NOTE**, assuming that you've already done with [AK-64G Quick Start Guide 2. one year simulation of transient run]().
+**NOTE**, assuming that you've already done with [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
 
 AND, you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Such as following:
 
