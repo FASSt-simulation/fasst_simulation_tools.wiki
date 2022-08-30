@@ -9,7 +9,9 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 (4) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
-(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within. **FIELD/LAB Researchers** can contribute a lot to make model reasonably well.
+(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within. 
+
+**FIELD/LAB Researchers** can contribute a lot to make model reasonably well.
 
 ### I. Quick Start Example 2
 
@@ -70,7 +72,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
        
 (1) assuming you've already installed Docker and its Desktop App.
 
-(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](). And better (but not necessary) have practiced with [example here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)).
+(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)#step-1-download-docker-image-of-fasst_simulation_tools). And better (but not necessary) have practiced with [example here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)).
 
 <br>
 
@@ -123,22 +125,50 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 - Click-open the script file, `Plot_ELM_variable.ipynb`, it shall be showing:
 ![Screen Shot 2022-08-30 at 10 41 10 AM](https://user-images.githubusercontent.com/1952960/187466985-4ab9f283-bbef-47c6-88bf-ac33e5d90bfe.png)
 
+<br>
+<br>
+
+- ***EDIT*** a few things:
+
+(1) ELM output file name. <br>
+
+***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`. 
+
+
+EDIT notebook script, cell `[2]: ` FROM:
+![image](https://user-images.githubusercontent.com/1952960/187469508-60dac22d-a1a9-4fb1-a0fc-a7d837a8917b.png)
+
+<bf> TO:
+![Screen Shot 2022-08-30 at 10 55 09 AM](https://user-images.githubusercontent.com/1952960/187470697-8966b816-e93d-400b-8889-d5e563102edd.png)
 
 
 <br>
+(2) ELM output ***starting/ending*** years. <br> 
+
+SCROLLING down to cell `[5]`, and EDITING starting/ending years for plotting (shown in shade).
 <br>
-- *EDIT* a few things:
+![Screen Shot 2022-08-30 at 11 02 00 AM](https://user-images.githubusercontent.com/1952960/187473093-c31871d1-5ec5-4d1d-9b0e-5cce699514bb.png)
 
-(1) ELM output file name
+<br>
+
+So, for this demo, it should be from 1850 to 1850, and showing like following, if putting # in front of default to comment out WHILE adding/edding 2 new lines:
+
+![Screen Shot 2022-08-30 at 11 08 14 AM](https://user-images.githubusercontent.com/1952960/187473623-a5d02730-9ea8-4aa8-9ad8-085061698c37.png)
+<br>
+<br>
+<br>
 
 
-(2) ELM output starting/ending year
 
+- THEN, for an example, if click that fast-forward-like button
+![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
+, it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
 
+![Screen Shot 2022-08-30 at 11 13 36 AM](https://user-images.githubusercontent.com/1952960/187475343-996749ea-2df8-4e7e-8f42-ee8fab233c41.png)
 
-- For an example, if click that fast-forward-like button, it will run script in all-steps at once, and will plot ```**GPP**``` by default.
  
-
+<br>
+<br>
 
 **STEP 4. Interactively choose a variable from a dropdown box.** <br>
 
