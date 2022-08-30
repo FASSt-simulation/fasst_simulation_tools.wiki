@@ -132,6 +132,9 @@ THEN, it will plot like following:
 ![Screen Shot 2022-08-30 at 3 37 59 PM](https://user-images.githubusercontent.com/1952960/187528120-a55b68b0-f542-44c1-a43b-2a43a24de489.png)
 
 
-***YOU may notice*** what have changed, comparing to default run shown in [the previous Demo]().
+***YOU may notice*** what have changed, comparing to default run shown in [the previous Demo](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run#ii-visualizing-elm-outputs-in-jupyter-notebook).
 
-### REPEAT STEP 1 - 3, to obtain reasonably well VCMAX for this `13th` (c3_arctic_grass) PFT. THEN changing other concerned PFT(s).
+<br>
+<br>
+
+**REPEAT STEP 1 - 3, to obtain reasonably well VCMAX for this `13th` (c3_arctic_grass) PFT. THEN changing other concerned PFT(s).** <br>
