@@ -9,7 +9,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 (4) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
-(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within.  
+(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within. **FIELD/LAB Researchers** can contribute a lot to make model reasonably well.
 
 ### I. Quick Start Example 2
 
@@ -70,7 +70,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
        
 (1) assuming you've already installed Docker and its Desktop App.
 
-(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](). And better (but not necessary) have practiced with [example here]().
+(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](). And better (but not necessary) have practiced with [example here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)).
 
 <br>
 
@@ -107,16 +107,26 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 ***AS hinted***, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
 ![Screen Shot 2022-08-30 at 10 11 06 AM](https://user-images.githubusercontent.com/1952960/187459871-aab1798d-a281-400a-b754-8132e5b0ac02.png)
 
+<br>
+<br>
 
-***NOTE that:*** That blue-highlighted file, which is going to run in this example with a few editing.
+**STEP 3. Visualizing specified ELM output variable of customized starting/ending years.** <br>
+- Click-open LEFT pannel's scripts folder.
+![Screen Shot 2022-08-30 at 10 37 01 AM](https://user-images.githubusercontent.com/1952960/187466236-7a948b2f-0ea1-4fe7-a657-36d4fc791fc4.png)
+
+
+***NOTE that:*** That blue-highlighted file, `Plot_ELM_variable.ipynb`, which is going to run in this example with **a few editing**.
 
 <br>
 <br>
 
-**STEP 3. Visualizing specified ELM output variable of customized starting/ending year.** <br>
+- Click-open the script file, `Plot_ELM_variable.ipynb`, it shall be showing:
+![Screen Shot 2022-08-30 at 10 41 10 AM](https://user-images.githubusercontent.com/1952960/187466985-4ab9f283-bbef-47c6-88bf-ac33e5d90bfe.png)
 
-- Click-open the script file, `Plotting_ELM_variable.ipynb`, it shall be showing:
 
+
+<br>
+<br>
 - *EDIT* a few things:
 
 (1) ELM output file name
