@@ -84,6 +84,8 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
 ```
 
+<br>
+
 OR, by pressing `UP-ARROW` key one time (to get the same command as used before), as following:
 
 <img width="754" alt="Screen Shot 2022-08-30 at 3 13 23 PM" src="https://user-images.githubusercontent.com/1952960/187523793-73102d58-2c92-477c-bb52-e70e0bc892b6.png">
@@ -93,24 +95,15 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 <br>
 
 **STEP 3. Visualizing new ELM output variable, VCMAX25TOP, and/or others.** <br>
-- Click-open LEFT pannel's scripts folder again.
-![Screen Shot 2022-08-30 at 10 37 01 AM](https://user-images.githubusercontent.com/1952960/187466236-7a948b2f-0ea1-4fe7-a657-36d4fc791fc4.png)
+
+- AFTER STEP 2 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable.ipynb` file again. And move starting cell to `[1]`.
+
+![Screen Shot 2022-08-30 at 3 21 30 PM](https://user-images.githubusercontent.com/1952960/187525780-63878a29-e6c8-47f5-90bb-0295e8623515.png)
 
 
-***NOTE that:*** That blue-highlighted file, `Plot_ELM_variable.ipynb`, which is going to run in this example with **a few editing**.
 
-<br>
-<br>
-
-- Click-open the script file, `Plot_ELM_variable.ipynb`, it shall be showing:
-![Screen Shot 2022-08-30 at 10 41 10 AM](https://user-images.githubusercontent.com/1952960/187466985-4ab9f283-bbef-47c6-88bf-ac33e5d90bfe.png)
-
-
-- THEN, for an example, if click that fast-forward-like button
-![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
+- THEN, for an example, if click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
 , it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
-
-![Screen Shot 2022-08-30 at 11 13 36 AM](https://user-images.githubusercontent.com/1952960/187475343-996749ea-2df8-4e7e-8f42-ee8fab233c41.png)
 
 - Scrolling up to move your mouse pointer to cell `[4]`, like
 <br>
@@ -126,6 +119,19 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 <br>
 
 
-- AND, then Clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, it will plot like following:
-![Screen Shot 2022-08-30 at 11 27 54 AM](https://user-images.githubusercontent.com/1952960/187478127-609ef34f-2921-4de3-aa63-d0bbf0737ccd.png)
+- AND, then Clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, 
 
+OR, Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`:
+
+![Screen Shot 2022-08-30 at 3 42 08 PM](https://user-images.githubusercontent.com/1952960/187528910-764eedb7-edd9-4577-9c02-58db09b81846.png)
+
+
+
+THEN, it will plot like following:
+
+![Screen Shot 2022-08-30 at 3 37 59 PM](https://user-images.githubusercontent.com/1952960/187528120-a55b68b0-f542-44c1-a43b-2a43a24de489.png)
+
+
+***YOU may notice*** what have changed, comparing to default run shown in [the previous Demo]().
+
+### REPEAT STEP 1 - 3, to obtain reasonably well VCMAX for this `13th` (c3_arctic_grass) PFT. THEN changing other concerned PFT(s).
