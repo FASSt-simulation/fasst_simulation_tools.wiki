@@ -5,9 +5,13 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 (2) It will copy 4 default ELM point input files, namely 'domain.nc', 'surfdata.nc', 'surfdata.pftdyn.nc', and 'clm_parameters.nc', to a temporary work directory for purpose of user modification.
 
-(3) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
+(3) The model run will output user-specified variables and for individual PFT if variable(s) are for plants. An example user namelist for such a purpose is in the temporary work directory as well. 
 
-### Quick Start Example 2
+(4) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
+
+(5) ***Keep in mind*** that this demo is configured with ELM default input data of one half-degree grid which NGEE KM64 Site located within.  
+
+### I. Quick Start Example 2
 
 **NOTE** Step 1 - 3 optional, if you've already done following AK-K64G Demo Quick Start Example.
 
@@ -57,3 +61,84 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 ```
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
 ```
+
+<br>
+
+### II. Visualizing elm outputs in jupyter notebook
+
+***NOTE:*** 
+       
+(1) assuming you've already installed Docker and its Desktop App.
+
+(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](). And better (but not necessary) have practiced with [example here]().
+
+<br>
+
+**STEP 1. (OPTIONAL) inspecting ELM run results in Docker Desktop App.** <br>
+
+ - Click to open 'elmoutput', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
+
+***NOTE:*** the slightly-whiten file ```My_AK-K64G_ICB20TRCNPRDCTCBC.elm.h0.1850-01-01-00000.nc``` is elm output for year 1850, and will be for visualizing.
+![Screen Shot 2022-08-30 at 9 38 07 AM](https://user-images.githubusercontent.com/1952960/187452053-6d333c28-4365-4042-a421-11177940c372.png)
+
+ - Click left-pannel 'Volume' and then click to open 'elmwork', and then click UPPER/LEFT Tab ```DATA```, under which a few files will show like following, if unfolded. Later we will try to modify some in jupyter notebook:
+
+![Screen Shot 2022-08-30 at 9 42 12 AM](https://user-images.githubusercontent.com/1952960/187452942-901c231a-0910-4a99-b605-4ec87426b297.png)
+ 
+
+<br>
+<br>
+
+**STEP 2. Launch/run docker 'fasst_simuation_tools'.** <br>
+
+***In a NEW Terminal***, type the following command (OR, when you moving mouse pointer over the following, a 'copy' ibutton will show up and click it to copy, and then Paste it into Terminal):
+```
+docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
+```
+
+<br>
+
+***if successful***, the following message will show in your terminal window,
+<img width="813" alt="Screen Shot 2022-08-30 at 10 06 25 AM" src="https://user-images.githubusercontent.com/1952960/187459010-bbfe94b3-1886-4eb7-939e-8483178c93d0.png">
+
+
+<br>
+
+***AS hinted***, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
+![Screen Shot 2022-08-30 at 10 11 06 AM](https://user-images.githubusercontent.com/1952960/187459871-aab1798d-a281-400a-b754-8132e5b0ac02.png)
+
+
+***NOTE that:*** That blue-highlighted file, which is going to run in this example with a few editing.
+
+<br>
+<br>
+
+**STEP 3. Visualizing specified ELM output variable of customized starting/ending year.** <br>
+
+- Click-open the script file, `Plotting_ELM_variable.ipynb`, it shall be showing:
+
+- *EDIT* a few things:
+
+(1) ELM output file name
+
+
+(2) ELM output starting/ending year
+
+
+
+- For an example, if click that fast-forward-like button, it will run script in all-steps at once, and will plot ```**GPP**``` by default.
+ 
+
+
+**STEP 4. Interactively choose a variable from a dropdown box.** <br>
+
+- Scrolling up to move your mouse pointer to cell [4], like
+
+- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```VCMAX25TOP```, Canopy Top VcMax at 25 degree C:  
+
+
+- AND, then Clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, it will plot like following:
+
+
+
+
