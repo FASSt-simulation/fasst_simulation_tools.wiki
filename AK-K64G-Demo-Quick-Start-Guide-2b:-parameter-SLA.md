@@ -38,7 +38,7 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 ![Screen Shot 2022-08-30 at 4 26 00 PM](https://user-images.githubusercontent.com/1952960/187537694-d658908a-750e-47b0-9189-614c7056691b.png)
 
-***NOTE*** that, in this Demo, we will show how to customize `user_nl_elm`, for output variable `LEAFC`, leaf biomass C, which originally not meant to output, as shown in STEP 2.
+***NOTE*** that, in this Demo, we will aslo show how to customize `user_nl_elm`, for output variable `LEAFC`, leaf biomass C, which originally not meant to output, as shown in STEP 2.
 
 - Scrolling down the file `clm_params.txt` to `Line 170-172` (shown in shaded), where are the header information of parameter `slatop`. <br>
 
@@ -57,7 +57,7 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 ![Screen Shot 2022-08-30 at 4 51 15 PM](https://user-images.githubusercontent.com/1952960/187540773-7e1fd283-888d-436c-8b3b-6afd67e1e2fe.png)
 
 
-***NOTE*** that Jupyter Notebook text editor will automatically save this modified `clm_params.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s). **AND** for such a behavior in Jupyter notebook, if we do this editing after what changed of parameter `flnr` in [AK-K64G Demo Quick Guide 2A: parameter Vcmax via flnr](), `clm_params.txt` would be changed already for 'flnr'.
+***NOTE*** that Jupyter Notebook text editor will automatically save this modified `clm_params.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s). **AND** for such a behavior in Jupyter notebook, if we do this editing after what changed of parameter `flnr` in [AK-K64G Demo Quick Guide 2A: adjusting Vcmax via flnr](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:--adjusting-Vcmax-via-flnr), `clm_params.txt` would be changed already for 'flnr'.
 
 ![Screen Shot 2022-08-30 at 3 01 23 PM](https://user-images.githubusercontent.com/1952960/187521042-2e94c1a2-19c0-4116-afca-5102492627ef.png)
 
