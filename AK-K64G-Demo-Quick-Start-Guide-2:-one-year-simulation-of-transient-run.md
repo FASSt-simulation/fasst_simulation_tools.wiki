@@ -180,7 +180,7 @@ So, for this demo, it should be from 1850 to 1850, and showing like following, i
 
 - By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```VCMAX25TOP```, Canopy Top Vcmax at 25 degree C:  
 <br>
-![Screen Shot 2022-08-30 at 11 21 31 AM](https://user-images.githubusercontent.com/1952960/187476670-b3294190-453d-442c-a6a2-e41f043bec9d.png)
+![Screen Shot 2022-08-30 at 11 39 38 AM](https://user-images.githubusercontent.com/1952960/187480757-97bd0651-8d57-4194-b275-aed5ce2564f3.png)
 
 <br>
 
@@ -190,7 +190,7 @@ So, for this demo, it should be from 1850 to 1850, and showing like following, i
 
 ***NOTE***, the above Figure appears only 2 PFTs, but actually 3 PFTs, two of which are exactly same (overlapped).
 
-<br>
+
 **AND**, NEXT we will try to modify parameters relevant to VCMAX25TOP, to match up with field measurements IF ANY. [See]().
 
 
