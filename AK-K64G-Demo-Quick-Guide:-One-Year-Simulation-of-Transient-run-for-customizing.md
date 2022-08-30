@@ -43,7 +43,7 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 <br>
 <br>
 
-**Step 5. Run the model of ***1 year transient simulation*** using OLMT** <br>
+**Step 5. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
 * This example uses the built-in example script ```OLMT_docker_transient_oneyear.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
 
