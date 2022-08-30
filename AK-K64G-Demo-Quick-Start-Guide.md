@@ -1,7 +1,7 @@
 ## NGEE-Arctic: AK-K64G simulation example
 This example runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
-### Quick Start Example
+### Quick Start Example 1
 
 **Step 1. Download or update your local copy of the ELM Docker container** <br>
 
@@ -21,7 +21,7 @@ docker volume create elmdata
 docker volume create elmoutput
 ```
 
-### Step 4. Download the met forcing datasets. 
+**Step 4. Download the met forcing datasets.** <br>
 * This only needs to be done once and can be reused for subsequent ELM simulations as long as you maintain the elmdata volume
 
 ```
@@ -30,7 +30,7 @@ elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee \
 /scripts/download_elm_singlesite_forcing_data.sh
 ```
 
-### Step 5. Run the model using OLMT.
+**Step 5. Run the model using OLMT.** <br>
 * This example uses the built-in script OLMT_docker_example.sh to setup the simulation for the AK-BEOG (Utqiagvik BEO site) and set the options, including the number of AD and final spinup simulation years before running the transient simulation
 
 ```
