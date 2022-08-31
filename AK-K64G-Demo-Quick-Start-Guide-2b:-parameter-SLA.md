@@ -50,12 +50,11 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 ![Screen Shot 2022-08-30 at 4 45 17 PM](https://user-images.githubusercontent.com/1952960/187539899-f1dd1f98-781f-495e-a390-f39ac56d2058.png)
 
 
-- For an example, modify default value of `0.03` of the `13th (c3_arctic_grass)`, to `0.04` (m2/gC leaf), i.e. thinner leaf per biomass. 
+- For an example, modify default value of `0.03` of the `13th (c3_arctic_grass)`, to `0.0165` (m2/gC leaf), i.e. thicker leaf per biomass. 
 
 ***NOTE:*** this value here is totally assumed, implying USER should obtain its real value from field/lab works or literature studies. 
 
-![Screen Shot 2022-08-30 at 4 51 15 PM](https://user-images.githubusercontent.com/1952960/187540773-7e1fd283-888d-436c-8b3b-6afd67e1e2fe.png)
-
+<img width="1280" alt="Screen Shot 2022-08-30 at 10 14 20 PM" src="https://user-images.githubusercontent.com/1952960/187578267-5fda8989-b0e9-4f12-a2c5-1a0ea86e6814.png">
 
 ***NOTE*** that Jupyter Notebook text editor will automatically save this modified `clm_params.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s). **AND** for such a behavior in Jupyter notebook, if we do this editing after what changed of parameter `flnr` in [AK-K64G Demo Quick Guide 2A: adjusting Vcmax via flnr](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:--adjusting-Vcmax-via-flnr), `clm_params.txt` would be changed already for 'flnr'.
 
@@ -93,11 +92,10 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 <img width="754" alt="Screen Shot 2022-08-30 at 3 13 23 PM" src="https://user-images.githubusercontent.com/1952960/187523793-73102d58-2c92-477c-bb52-e70e0bc892b6.png">
 
-
 <br>
 <br>
 
-**STEP 4. Visualizing new ELM output variable, VCMAX25TOP, and/or others.** <br>
+**STEP 4. Visualizing newly-simulated ELM output variable, `TLAI`, `LEAFC`, and/or others.** <br>
 
 - AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable.ipynb` file again. And move starting cell to `[1]`.
 
@@ -105,39 +103,32 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 
 
-- THEN, for an example, if click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
+- THEN, click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
 , it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
 
-- Scrolling up to move your mouse pointer to cell `[4]`, like
-<br>
-![Screen Shot 2022-08-30 at 11 25 58 AM](https://user-images.githubusercontent.com/1952960/187477648-d77c02fe-60ee-4cf3-bcaf-7f6dcbfa7cd5.png)
-
+- Scrolling up to move your mouse pointer to cell `[4]`, and clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```TLAI```, total leaf area index:  
 <br>
 
-- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```VCMAX25TOP```, Canopy Top Vcmax at 25 degree C:  
-<br>
-
-![Screen Shot 2022-08-30 at 11 39 38 AM](https://user-images.githubusercontent.com/1952960/187480757-97bd0651-8d57-4194-b275-aed5ce2564f3.png)
+<img width="1281" alt="Screen Shot 2022-08-30 at 10 49 12 PM" src="https://user-images.githubusercontent.com/1952960/187582685-ce62770e-a3d6-409c-b807-53f4bf93ed01.png">
 
 <br>
 
 
-- AND, then Clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, 
-
-OR, Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`:
+- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`:
 
 ![Screen Shot 2022-08-30 at 3 42 08 PM](https://user-images.githubusercontent.com/1952960/187528910-764eedb7-edd9-4577-9c02-58db09b81846.png)
 
 
-
 THEN, it will plot like following:
 
-![Screen Shot 2022-08-30 at 3 37 59 PM](https://user-images.githubusercontent.com/1952960/187528120-a55b68b0-f542-44c1-a43b-2a43a24de489.png)
-
-
-***YOU may notice*** what have changed, comparing to default run shown in [the previous Demo](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run#ii-visualizing-elm-outputs-in-jupyter-notebook).
+<img width="1279" alt="Screen Shot 2022-08-30 at 10 49 36 PM" src="https://user-images.githubusercontent.com/1952960/187582890-21721d18-30fc-465c-bf6b-3ced5505d813.png">
 
 <br>
+
+FOR `LEAFC`, we can do similarly to show as following: <br>
+
+<img width="1278" alt="Screen Shot 2022-08-30 at 10 50 18 PM" src="https://user-images.githubusercontent.com/1952960/187583293-3dedc8bf-b372-47fb-910a-abbb6e54da55.png">
+
 <br>
 
-**REPEAT STEP 1 - 3, to obtain reasonably well VCMAX for this `13th` (c3_arctic_grass) PFT. THEN changing other concerned PFT(s).** <br>
+**REPEAT STEP 1 - 4, to obtain reasonably well LAI and leaf biomass for this `13th` (c3_arctic_grass) PFT. THEN changing other concerned PFT(s).** <br>
