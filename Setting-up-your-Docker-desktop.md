@@ -1,24 +1,29 @@
 
 # 1. Download the docker desktop app 
 *    This can be found at: https://docs.docker.com/get-docker/ 
-*    Note that this download will likely take 2-3 minutes
+This download will likely take 2-3 minutes
 
 ***
 
 # 2. Install Docker desktop on your computer 
-*    Note that this will require having administrative privileges on your computer
-*    Open the Docker Desktop Installer that you downloaded
+*    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer
 *    When/if prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
+*    There will be a lot of code whizzing by as files are unpacked and the like
+* Close the installation box when it is done
    
 ***
 
 # 3. Open Docker Desktop app and modify the "resources" options 
-*    Go to Setting by opening the gear symbol in the upper right hand corner of the Docker app
+*  Open Docker Desktop. In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"
+* Skip the Docker tutorial.
+* Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
 *    Select "Filesharing" tab on the left-hand menu under "Advanced"
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".
+* When you are done the Resources file sharing table should look something like this (with your username & address)
+![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG)
+* Hit the "X" on the top bar across from Settings to go back to the main Docker screen
 
-![Screen Shot 2022-08-11 at 2 01 53 PM](https://user-images.githubusercontent.com/3067369/184208021-14b67b40-7635-4dbe-a4a7-9814813cf4b4.png)
 
 
 ***
@@ -45,19 +50,21 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
  
 * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
 * In the terminal window type `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` and hit enter
-* Note that this download will take about 10 minutes. If it is going well, your terminal window will show progress with a series of right pointing arrows that extend to the right during each file's download.
+* Note that this download will take about 10 minutes. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
+
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
 * When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee" (TAG column).
+
 ![image](https://user-images.githubusercontent.com/72757494/183972786-a37c5c49-6af4-4f92-b1b6-cdc37c96804a.png)
  
-
 ***
+6. Download meteorological data
+
+
+
+
 
 *Verity needs to add met data download, aka 
 https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data*
 ***
 
-Remaining items on this how-to that Shawn originally listed but verity did not know how to incorporate:
-* What terminal(s) to use on different OSs for running docker commands
-* Housekeeping
-* How to clean up, e.g. docker system prune
