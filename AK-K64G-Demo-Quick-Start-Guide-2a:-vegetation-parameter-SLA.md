@@ -1,4 +1,4 @@
-## NGEE-Arctic: AK-K64G simulation example 2 - parameterization A
+## NGEE-Arctic: AK-K64G simulation example 2 - parameterization
 
 This example 2B runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `slatop`, Specific Leaf Area (SLA) at top canopy (unit: m2/gC).
 
@@ -12,7 +12,7 @@ This example 2B runs a single-point, extracted from half-degree Global data, ELM
 
 
 
-### I. Parametering ELM Demo Example 2B
+### I. Parametering ELM Demo Example A
 
 
 **NOTE**, assuming that you've already done with [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
