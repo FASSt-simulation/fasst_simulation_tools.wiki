@@ -1,7 +1,6 @@
 
 # 1. Download the Docker Desktop Application 
-*    This can be found at: https://docs.docker.com/get-docker/ 
-This download will likely take 2-3 minutes
+*    This download will likely take 2-3 minutes and can be accessed at: https://docs.docker.com/get-docker/ 
 
 ***
 
