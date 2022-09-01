@@ -1,4 +1,4 @@
-## NGEE-Arctic: AK-K64G simulation example 2B
+## NGEE-Arctic: AK-K64G simulation example 2 - parameterization A
 
 This example 2B runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `slatop`, Specific Leaf Area (SLA) at top canopy (unit: m2/gC).
 
