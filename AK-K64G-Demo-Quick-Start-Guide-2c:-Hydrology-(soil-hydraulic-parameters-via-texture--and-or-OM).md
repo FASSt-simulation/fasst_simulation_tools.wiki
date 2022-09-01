@@ -128,7 +128,6 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 - AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable.ipynb` file again. And move starting cell to `[1]`.
 
 
-
 - THEN, for an example, if click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
 , it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
 
@@ -137,33 +136,27 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 <br>
 
-- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```H2OSOI```:  
-<br>
+- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```H2OSOI```.  
 
-
-<br>
-
-
-- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`:
-
-![Screen Shot 2022-08-30 at 3 42 08 PM](https://user-images.githubusercontent.com/1952960/187528910-764eedb7-edd9-4577-9c02-58db09b81846.png)
-
-
+- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`
 
 THEN, it will plot like following:
 
+<img width="1112" alt="Screen Shot 2022-09-01 at 12 11 23 AM" src="https://user-images.githubusercontent.com/1952960/187830275-f8465b10-017f-42de-a844-69afdb18b6a7.png">
 
+***YOU may notice*** what have changed, comparing to that in STEP 1, especially first layer (in blue line). 
 
-***YOU may notice*** what have changed, comparing to that in STEP 1. 
+<br>
 
-***YOU may check other variable simulated by ELM.
+***YOU may check other variable, such as `TSOI` (soil temperature by layers), simulated by ELM.***
 
+<img width="1110" alt="Screen Shot 2022-09-01 at 12 12 02 AM" src="https://user-images.githubusercontent.com/1952960/187830474-98431fe5-37de-46a0-a572-9612fc4d56f4.png">
 
 
 <br>
 <br>
 
-**REPEAT STEP 2 - 4, by changing those values, either for testing or by real field data, to obtain reasonably well soil moisture, matrical potential, or soil temperaure for site.** <br>
+**REPEAT STEP 2 - 4, by changing those values, either by tuning or by real field data, to obtain reasonably well soil moisture, matrical potential, or soil temperaure for site.** <br>
 
 **FINALLY**, save modified `surfdata.nc` into your file systems, like following (back to Docker App)
 
