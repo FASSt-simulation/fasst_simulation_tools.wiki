@@ -70,16 +70,21 @@ Option 2: Advanced, download a copy of the meteorological data to your computer
 * Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
 `mkdir -p ~/scratch/elmdata`
 Note that the terminal window will spit back an address for this new folder that looks like this
+
 ![image](https://user-images.githubusercontent.com/72757494/188017466-4dd66884-e841-40de-aceb-c615a6cafd42.png)
 
 
-* Download the data to this location by typing the following code BUT modifying the folder location to match the address on your computer for the folder elm data (bold text)
-`docker run -t -i --hostname=docker --user modeluser -v **C:/Users/vsi/scratch/**elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` 
+* Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives (Ie, remove and replace C:/Users/vsi/scratch/)
+
+`docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` 
+* If this is working you will see lot of lines of code ending in .nc flash by
+* The download will pause at one point and ask if you want to replace or a file. Hit y and enter
+* When you are done, the terminal will read *** DONE***
+* Navigate to the elmdata folder on your computer and check that it is full of data (should be 1.22GB in size)
 
 
-
-
-*Verity needs to add met data download, aka 
-https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data*
 ***
+CONGRATULATIONS you are ready for the NGEE Arctic Modex workshop!
+
+![image](https://user-images.githubusercontent.com/72757494/188019766-64b69c9f-de6d-4b82-acb4-a41919946fa1.png)
 
