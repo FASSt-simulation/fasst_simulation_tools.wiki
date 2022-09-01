@@ -22,7 +22,7 @@ REPEAT (2)-(4), for purpose to obtain a reasonbly well GPP simulation for site, 
 
 AND,
  
-(2)you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Your laptop layout should be in some ways like in [Parametering ELM Demo Example A]()
+(2)you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Your laptop layout should be in some ways like in [Parametering ELM Demo Example A](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Vegetation-(leaf-property-SLA)#i-parametering-elm-demo-example-a)
 
 
  
