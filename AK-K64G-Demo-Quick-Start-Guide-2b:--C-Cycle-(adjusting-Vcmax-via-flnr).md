@@ -1,19 +1,19 @@
 ## NGEE-Arctic: AK-K64G simulation example 2 - Parameterization
 
-This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-provided soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`,  to change ELM soil hydraulic parameters (namely Clapp-Hornberger Equations). These also would change soil thermal properties as well.
+This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-tuned parameter, `flnr`, Fraction of Leaf Nitrogen in Rubisco, to adjust specific PFT's photosynthesis parameter Vcmax, namely VCMAX25TOP (top canopy Vcmax at 25 degree C ) in ELM.
 
 (1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
 
-(2) It will modify 'surfdata.nc', ELM's land surface properties, in a temporary work directory.
+(2) It will modify 'clm_params.nc', parameter file for ELM to read, in a temporary work directory.
 
-(3) Re-run ELM, using newly-generated 'surfdata.nc'. 
+(3) Re-run ELM, using newly-generated 'clm_params.nc'. 
 
-(4) Check soil matrical potential (or soil water content, or soil temperature) output in jupyter notebook. 
+(4) Check specified PFT VCMAX25TOP (or GPP/NEP/NEE) output in jupyter notebook. 
 
-REPEAT (2)-(4), for purpose to obtain a reasonbly well thermal-hydrological simulations for site. <br>
+REPEAT (2)-(4), for purpose to obtain a reasonbly well GPP simulation for site, or Vcmax if observed. <br>
 
 
-### I. Parametering ELM Demo Example C
+### I. Parametering ELM Demo Example B
 
 
 **NOTE**, assuming that 
@@ -26,18 +26,18 @@ AND,
 
 
  
-**STEP 1. Modifying ELM soil physical propertie, `sand`, `clay`, and/or `soil organic carbon`** <br>
+**STEP 1. Modifying ELM PFT's leaf rubisco N fraction, `flnr`, to adjust VCMAX25TOP** <br>
 
 - Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder /work/, like following:
 
 ![Screen Shot 2022-08-30 at 2 04 53 PM](https://user-images.githubusercontent.com/1952960/187510891-bf297cc5-37b7-498c-8a6d-74078fc842e8.png)
 
-- Click open folder `work`, and one file, `surfdata.txt`, like following:
+- Click open folder `work`, and one file, `clm_params.txt`, like following:
 
 
 ![Screen Shot 2022-08-30 at 2 10 26 PM](https://user-images.githubusercontent.com/1952960/187511925-acd6bbb8-3c3e-4490-afbd-1476f16c8f02.png)
 
-***NOTE*** that `surfdata.txt` is an ASCII file converted from `surfdata.nc` which actually read by ELM, and editable in juypter notebook text editor. 
+***NOTE*** that `clm_params.txt` is an ASCII file converted from `clm_params.nc` which actually read by ELM, and editable in juypter notebook text editor. 
 
 - Scrolling down the file `clm_params.txt` to `Line 375-378` (shown in shade), where are the header information of parameter `flnr`. <br>
 ![Screen Shot 2022-08-30 at 2 35 19 PM](https://user-images.githubusercontent.com/1952960/187516677-5270a7a1-6455-4fc9-88a9-0f11f97d97d9.png)
