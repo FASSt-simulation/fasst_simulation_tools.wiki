@@ -69,7 +69,7 @@ AND,
 
 (1) The 3 data blocks, for 3 properties respectively, have 10 values each. Those 10 values are for 10 soil layers (of one grid cell). 
 
-(2) By default, the bottom depth of layers, from ground surface, are: 
+(2) By default, the bottom depth (meters) of layers, from ground surface, are: 
 ```
 1.7512817916255204E-002
 4.5091787175931458E-002
@@ -91,7 +91,7 @@ AND,
 
 <br>
 
-To, `129.9990416468083`, a value nearly representing peat (130 kgm3 at maximum in ELM). 
+To, `129.9990416468083`, a value nearly representing peat (130 kg m-3 at maximum in ELM). 
 
 <img width="1110" alt="Screen Shot 2022-08-31 at 11 39 27 PM" src="https://user-images.githubusercontent.com/1952960/187827401-2bcfc2c5-b606-4997-bf68-b06cc5779169.png">
 
