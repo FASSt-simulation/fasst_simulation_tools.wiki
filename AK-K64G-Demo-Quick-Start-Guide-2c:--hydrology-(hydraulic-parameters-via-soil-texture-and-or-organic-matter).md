@@ -1,53 +1,43 @@
 ## NGEE-Arctic: AK-K64G simulation example 2 - Parameterization
 
-This example 2A runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `flnr`, fraction of leaf nitrogen in Rubisco, for adjusting leaf `Vcmax`.
+This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-provided soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`,  to change ELM soil hydraulic parameters (namely Clapp-Hornberger Equations). These also would change soil thermal properties as well.
 
 (1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
 
-(2) It will modify 'clm_params.nc', in a temporary work directory.
+(2) It will modify 'surfdata.nc', ELM's land surface properties, in a temporary work directory.
 
-(3) Re-run ELM, using newly-generated 'clm_params.nc'. 
+(3) Re-run ELM, using newly-generated 'surfdata.nc'. 
 
-(4) Check Vcmax output in jupyter notebook. 
+(4) Check soil matrical potential (or soil water content, or soil temperature) output in jupyter notebook. 
 
-REPEAT (2)-(4), for purpose to obtain a reasonbly well Vcmax for targetting PFT(s). <br>
-
-
-### I. Parametering ELM Demo Example B
+REPEAT (2)-(4), for purpose to obtain a reasonbly well thermal-hydrological simulations for site. <br>
 
 
-**NOTE**, assuming that you've already done with [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
-
-AND, you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Your laptop layout should be in some ways like following:
-
-***TWO Terminal windows:*** <br>
+### I. Parametering ELM Demo Example C
 
 
-<img width="1262" alt="Screen Shot 2022-08-30 at 12 29 14 PM" src="https://user-images.githubusercontent.com/1952960/187508089-79e8d70d-03ee-4078-94ed-8a30b8250226.png">
+**NOTE**, assuming that 
 
+(1) you've already done with [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
 
-***ELM visualizing Jupyter notebook in internet brower & Docker App:*** <br>
-![Screen Shot 2022-08-30 at 12 29 14 PM (2)](https://user-images.githubusercontent.com/1952960/187508344-d960c6bf-bba6-423e-8f83-f9f68f5c1e60.png)
-
-
+AND,
+ 
+(2)you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Your laptop layout should be in some ways like in [Parametering ELM Demo Example A]()
 
 
  
-**STEP 1. Modifying ELM parameter, `flnr`, for adjusting Vcmax.** <br>
+**STEP 1. Modifying ELM soil physical propertie, `sand`, `clay`, and/or `soil organic carbon`** <br>
 
-- Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to home, like following:
+- Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder /work/, like following:
 
 ![Screen Shot 2022-08-30 at 2 04 53 PM](https://user-images.githubusercontent.com/1952960/187510891-bf297cc5-37b7-498c-8a6d-74078fc842e8.png)
 
-
-***NOTE*** that 2 blue-highlighted folders, which in this demo we may switch back/forth betweenlater.
-
-- Click open folder `work`, and one of files for ELM parameters, `clm_params.txt`, like following:
+- Click open folder `work`, and one file, `surfdata.txt`, like following:
 
 
 ![Screen Shot 2022-08-30 at 2 10 26 PM](https://user-images.githubusercontent.com/1952960/187511925-acd6bbb8-3c3e-4490-afbd-1476f16c8f02.png)
 
-***NOTE*** that `clm_params.txt` is an ASCII file converted from `clm_params.nc` which actually read by ELM, and editable in juypter notebook text editor. 
+***NOTE*** that `surfdata.txt` is an ASCII file converted from `surfdata.nc` which actually read by ELM, and editable in juypter notebook text editor. 
 
 - Scrolling down the file `clm_params.txt` to `Line 375-378` (shown in shade), where are the header information of parameter `flnr`. <br>
 ![Screen Shot 2022-08-30 at 2 35 19 PM](https://user-images.githubusercontent.com/1952960/187516677-5270a7a1-6455-4fc9-88a9-0f11f97d97d9.png)
