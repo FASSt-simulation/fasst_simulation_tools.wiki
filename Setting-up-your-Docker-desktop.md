@@ -1,11 +1,11 @@
 
-# 1. Download the docker desktop app 
+# 1. Download the Docker Desktop Application 
 *    This can be found at: https://docs.docker.com/get-docker/ 
 This download will likely take 2-3 minutes
 
 ***
 
-# 2. Install Docker desktop on your computer 
+# 2. Install Docker Desktop on Your Computer 
 *    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer
 *    When/if prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
 *    There will be a lot of code whizzing by as files are unpacked and the like
@@ -13,7 +13,7 @@ This download will likely take 2-3 minutes
    
 ***
 
-# 3. Open Docker Desktop app and modify the "resources" options 
+# 3. Open Docker Desktop and Modify Settings 
 *  Open Docker Desktop. In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"
 * Skip the Docker tutorial.
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app
@@ -28,7 +28,7 @@ This download will likely take 2-3 minutes
 
 ***
 
-# 4. Defining docker volumes (2 different options)
+# 4. Defining Docker Volumes (2 options)
    Option 1: Graphically
    * In the Docker desktop app, select the "Volumes" tab on the left-hand menu
    * Click the "Create (+)" button the upper right-hand corner
@@ -46,7 +46,7 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
 
 ***
 
-# 5. Download Docker container
+# 5. Download Docker Container (2 options)
  
 * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
 * In the terminal window type `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` and hit enter
@@ -58,13 +58,14 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
 ![image](https://user-images.githubusercontent.com/72757494/183972786-a37c5c49-6af4-4f92-b1b6-cdc37c96804a.png)
  
 ***
-6. Download meteorological data
+# 6. Download meteorological data
+
 Option 1: Basic functionality
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type `docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` and hit enter
 * If this is working, you should see the download progressing with arrows bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/188010818-fb747122-b24a-41de-8894-13002ee6a735.png)
-* 
+* When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at 1.2GB
 
 Option 2: Advanced, download a copy of the meteorological data to your computer
 * Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
@@ -84,7 +85,8 @@ Note that the terminal window will spit back an address for this new folder that
 
 
 ***
-CONGRATULATIONS you are ready for the NGEE Arctic Modex workshop!
+# CONGRATULATIONS 
+You are ready for the NGEE Arctic Modex workshop!
 
 ![image](https://user-images.githubusercontent.com/72757494/188019766-64b69c9f-de6d-4b82-acb4-a41919946fa1.png)
 
