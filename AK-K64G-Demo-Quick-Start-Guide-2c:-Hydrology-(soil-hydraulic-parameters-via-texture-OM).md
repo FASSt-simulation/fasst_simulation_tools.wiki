@@ -1,0 +1,170 @@
+## NGEE-Arctic: AK-K64G simulation example 2 - Parameterization
+
+This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-provided soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`,  to allow ELM derive its soil hydraulic (and thermal) parameters, namely Clapp-Hornberger constants. 
+
+(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
+
+(2) It will modify 'surfdata.nc', land surface properties for ELM to read, in a temporary work directory.
+
+(3) Re-run ELM, using newly-generated 'surfdata.nc'. 
+
+(4) Check soil moisture or temperature output in jupyter notebook. 
+
+REPEAT (2)-(4), for purpose to obtain a reasonbly well soil moisture simulation for site if observed. <br>
+
+
+### I. Parametering ELM Demo Example C
+
+
+**NOTE**, assuming that 
+
+(1) you've already done with [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
+
+AND,
+ 
+(2)you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Your laptop layout should be in some ways like in [Parametering ELM Demo Example A](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Vegetation-(leaf-property-SLA)#i-parametering-elm-demo-example-a)
+
+
+**STEP 1. Prior to modification, inspect soil moisture simulation in Jupyter Notebook, such as following:
+
+
+- Chose `H2OSOI`, volume fraction of soil water (for all soil layers), from drop-down box. 
+<img width="1114" alt="Screen Shot 2022-08-31 at 11 05 26 PM" src="https://user-images.githubusercontent.com/1952960/187823571-562f2003-fbbe-4e8c-8b6c-26037e5c8bdf.png">
+
+<br>
+
+- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`.
+
+<img width="1115" alt="Screen Shot 2022-08-31 at 11 06 01 PM" src="https://user-images.githubusercontent.com/1952960/187824003-196af0cb-a2a0-4e34-b1ad-51765c25acc5.png">
+
+
+<br>
+ 
+**STEP 2. Modifying ELM soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`, to adjust hydraulic parameters** <br>
+
+- if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder /work/, like following:
+
+<img width="1114" alt="Screen Shot 2022-08-31 at 11 12 53 PM" src="https://user-images.githubusercontent.com/1952960/187824262-8f3c8c45-341c-45c7-a75c-36c0764c02b9.png">
+
+<br>
+
+- Click open file, `surfdata.txt`, like following:
+
+<img width="1225" alt="Screen Shot 2022-08-31 at 11 13 20 PM" src="https://user-images.githubusercontent.com/1952960/187824321-fd8f8788-0153-4c5d-b2b9-b789a690fa87.png">
+
+
+***NOTE*** that `surfdata.txt` is an ASCII file converted from `surfdata.nc` which actually read by ELM, and editable in juypter notebook text editor. 
+
+- Scrolling down the file `surfdata.txt` to `Line 27-35` (shown in shade), where are the header information of soil physical property `PCT_SAND`, `PCT_CLAY`, `ORGANIC`. Pay attention to their units and dimensions. <br>
+
+<img width="1110" alt="Screen Shot 2022-08-31 at 11 18 03 PM" src="https://user-images.githubusercontent.com/1952960/187824883-f42699ed-2868-4511-bf50-bf92311baec6.png">
+
+<br>
+
+- Further Scrolling down to `Line 342 - 376`.
+
+<img width="1113" alt="Screen Shot 2022-08-31 at 11 22 16 PM" src="https://user-images.githubusercontent.com/1952960/187827145-4ec16cff-b910-4968-af2e-9b7f1986d23d.png">
+
+***NOTE*** that, 
+
+(1) The 3 data blocks, for 3 properties respectively, have 10 values each. Those 10 values are for 10 soil layers (of one grid cell). 
+
+(2) By default, the bottom depth of layers, from ground surface, are: 
+```
+1.7512817916255204E-002
+4.5091787175931458E-002
+9.0561820418344652E-002
+0.16552923140455322
+0.28912959650683373
+0.49291214751726548
+0.82889277396569816
+1.3828311793343830
+2.2961212109234443
+3.8018819123227208     
+```
+
+<br>
+
+- For an example, modify first layer value of `81.9990416468083` of the `ORGANIC`, 
+
+<img width="1114" alt="Screen Shot 2022-08-31 at 11 38 39 PM" src="https://user-images.githubusercontent.com/1952960/187827312-fc940dce-a5c4-4355-9202-d9b1c8beb596.png">
+
+<br>
+
+To, `129.9990416468083`, a value nearly representing peat (130 kgm3 at maximum in ELM). 
+
+<img width="1110" alt="Screen Shot 2022-08-31 at 11 39 27 PM" src="https://user-images.githubusercontent.com/1952960/187827401-2bcfc2c5-b606-4997-bf68-b06cc5779169.png">
+
+
+***NOTE*** that Jupyter Notebook text editor will automatically save this modified `surfdata.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s).
+
+***AND***, this modified `surfdata.txt` will be converted back to overwrite `surfdata.nc` when running OLMT example script in STEP 3 next.
+
+<br>
+<br>
+
+
+**STEP 3. Re-Run the model of ***`1 year transient simulation`*** using OLMT** <br>
+
+
+- In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
+
+```
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
+```
+
+<br>
+
+OR, by pressing `UP-ARROW` key one time (to get the same command as used before), as following:
+
+<img width="754" alt="Screen Shot 2022-08-30 at 3 13 23 PM" src="https://user-images.githubusercontent.com/1952960/187523793-73102d58-2c92-477c-bb52-e70e0bc892b6.png">
+
+
+<br>
+<br>
+
+**STEP 4. Visualizing new ELM output variable, H2OSOI, TSOI, or others.** <br>
+
+- AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable.ipynb` file again. And move starting cell to `[1]`.
+
+
+
+- THEN, for an example, if click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
+, it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
+
+- Scrolling up to move your mouse pointer to cell `[4]`, like
+<br>
+
+<br>
+
+- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```H2OSOI```:  
+<br>
+
+
+<br>
+
+
+- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`:
+
+![Screen Shot 2022-08-30 at 3 42 08 PM](https://user-images.githubusercontent.com/1952960/187528910-764eedb7-edd9-4577-9c02-58db09b81846.png)
+
+
+
+THEN, it will plot like following:
+
+
+
+***YOU may notice*** what have changed, comparing to that in STEP 1. 
+
+***YOU may check other variable simulated by ELM.
+
+
+
+<br>
+<br>
+
+**REPEAT STEP 2 - 4, by changing those values, either for testing or by real field data, to obtain reasonably well soil moisture, matrical potential, or soil temperaure for site.** <br>
+
+**FINALLY**, save modified `surfdata.nc` into your file systems, like following (back to Docker App)
+
+
