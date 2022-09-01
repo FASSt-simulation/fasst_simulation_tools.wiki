@@ -59,12 +59,22 @@ Regardless of whether you followed option 1 or two, your Docker desktop volumes 
  
 ***
 6. Download meteorological data
+Option 1: Basic functionality
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type `docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` and hit enter
 * If this is working, you should see the download progressing with arrows bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/188010818-fb747122-b24a-41de-8894-13002ee6a735.png)
 * 
 
+Option 2: Advanced, download a copy of the meteorological data to your computer
+* Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
+`mkdir -p ~/scratch/elmdata`
+Note that the terminal window will spit back an address for this new folder that looks like this
+![image](https://user-images.githubusercontent.com/72757494/188017466-4dd66884-e841-40de-aceb-c615a6cafd42.png)
+
+
+* Download the data to this location by typing the following code BUT modifying the folder location to match the address on your computer for the folder elm data (bold text)
+`docker run -t -i --hostname=docker --user modeluser -v **C:/Users/vsi/scratch/**elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` 
 
 
 
