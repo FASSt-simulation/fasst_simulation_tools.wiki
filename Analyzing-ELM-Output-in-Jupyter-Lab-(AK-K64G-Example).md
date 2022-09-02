@@ -50,7 +50,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 
 **AS hinted, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
 
-![Screen Shot 2022-08-15 at 11 25 39 AM](https://user-images.githubusercontent.com/1952960/184664973-a49114d5-6098-4d83-90d1-1360d9ae0b4a.png)
+![Screen Shot 2022-08-30 at 10 37 01 AM](https://user-images.githubusercontent.com/1952960/187466236-7a948b2f-0ea1-4fe7-a657-36d4fc791fc4.png)
 
 **NOTE that:** 2 blue-highlighted files, which are two main scripts to be run in this example.
 
@@ -80,7 +80,7 @@ And after successfully running script, it will show like following in this examp
 
 ## STEP 4 - *Example B.* User-interactively visualize ELM variable.
 
-### (1) click-open the script file, `Plotting_ELM_variable.ipynb`, it shall be showing:
+### (1) click-open the script file, `plot_ELM_variable.ipynb`, it shall be showing:
 ![Screen Shot 2022-08-15 at 3 37 37 PM](https://user-images.githubusercontent.com/1952960/184705596-a36b1da4-5f9e-4924-ac90-ec7330119752.png)
 
 ### (2) For an example, if click that fast-forward-like button, it will run script in all-steps at once, and will plot ```**GPP**``` by default.
