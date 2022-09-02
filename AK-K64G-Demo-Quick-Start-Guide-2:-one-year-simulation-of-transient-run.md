@@ -51,7 +51,7 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 
 **Step 5. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
-* This example uses the built-in example script ```OLMT_docker_transient_oneyear.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
+* This example uses the built-in example script ```OLMT_docker_transient_nyear.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
 
  - Prior to OLMT, a few point ELM site input data including parameter files are copied into a work directory for purpose of modification.
 
@@ -61,7 +61,7 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
 
 <br>
@@ -117,7 +117,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 ![Screen Shot 2022-08-30 at 10 37 01 AM](https://user-images.githubusercontent.com/1952960/187466236-7a948b2f-0ea1-4fe7-a657-36d4fc791fc4.png)
 
 
-***NOTE that:*** That blue-highlighted file, `Plot_ELM_variable.ipynb`, which is going to run in this example with **a few editing**.
+***NOTE that:*** That blue-highlighted file, `plot_ELM_variable.ipynb`, which is going to run in this example with **a few editing**.
 
 <br>
 <br>
