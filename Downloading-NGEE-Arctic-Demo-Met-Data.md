@@ -11,8 +11,7 @@ docker volume create elmdata
  
 #### Run the download script provided in the ELM Docker container
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
-fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ```
 
 The script should download the driver data into the "elmdata" Docker volume
@@ -29,8 +28,7 @@ mkdir -p ~/scratch/elmdata
 
 ##### Run the download script provided in the ELM Docker container. Replace "elmdata" with the new path
 ```
-docker run -t -i --hostname=docker --user modeluser -v ~/scratch/elmdata:/inputdata \
-fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v ~/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ```
 
 The script should now download the driver data into the directory located on the host computer
