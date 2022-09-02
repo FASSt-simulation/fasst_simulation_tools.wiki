@@ -42,7 +42,7 @@ AND,
  
 **STEP 2. Modifying ELM soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`, to adjust hydraulic parameters** <br>
 
-- if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder /work/, like following:
+- if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder work/kougarok, like following:
 
 <img width="1114" alt="Screen Shot 2022-08-31 at 11 12 53 PM" src="https://user-images.githubusercontent.com/1952960/187824262-8f3c8c45-341c-45c7-a75c-36c0764c02b9.png">
 
@@ -110,7 +110,7 @@ To, `129.9990416468083`, a value nearly representing peat (130 kg m-3 at maximum
 - In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
 
 <br>
