@@ -34,7 +34,7 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
  
 **STEP 1. Modifying ELM parameter, `slatop`, Specific Leaf Area at top canopy.** <br>
 
-- If NOT YET, Click Jupyter Notebook for visualizing's Left Panel Folder brower, and Click open folder `work`, and one of files for ELM parameters, `clm_params.txt`, like following:
+- If NOT YET, Click Jupyter Notebook for visualizing's Left Panel Folder brower, and Click open folder `work/kougarok`, and one of files for ELM parameters, `clm_params.txt`, like following:
 
 ![Screen Shot 2022-08-30 at 4 26 00 PM](https://user-images.githubusercontent.com/1952960/187537694-d658908a-750e-47b0-9189-614c7056691b.png)
 
@@ -83,7 +83,7 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 - In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
 
 <br>
