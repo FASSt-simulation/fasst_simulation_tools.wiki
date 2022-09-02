@@ -28,11 +28,11 @@ AND,
  
 **STEP 1. Modifying ELM PFT's leaf rubisco N fraction, `flnr`, to adjust VCMAX25TOP** <br>
 
-- Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder /work/, like following:
+- Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder work/kougarok, like following:
 
 ![Screen Shot 2022-08-30 at 2 04 53 PM](https://user-images.githubusercontent.com/1952960/187510891-bf297cc5-37b7-498c-8a6d-74078fc842e8.png)
 
-- Click open folder `work`, and one file, `clm_params.txt`, like following:
+- Click open folder `work/kougarok`, and one file, `clm_params.txt`, like following:
 
 
 ![Screen Shot 2022-08-30 at 2 10 26 PM](https://user-images.githubusercontent.com/1952960/187511925-acd6bbb8-3c3e-4490-afbd-1476f16c8f02.png)
@@ -71,7 +71,7 @@ AND,
 - In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_oneyear.sh --transient_years=1
 ```
 
 <br>
