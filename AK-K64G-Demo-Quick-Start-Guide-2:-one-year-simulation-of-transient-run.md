@@ -177,7 +177,7 @@ So, for this demo, it should be from 1850 to 1850, and showing like following, i
 ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
 , it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
 
-![Screen Shot 2022-08-30 at 11 13 36 AM](https://user-images.githubusercontent.com/1952960/187475343-996749ea-2df8-4e7e-8f42-ee8fab233c41.png)
+<img width="1147" alt="Screen Shot 2022-09-05 at 2 38 24 PM" src="https://user-images.githubusercontent.com/1952960/188501346-e543fbd4-8cbd-4264-b0ae-afcf74f03659.png">
 
  
 <br>
