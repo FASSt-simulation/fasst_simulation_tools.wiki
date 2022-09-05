@@ -220,7 +220,7 @@ IF, you'd like to inspect individual PFT, edit cell [8] `vardata`, as following,
 
 
 
-**AND**, NEXT we will try to modify parameters relevant to VCMAX25TOP, to match up with field measurements IF ANY. [plant Vcmax adjusting via FLNR](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2b:--C-Cycle-(adjusting-Vcmax-via-flnr).
+**AND**, NEXT we will try to modify parameters relevant to VCMAX25TOP, to match up with field measurements IF ANY. [plant Vcmax adjusting via FLNR](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2b:--C-Cycle-(adjusting-Vcmax-via-flnr)).
 
 
 
