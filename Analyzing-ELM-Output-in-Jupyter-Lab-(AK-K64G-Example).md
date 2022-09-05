@@ -50,8 +50,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 
 **AS hinted, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
 
-![Screen Shot 2022-08-30 at 10 37 01 AM](https://user-images.githubusercontent.com/1952960/187466236-7a948b2f-0ea1-4fe7-a657-36d4fc791fc4.png)
-
+<img width="1152" alt="Screen Shot 2022-09-05 at 1 21 16 PM" src="https://user-images.githubusercontent.com/1952960/188498673-08c49ba5-73ef-4549-a8ef-09ea02191a52.png">
 **NOTE that:** 2 blue-highlighted files, which are two main scripts to be run in this example.
 
 
