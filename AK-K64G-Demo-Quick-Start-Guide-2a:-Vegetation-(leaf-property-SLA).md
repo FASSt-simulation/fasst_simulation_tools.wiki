@@ -81,7 +81,9 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 **STEP 3. Re-Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
+- Before re-run, let's have a look at `TLAI` from default run, [AK-K64G Demo Quick Start GUIDE 2](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
 
+<img width="1153" alt="Screen Shot 2022-09-05 at 5 03 16 PM" src="https://user-images.githubusercontent.com/1952960/188512460-183b8eb4-cef3-46fd-8b24-b2ac1048c9d7.png">
 - In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
 
 ```
