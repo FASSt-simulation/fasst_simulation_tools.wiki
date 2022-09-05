@@ -51,7 +51,7 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 
 **Step 5. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
-* This example uses the built-in example script ```OLMT_docker_transient_nyear.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
+* This example uses the built-in example script ```OLMT_docker_transient_nyears.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
 
  - Prior to OLMT, a few point ELM site input data including parameter files are copied into a work directory for purpose of modification.
 
@@ -63,6 +63,19 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 ```
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
+
+<br>
+
+***NOTE:*** ` /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh` can have 3 options:
+
+(1) `--transient_years=*` or `-trsy=*` : for user-provided transient run years from 1850, by default 10 (i.e. 1850-1859). Full transient run is 165 (i.e. from 1850 - 2015).
+
+(2) `--init_ncfile=*` or `-finit=*` : for user-provided restart initial file, including full path. By default is `/tools/OLMT/examples/site_fullrun_docker_tr_demo_ini.nc`, which is provided for `AK-K64G` transient run as an example. 
+
+If you've already run following [AK-K64G Quick Start Guide](), you can set this option, like `-finit=/output/cime_run_dirs/OLMT_ICB1850CNPRDCTCBC/run/OLMT_AK-64G_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`
+
+(3) `--site_name=*` or `-sn=*` : for user-provided NGEE Arctic site name, one of `kougarok` (default), `council`, `teller`, or `beo`. Other than default (kougarok), it must be used together with option (2), for an example, like `-finit=/output/cime_run_dirs/OLMT_AK-BEOG_ICB1850CNPRDCTCBC/run/OLMT_AK-BEOG_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`, with `--site_name=beo` for NGEE-Arctic site `Utqiagvik` (beo stands for Barrow Ecological Observatory, a long-term ecological study sites outside Utqiagvik, AK).
+
 
 <br>
 
@@ -83,7 +96,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 ***NOTE:*** the slightly-whiten file ```My_AK-K64G_ICB20TRCNPRDCTCBC.elm.h0.1850-01-01-00000.nc``` is elm output for year 1850, and will be for visualizing.
 ![Screen Shot 2022-08-30 at 9 38 07 AM](https://user-images.githubusercontent.com/1952960/187452053-6d333c28-4365-4042-a421-11177940c372.png)
 
- - Click left-pannel 'Volume' and then click to open 'elmwork', and then click UPPER/LEFT Tab ```DATA```, under which a few files will show like following, if unfolded. Later we will try to modify some in jupyter notebook:
+ - Click left-pannel 'Volume' and then click to open 'elmwork', and then click UPPER/LEFT Tab ```DATA```, under which in folder `kougarok`, a few files will show like following, if unfolded. Later we will try to modify some in jupyter notebook:
 
 ![Screen Shot 2022-08-30 at 9 42 12 AM](https://user-images.githubusercontent.com/1952960/187452942-901c231a-0910-4a99-b605-4ec87426b297.png)
  
@@ -122,7 +135,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 <br>
 <br>
 
-- Click-open the script file, `Plot_ELM_variable.ipynb`, it shall be showing:
+- Click-open the script file, `plot_ELM_variable.ipynb`, it shall be showing:
 ![Screen Shot 2022-08-30 at 10 41 10 AM](https://user-images.githubusercontent.com/1952960/187466985-4ab9f283-bbef-47c6-88bf-ac33e5d90bfe.png)
 
 <br>
