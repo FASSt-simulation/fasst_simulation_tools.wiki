@@ -2,7 +2,7 @@
 
 This example 2B runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `slatop`, Specific Leaf Area (SLA) at top canopy (unit: m2/gC).
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
+(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide) 
 
 (2) It will modify `clm_params.nc`, and Customize ELM outputs in `user_nl_elm`, in a temporary work directory.
 
