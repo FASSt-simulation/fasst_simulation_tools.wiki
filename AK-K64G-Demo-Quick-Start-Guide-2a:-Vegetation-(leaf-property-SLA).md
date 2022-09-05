@@ -120,7 +120,7 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 - AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`:
 
-![Screen Shot 2022-08-30 at 3 42 08 PM](https://user-images.githubusercontent.com/1952960/187528910-764eedb7-edd9-4577-9c02-58db09b81846.png)
+<img width="1151" alt="Screen Shot 2022-09-05 at 5 11 55 PM" src="https://user-images.githubusercontent.com/1952960/188512893-dfc727c1-a4bc-41de-a0d2-187449631c34.png">
 
 
 THEN, it will plot like following:
