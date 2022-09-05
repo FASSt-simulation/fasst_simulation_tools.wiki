@@ -72,7 +72,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 (2) `--init_ncfile=*` or `-finit=*` : for user-provided restart initial file, including full path. By default is `/tools/OLMT/examples/site_fullrun_docker_tr_demo_ini.nc`, which is provided for `AK-K64G` transient run as an example. 
 
-If you've already run following [AK-K64G Quick Start Guide](), you can set this option, like `-finit=/output/cime_run_dirs/OLMT_ICB1850CNPRDCTCBC/run/OLMT_AK-64G_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`
+If you've already run following [AK-K64G Demo Quick Start Guide](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide), you can set this option, like `-finit=/output/cime_run_dirs/OLMT_ICB1850CNPRDCTCBC/run/OLMT_AK-64G_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`
 
 (3) `--site_name=*` or `-sn=*` : for user-provided NGEE Arctic site name, one of `kougarok` (default), `council`, `teller`, or `beo`. Other than default (kougarok), it must be used together with option (2), for an example, like `-finit=/output/cime_run_dirs/OLMT_AK-BEOG_ICB1850CNPRDCTCBC/run/OLMT_AK-BEOG_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`, with `--site_name=beo` for NGEE-Arctic site `Utqiagvik` (beo stands for Barrow Ecological Observatory, a long-term ecological study sites outside Utqiagvik, AK).
 
