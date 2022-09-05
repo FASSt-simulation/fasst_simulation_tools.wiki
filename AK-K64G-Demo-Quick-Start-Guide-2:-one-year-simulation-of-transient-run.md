@@ -200,9 +200,24 @@ So, for this demo, it should be from 1850 to 1850, and showing like following, i
 
 
 - AND, then Clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, it will plot like following:
-![Screen Shot 2022-08-30 at 11 27 54 AM](https://user-images.githubusercontent.com/1952960/187478127-609ef34f-2921-4de3-aa63-d0bbf0737ccd.png)
+
+
+<img width="1150" alt="Screen Shot 2022-09-05 at 2 13 59 PM" src="https://user-images.githubusercontent.com/1952960/188499761-a175284b-67d4-44f8-9335-939e30275afc.png">
+
+
+
 
 ***NOTE***, the above Figure appears only 2 PFTs, but actually 3 PFTs, two of which are exactly same (overlapped).
+
+IF, you'd like to inspect individual PFT, edit cell [8] `vardata`, as following,
+
+
+<img width="1150" alt="Screen Shot 2022-09-05 at 2 22 22 PM" src="https://user-images.githubusercontent.com/1952960/188500084-5a42540a-e1ad-48ef-99e3-577ad680b5af.png">
+
+`vardata[...,11]` means `VCMAX25TOP` for PFT 11 (indiced from 0). NOTE that in AK-K64G dataset, there're 3 PFTs: 1% needleleaf_evergree_boreal_tree (PFT2), 77% broadleaf_deciduous_boreal_shrub (PFT11), 10% c3_arctic_grass (PFT12). You may want to try other two. 
+
+<img width="1150" alt="Screen Shot 2022-09-05 at 2 22 53 PM" src="https://user-images.githubusercontent.com/1952960/188501020-896519ba-06f7-4172-a292-ad7098a18c69.png">
+
 
 
 **AND**, NEXT we will try to modify parameters relevant to VCMAX25TOP, to match up with field measurements IF ANY. [plant Vcmax adjusting](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:--adjusting-Vcmax-via-flnr).
