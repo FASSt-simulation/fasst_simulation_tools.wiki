@@ -36,7 +36,8 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 - If NOT YET, Click Jupyter Notebook for visualizing's Left Panel Folder brower, and Click open folder `work/kougarok`, and one of files for ELM parameters, `clm_params.txt`, like following:
 
-![Screen Shot 2022-08-30 at 4 26 00 PM](https://user-images.githubusercontent.com/1952960/187537694-d658908a-750e-47b0-9189-614c7056691b.png)
+<img width="1153" alt="Screen Shot 2022-09-05 at 4 25 25 PM" src="https://user-images.githubusercontent.com/1952960/188509912-8cf5506a-da5f-4b80-b47b-754202ae08cf.png">
+
 
 ***NOTE*** that, in this Demo, we will aslo show how to customize `user_nl_elm`, for output variable `LEAFC`, leaf biomass C, which originally not meant to output, as shown in STEP 2.
 
@@ -54,9 +55,9 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 ***NOTE:*** this value here is totally assumed, implying USER should obtain its real value from field/lab works or literature studies. 
 
-<img width="1280" alt="Screen Shot 2022-08-30 at 10 14 20 PM" src="https://user-images.githubusercontent.com/1952960/187578267-5fda8989-b0e9-4f12-a2c5-1a0ea86e6814.png">
+<img width="1152" alt="Screen Shot 2022-09-05 at 4 31 02 PM" src="https://user-images.githubusercontent.com/1952960/188510067-69a55e60-897a-4bfb-ae41-920e30751165.png">
 
-***NOTE*** that Jupyter Notebook text editor will automatically save this modified `clm_params.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s). **AND** for such a behavior in Jupyter notebook, if we do this editing after what changed of parameter `flnr` in [AK-K64G Demo Quick Guide 2A: adjusting Vcmax via flnr](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:--adjusting-Vcmax-via-flnr), `clm_params.txt` would be changed already for 'flnr'.
+***NOTE*** that Jupyter Notebook text editor will automatically save this modified `clm_params.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s).
 
 ![Screen Shot 2022-08-30 at 3 01 23 PM](https://user-images.githubusercontent.com/1952960/187521042-2e94c1a2-19c0-4116-afca-5102492627ef.png)
 
@@ -66,7 +67,7 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 **STEP 2. Add ELM output of `LEAFC` into `user_nl_elm`, which will control ELM's actual output variable list.** <br>
 
-- Click-open file `user_nl_elm` in folder /work/, which had already customized but NO leaf biomass output originally, as shown:
+- Click-open file `user_nl_elm` in folder /work/kougarok, which had already customized but NO leaf biomass output originally, as shown:
 
 ![Screen Shot 2022-08-30 at 5 05 16 PM](https://user-images.githubusercontent.com/1952960/187543126-db620a69-308d-4543-b9cc-3c1e14bd928a.png)
 
@@ -74,7 +75,8 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 - Add `LEAFC` (separated by comma) into the list. NOTE again the file will be automactically saved, but you may manully save it for sure.
 
-![Screen Shot 2022-08-30 at 5 07 20 PM](https://user-images.githubusercontent.com/1952960/187543515-f9295779-53f9-4a26-a960-688f7f1aaf5d.png)
+<img width="1155" alt="Screen Shot 2022-09-05 at 4 34 24 PM" src="https://user-images.githubusercontent.com/1952960/188510359-5df35edc-5e5b-4c70-83fc-6bb81e665795.png">
+
 
 
 **STEP 3. Re-Run the model of ***`1 year transient simulation`*** using OLMT** <br>
@@ -90,7 +92,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 OR, by pressing `UP-ARROW` key one time (to get the same command as used before), as following:
 
-<img width="754" alt="Screen Shot 2022-08-30 at 3 13 23 PM" src="https://user-images.githubusercontent.com/1952960/187523793-73102d58-2c92-477c-bb52-e70e0bc892b6.png">
+<img width="869" alt="Screen Shot 2022-09-05 at 4 51 44 PM" src="https://user-images.githubusercontent.com/1952960/188511483-d083c8ec-0983-4679-8e8a-c71927851492.png">
 
 <br>
 <br>
@@ -121,13 +123,13 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 THEN, it will plot like following:
 
-<img width="1279" alt="Screen Shot 2022-08-30 at 10 49 36 PM" src="https://user-images.githubusercontent.com/1952960/187582890-21721d18-30fc-465c-bf6b-3ced5505d813.png">
+<img width="1151" alt="Screen Shot 2022-09-05 at 4 44 40 PM" src="https://user-images.githubusercontent.com/1952960/188511100-d43e81ee-81dc-490f-9c85-8a0be2b5310a.png">
 
 <br>
 
 FOR `LEAFC`, we can do similarly to show as following: <br>
 
-<img width="1278" alt="Screen Shot 2022-08-30 at 10 50 18 PM" src="https://user-images.githubusercontent.com/1952960/187583293-3dedc8bf-b372-47fb-910a-abbb6e54da55.png">
+<img width="1153" alt="Screen Shot 2022-09-05 at 4 48 05 PM" src="https://user-images.githubusercontent.com/1952960/188511288-48f081c6-eea4-4f45-86bf-712a9171322d.png">
 
 <br>
 
