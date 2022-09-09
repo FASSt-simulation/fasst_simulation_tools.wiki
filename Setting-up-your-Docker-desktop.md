@@ -40,7 +40,7 @@
    * In the terminal window type `docker volume create elmoutput` and hit enter
    * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be 2 new volumes visible in the table that are called elmdata and elmoutput.
 
-Regardless of whether you followed option 1 or two, your Docker desktop volumes should now look like this: 
+Regardless of whether you followed option 1 or 2, your Docker desktop volumes should now look like this: 
 ![image](https://user-images.githubusercontent.com/72757494/183954471-658aa0f7-95aa-42f7-9db1-0cba9c39f727.png)
 
 ***
