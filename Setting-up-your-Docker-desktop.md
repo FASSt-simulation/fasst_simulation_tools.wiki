@@ -64,7 +64,7 @@ Option 1: Basic functionality
 * Type `docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` and hit enter
 * If this is working, you should see the download progressing with arrows bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/188010818-fb747122-b24a-41de-8894-13002ee6a735.png)
-* When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at 1.2GB
+* When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at ~1.2GB
 
 Option 2: Advanced, download a copy of the meteorological data to your computer
 * Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
@@ -77,10 +77,10 @@ Note that the terminal window will spit back an address for this new folder that
 * Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives (Ie, remove and replace C:/Users/vsi/scratch/)
 
 `docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` 
-* If this is working you will see lot of lines of code ending in .nc flash by
+* If this is working you will see lot of lines of code ending in .nc flash by.
 * The download will pause at one point and ask if you want to replace or a file. Hit y and enter
-* When you are done, the terminal will read *** DONE***
-* Navigate to the elmdata folder on your computer and check that it is full of data (should be 1.22GB in size)
+* When you are done, the last line on the terminal will read *** DONE***
+* Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
 
 
 ***
