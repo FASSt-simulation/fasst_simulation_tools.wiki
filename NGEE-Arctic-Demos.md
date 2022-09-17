@@ -21,7 +21,7 @@ A single-pixel (half-degree) ELM simulation example for the Kougarok Road Mile 6
 <br>
 
 [AK-TLG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-TLG-Demo-Quick-Start-Guide)
-A single-pixel ELM simulation example for the Teller Road Mile 27 study site
+A single-pixel (half-degree) ELM simulation example for the Teller Road Mile 27 study site
 
 <br>
 
