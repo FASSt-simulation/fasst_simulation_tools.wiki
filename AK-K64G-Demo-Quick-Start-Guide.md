@@ -1,7 +1,7 @@
 ## NGEE-Arctic: AK-K64G simulation example
 This example runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
-### Quick Start Example 1
+### Quick Start Example
 
 **Step 1. Download or update your local copy of the ELM Docker container** <br>
 
