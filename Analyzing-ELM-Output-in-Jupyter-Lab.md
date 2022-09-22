@@ -9,13 +9,6 @@ docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jov
 fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
 ```
 
-<br>
-
-NOTE: You can download the container ahead of time by running:
-
-```
-docker pull fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
-```
 
 <br>
 
