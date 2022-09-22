@@ -42,6 +42,7 @@ screenshot here
 <br>
 <br>
 <br>
+<br>
 ### !!!! OLD INSTRUCTIONS BELOW !!!! DO NOT USE. will be deprecated
 ### Step 2. Run the example diagnostic plotting script in Jupyter-Lab
 
