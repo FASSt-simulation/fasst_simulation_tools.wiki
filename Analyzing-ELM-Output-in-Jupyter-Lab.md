@@ -6,7 +6,7 @@
 * May want to start this in a separate terminal window
 ```
 docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output \
-fasstsimulation/fasst_simulation_tools:fasst_jupyterlab_3.3.2
+fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ```
 
 
