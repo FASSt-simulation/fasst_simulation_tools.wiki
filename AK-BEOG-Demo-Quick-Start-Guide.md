@@ -45,7 +45,8 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
 -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee \
-/scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30
+/scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 \
+--transient_years=5
 ```
 
 You can also define the run options outside of the full run command:
