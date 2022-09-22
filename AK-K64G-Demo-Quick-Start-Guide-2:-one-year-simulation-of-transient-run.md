@@ -15,27 +15,10 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 ### I. Quick Start Example 2
 
-**NOTE** Step 1 - 3 optional, if you've already done following AK-K64G Demo Quick Start Example.
+**NOTE** IF NOT YET, please do Step 1 ~ 4 as in [AK-K64G Demo Quick Start Example](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#quick-start-example)
 
-**Step 1. Download or update your local copy of the ELM Docker container** <br>
 
-```
-docker pull fasstsimulation/elm-builds:elm_v2-for-ngee
-```
-
-**Step 2. Create docker volume named "elmdata"** <br>
-
-```
-docker volume create elmdata
-```
-
-**Step 3. Create docker volume named "elmoutput"** <br>
-
-```
-docker volume create elmoutput
-```
-
-**Step 4. Create docker volume named "elmwork"** <br>
+**Step 1. Create docker volume named "elmwork"** <br>
 
 ```
 docker volume create elmwork
@@ -49,7 +32,7 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 <br>
 <br>
 
-**Step 5. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
+**Step 2. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
 * This example uses the built-in example script ```OLMT_docker_transient_nyears.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
 
