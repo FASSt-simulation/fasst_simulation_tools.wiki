@@ -102,10 +102,25 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 
 <br>
 
-***AS hinted***, do one of 3 methods, to lanuch jupyter notebook, in YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
+***AS hinted***, do one of 3 methods to lanuch jupyter notebook, e.g. copy the last line with `http:// ` into YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
 ![Screen Shot 2022-08-30 at 10 11 06 AM](https://user-images.githubusercontent.com/1952960/187459871-aab1798d-a281-400a-b754-8132e5b0ac02.png)
 
 <br>
+
+OR, FROM Docker Desktop APP, 
+
+- navigate to LEFT 'Containers', right-click the right column of 'ACTIONS' 3 vertical dots, of IMAGE 'fasstsimulation/fasst_simulation_tools' with STATUS 'Running'. It will show a few actions, like
+
+<img width="1166" alt="Screen Shot 2022-09-22 at 1 22 14 PM" src="https://user-images.githubusercontent.com/1952960/191813385-bc9199eb-678e-4b87-82da-e1f618eff082.png">
+
+- Click `View details`, will show like:
+
+ 
+<img width="1162" alt="Screen Shot 2022-09-22 at 1 22 36 PM" src="https://user-images.githubusercontent.com/1952960/191813791-4902631f-b909-48d2-ac9c-49275347837f.png">
+
+
+The bottom line with `http://` is clickable. By Clicking it will open in your internet brower.
+
 <br>
 
 **STEP 3. Visualizing specified ELM output variable of customized starting/ending years.** <br>
