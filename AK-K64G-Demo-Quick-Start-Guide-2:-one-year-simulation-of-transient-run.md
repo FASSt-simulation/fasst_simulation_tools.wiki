@@ -76,7 +76,7 @@ If you've already run following [AK-K64G Demo Quick Start Guide](https://github.
 
  - Click to open 'elmoutput', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
 
-***NOTE:*** the slightly-whiten file ```My_AK-K64G_ICB20TRCNPRDCTCBC.elm.h0.1850-01-01-00000.nc``` is elm output for year 1850, and will be for visualizing.
+***NOTE:*** the slightly-whiten file ```My_AK-K64G_ICB20TRCNPRDCTCBC.elm.h0.1850-01-01-00000.nc``` is elm output for year 1850, and 'ELM_output.nc' by default will be for visualizing.
 ![Screen Shot 2022-08-30 at 9 38 07 AM](https://user-images.githubusercontent.com/1952960/187452053-6d333c28-4365-4042-a421-11177940c372.png)
 
  - Click left-pannel 'Volume' and then click to open 'elmwork', and then click UPPER/LEFT Tab ```DATA```, under which in folder `kougarok`, a few files will show like following, if unfolded. Later we will try to modify some in jupyter notebook:
@@ -107,7 +107,7 @@ docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/
 
 <br>
 
-OR, FROM Docker Desktop APP, 
+OR, ***FROM Docker Desktop APP***, 
 
 - navigate to LEFT 'Containers', right-click the right column of 'ACTIONS' 3 vertical dots, of IMAGE 'fasstsimulation/fasst_simulation_tools' with STATUS 'Running'. It will show a few actions, like
 
@@ -134,29 +134,103 @@ The bottom line with `http://` is clickable. By Clicking it will open in your in
 <br>
 
 - Click-open the script file, `plot_ELM_variable.ipynb`, it shall be showing:
-![Screen Shot 2022-08-30 at 10 41 10 AM](https://user-images.githubusercontent.com/1952960/187466985-4ab9f283-bbef-47c6-88bf-ac33e5d90bfe.png)
-
-<br>
-<br>
-
-- ***EDIT*** a few things:
-
-(1) ELM output file name. <br>
-
-***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`. 
-
-
-EDIT notebook script, cell `[2]: ` FROM:
-![image](https://user-images.githubusercontent.com/1952960/187469508-60dac22d-a1a9-4fb1-a0fc-a7d837a8917b.png)
-
-<bf> TO:
-![Screen Shot 2022-08-30 at 10 55 09 AM](https://user-images.githubusercontent.com/1952960/187470697-8966b816-e93d-400b-8889-d5e563102edd.png)
+<img width="1274" alt="Screen Shot 2022-09-22 at 1 38 22 PM" src="https://user-images.githubusercontent.com/1952960/191819328-e7ea8d9b-f015-4d87-90c5-3542aff6d024.png">
 
 
 <br>
-(2) ELM output ***starting/ending*** years. <br> 
 
-SCROLLING down to cell `[5]`, and EDITING starting/ending years for plotting (shown in shade).
+NOTE: pay attention to the upper bar with a few useful buttons, like 
+![image](https://user-images.githubusercontent.com/1952960/191819577-4783388e-f22c-437a-abd1-1b4c40f17391.png)
+
+
+AND, Click that fast-forward button, it will run script for current simulations in `elmoutput`, and pick the first one and plot default variable, GPP. Scrolling down to bottom, you will see:
+
+<img width="1158" alt="Screen Shot 2022-09-22 at 2 09 32 PM" src="https://user-images.githubusercontent.com/1952960/191820732-6ecf7698-50cb-4ab1-9114-5ab4764046be.png">
+
+<br>
+
+FOR better view, you may right-click the image, and a few actions available for you, e.g. copy ouptput, create new view for this output, etc. 
+
+<img width="1165" alt="Screen Shot 2022-09-22 at 1 44 10 PM" src="https://user-images.githubusercontent.com/1952960/191821710-a39ff90d-0d6a-4b8f-8fec-45e71c527f24.png">
+
+
+For an example, by clicking `Create New View for Output`,
+
+<img width="845" alt="Screen Shot 2022-09-22 at 2 18 21 PM" src="https://user-images.githubusercontent.com/1952960/191822137-ba49fb9a-58f7-4380-81cc-9392b073a80c.png">
+
+<br>
+
+- ***Choose or EDIT*** a few things, e.g. Case, Output file, Variable, starting/ending year, ... :
+
+***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `ELM_output.nc`, etc. 
+
+(1) ELM case. <br>
+
+Scrolling up to Cell [3], you will see:
+
+<img width="1162" alt="Screen Shot 2022-09-22 at 1 45 20 PM" src="https://user-images.githubusercontent.com/1952960/191825067-7fbdcbd1-aa3e-4c66-a48b-a480f3adfa5e.png">
+
+
+The CASE name is ```My_AK-K64G_ICB20TRCNPRDCTC```. If you have multiple runs done, will be shown if you click the drop-down arrow.
+
+
+<br>
+
+(2) ELM output file
+
+Further Scrolling down to Cell [5], you will see file name choosing for visualizing:
+
+<img width="1161" alt="Screen Shot 2022-09-22 at 1 45 39 PM" src="https://user-images.githubusercontent.com/1952960/191825223-800524ac-fcf0-4765-b869-d06db495fa63.png">
+
+
+<br>
+
+
+
+(3) ELM output variable
+
+Scrolling down to [8], it will show drop-down box for variable to pick up (By default, GPP),
+
+<img width="1163" alt="Screen Shot 2022-09-22 at 1 46 02 PM" src="https://user-images.githubusercontent.com/1952960/191825869-feb26efc-647e-4132-a8fd-30110ff38e60.png">
+
+
+<br>
+
+FOR AN EXAMPLE, Let's choose TLAI (total leaf area index),
+
+<img width="1160" alt="Screen Shot 2022-09-22 at 2 40 52 PM" src="https://user-images.githubusercontent.com/1952960/191826437-25846876-363a-447a-9e41-f019ae5350d5.png">
+
+
+AND, then click ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, it will plot like following, 
+
+<img width="1158" alt="Screen Shot 2022-09-22 at 1 47 20 PM" src="https://user-images.githubusercontent.com/1952960/191826635-612ce98d-c03f-4046-a7bc-fb60e06e97b5.png">
+
+<br>
+
+***NOTE*** that there are 3 lines of data, each of which is for a PFT in the simulation. Here in this example, site vegetation is composed of 3 PFTs, even-green boreal trees (index 3), deciduous shrubs (index 11) and arctic grasses (index 12).
+
+<br>
+
+THEN, if scrolling down to almost bottom, pay attention to the blue-shaded line:
+
+<img width="836" alt="Screen Shot 2022-09-22 at 1 48 08 PM" src="https://user-images.githubusercontent.com/1952960/191829042-84717ce1-bc42-4b52-add3-d52b2c7fe400.png">
+
+AND change `vardata` portion like following, e.g. for PFT 11:
+
+<img width="858" alt="Screen Shot 2022-09-22 at 1 48 39 PM" src="https://user-images.githubusercontent.com/1952960/191830475-e7da5b2d-f3dd-400f-b891-e36395236c9a.png">
+
+
+AND, hit that ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar,
+
+<br>
+
+<img width="1158" alt="Screen Shot 2022-09-22 at 1 48 55 PM" src="https://user-images.githubusercontent.com/1952960/191830747-8af99748-b530-4923-86d7-ba0730e1c6f4.png">
+
+<br>
+
+(4) ELM output ***starting/ending*** years. <br> 
+
+SCROLLING up/down to cell just below variable name choosing box, and EDITING starting/ending years for plotting (shown in shade) if simulation longer than one year.
 <br>
 ![Screen Shot 2022-08-30 at 11 02 00 AM](https://user-images.githubusercontent.com/1952960/187473093-c31871d1-5ec5-4d1d-9b0e-5cce699514bb.png)
 
@@ -171,19 +245,9 @@ So, for this demo, it should be from 1850 to 1850, and showing like following, i
 
 
 
-- THEN, for an example, if click that fast-forward-like button
-![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
-, it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
-
-<img width="1147" alt="Screen Shot 2022-09-05 at 2 38 24 PM" src="https://user-images.githubusercontent.com/1952960/188501346-e543fbd4-8cbd-4264-b0ae-afcf74f03659.png">
-
- 
-<br>
-<br>
-
 **STEP 4. Interactively choose a variable, e.g. plant leaf Vcmax, from a dropdown box.** <br>
 
-- Scrolling up to move your mouse pointer to cell `[4]`, like
+- Scrolling up to move your mouse pointer to variable name choosing box, like
 <br>
 ![Screen Shot 2022-08-30 at 11 25 58 AM](https://user-images.githubusercontent.com/1952960/187477648-d77c02fe-60ee-4cf3-bcaf-7f6dcbfa7cd5.png)
 
