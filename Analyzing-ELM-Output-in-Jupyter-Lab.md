@@ -30,6 +30,15 @@ Then hit "enter" to run the Jupyter-Lab environment. You should see a Jupyter-La
 screenshot here
 
 
+
+
+
+
+
+
+
+
+### !!!! OLD INSTRUCTIONS BELOW !!!! DO NOT USE. will be deprecated
 ### Step 2. Run the example diagnostic plotting script in Jupyter-Lab
 
 To generate a static diagnostic figure of ELM output at the AK-K64G (Kougarok hillslope) site, you can run the provided python script: "XXXXX". The easiest way to do this is to start the Jupyter-Notebook container, then in the Launcher click "Terminal" under "Other"
