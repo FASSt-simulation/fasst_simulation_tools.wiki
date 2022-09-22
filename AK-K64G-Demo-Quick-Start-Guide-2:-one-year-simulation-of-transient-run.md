@@ -133,7 +133,7 @@ The bottom line with `http://` is clickable. By Clicking it will open in your in
 <br>
 <br>
 
-- Click-open the script file, `plot_ELM_variable.ipynb`, it shall be showing:
+- ***Click-open the script file***, `plot_ELM_variable.ipynb`, it shall be showing:
 <img width="1274" alt="Screen Shot 2022-09-22 at 1 38 22 PM" src="https://user-images.githubusercontent.com/1952960/191819328-e7ea8d9b-f015-4d87-90c5-3542aff6d024.png">
 
 
@@ -160,7 +160,18 @@ For an example, by clicking `Create New View for Output`,
 
 <br>
 
-- ***Choose or EDIT*** a few things, e.g. Case, Output file, Variable, starting/ending year, ... :
+<br>
+
+<br>
+
+
+<br>
+
+
+
+- ***Choose or EDIT*** a few things, e.g. `Case`, `Output file`, `Variable`, `starting/ending year`, ...
+
+<br>
 
 ***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `ELM_output.nc`, etc. 
 
@@ -215,7 +226,7 @@ THEN, if scrolling down to almost bottom, pay attention to the blue-shaded line:
 
 <img width="836" alt="Screen Shot 2022-09-22 at 1 48 08 PM" src="https://user-images.githubusercontent.com/1952960/191829042-84717ce1-bc42-4b52-add3-d52b2c7fe400.png">
 
-AND change `vardata` portion like following, e.g. for PFT 11:
+AND change `var_data` portion like following, e.g. for PFT 11:
 
 <img width="858" alt="Screen Shot 2022-09-22 at 1 48 39 PM" src="https://user-images.githubusercontent.com/1952960/191830475-e7da5b2d-f3dd-400f-b891-e36395236c9a.png">
 
