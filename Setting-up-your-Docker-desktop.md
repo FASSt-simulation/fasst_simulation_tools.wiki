@@ -48,7 +48,7 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 # 5. Download Docker Container (2 options)
  
 * Open a terminal window on your computer. In Windows, do this by going to the search bar on your bottom task bar and search/select "Windows PowerShell." On a Mac, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
-* In the terminal window type `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` and hit enter
+* In the terminal window type or just copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter
 * Note that this download will take about 10 minutes. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
 
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
