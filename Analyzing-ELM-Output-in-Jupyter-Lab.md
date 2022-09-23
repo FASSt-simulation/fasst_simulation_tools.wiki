@@ -1,10 +1,20 @@
 ## Running Jupyter-Lab and Analyzing ELM Output
 
 ### Step 1. Start Jupyter-Lab environment to interact with the simulation outputs. 
-* May want to start this in a separate terminal window
+* You may want to start this in a separate terminal window from your ELM simulation window
+
+You can use the base jupyter-lab container for analyzing ELM output
 ```
 docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output \
 fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
+```
+
+<br>
+If you have a Google Earth Engine (GEE) account you can also use our jupyter-lab that contains the GEE libraries and provides examples comparing ELM output with different remote sensing data
+
+```
+docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output \
+fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
 ```
 
 <br>
