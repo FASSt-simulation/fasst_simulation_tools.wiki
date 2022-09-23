@@ -12,7 +12,7 @@ AND, The outputs are in docker volume named ```elmoutput```. NOTE: you can name 
 ## **STEP 1. Download** Docker image of 'fasst_simulation_tools'
 Open terminal, and type the following:
 ```
-docker pull fasstsimulation/fasst_simulation_tools:fasst_jupterlab_3.3.2
+docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ```
 
 
