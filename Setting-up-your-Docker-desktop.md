@@ -6,7 +6,7 @@
 
 # 2. Install Docker Desktop on Your Computer 
 *    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer
-*    When/if prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
+*    Windows users: If prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
 *    There will be a lot of code whizzing by as files are unpacked and the like
 * Close the installation box when it is done
    
