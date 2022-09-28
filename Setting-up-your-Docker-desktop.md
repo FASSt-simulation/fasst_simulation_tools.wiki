@@ -13,7 +13,8 @@
 ***
 
 # 3. Open Docker Desktop and Modify Settings 
-*  Open Docker Desktop. In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"
+*  Open Docker Desktop. <br>
+In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"
 * Skip the Docker tutorial.
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
