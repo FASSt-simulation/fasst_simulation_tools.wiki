@@ -80,7 +80,7 @@ Note that the terminal window will spit back an address for this new folder that
 * Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives (Ie, remove and replace C:/Users/vsi/scratch/)
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ``` 
 
 * If this is working you will see lot of lines of code ending in .nc flash by.
