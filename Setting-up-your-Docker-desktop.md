@@ -26,7 +26,7 @@ In Windows, you will need to do this by right-clicking on the app and selecting 
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG)
 * Hit the "X" on the top bar across from Settings to go back to the main Docker screen
 
-
+Note: if Docker Desktop fails to start, you may need to uninstall and reinstall the program. Also, windows users need to remember to run with administrative privileges! This is an easy one to forget and muck things up for future runs if you forget it once.
 
 ***
 
