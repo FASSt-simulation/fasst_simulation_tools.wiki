@@ -57,7 +57,7 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
 * When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee" (TAG column).
 
-![image](https://user-images.githubusercontent.com/72757494/183972786-a37c5c49-6af4-4f92-b1b6-cdc37c96804a.png)
+![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
  
 ***
 # 6. Download meteorological data
