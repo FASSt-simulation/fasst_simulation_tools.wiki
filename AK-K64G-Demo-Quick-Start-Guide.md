@@ -2,7 +2,7 @@
 This example runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
 ### Quick Start Example
-Note that if you did the NGEE Arctic Modex workshop homework ([Setting up Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)) then you can skip to Step 5
+_Note that if you did the NGEE Arctic Modex workshop homework ([Setting up Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)) then you can skip to Step 5_
 
 **Step 1. Download or update your local copy of the ELM Docker container** <br>
 
