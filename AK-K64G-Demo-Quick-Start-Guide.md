@@ -2,6 +2,7 @@
 This example runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
 ### Quick Start Example
+Note that if you did the NGEE Arctic Modex workshop homework ([Setting up Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)) then you can skip to Step 5
 
 **Step 1. Download or update your local copy of the ELM Docker container** <br>
 
@@ -34,9 +35,8 @@ elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee \
 * This example uses the built-in script OLMT_docker_example.sh to setup the simulation for the AK-BEOG (Utqiagvik BEO site) and set the options, including the number of AD and final spinup simulation years before running the transient simulation
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata \
--v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee \
-/scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600
+
 ```
 
 **Note:** The simulation above will take 2+ hours to complete. To run a shorter simulation you can modify the spinup duration by changing the "--ad_spinup_years=200" and "--final_spinup_years" options.  For example:
