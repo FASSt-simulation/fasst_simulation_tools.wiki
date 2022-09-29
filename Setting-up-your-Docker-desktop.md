@@ -1,8 +1,8 @@
 
 # 1. Download the Docker Desktop Application 
-*    This download will likely take 2-3 minutes and can be accessed at: https://docs.docker.com/get-docker/ 
-What is Docker Desktop?  Docker Desktop "enables developers to locally build, share, and run containerized applications and microservices. Docker Desktop includes Docker Engine, Docker CLI client, Docker Build/BuildKit, Docker Compose, Docker Content Trust, Kubernetes, Docker Scan, and Credential Helper. Docker Desktop is for Mac and Windows and includes the Docker Dashboard for working with local and remote container images, Dev Environments and more new features are being delivered every month such as Volume Management." 
-You can learn more about containers here: https://www.docker.com/resources/what-container/
+*    This download will likely take 2-3 minutes and can be accessed at: https://docs.docker.com/get-docker/ What is Docker Desktop?  
+*    Docker Desktop "enables developers to locally build, share, and run containerized applications and microservices. Docker Desktop includes Docker Engine, Docker CLI client, Docker Build/BuildKit, Docker Compose, Docker Content Trust, Kubernetes, Docker Scan, and Credential Helper. Docker Desktop is for Mac and Windows and includes the Docker Dashboard for working with local and remote container images, Dev Environments and more new features are being delivered every month such as Volume Management." 
+*    You can learn more about containers here: https://www.docker.com/resources/what-container/
 
 ***
 
