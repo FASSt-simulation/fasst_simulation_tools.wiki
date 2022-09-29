@@ -65,23 +65,22 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 Option 1: Basic functionality
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type or just copy and paste `docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` into your terminal and hit enter
-* If this is working, you should see the download progressing with arrows bouncing left to right like this
-![image](https://user-images.githubusercontent.com/72757494/188010818-fb747122-b24a-41de-8894-13002ee6a735.png)
+* If this is working, you should see the download progressing with an arrow bouncing left to right like this
+![image](https://user-images.githubusercontent.com/72757494/193110661-1146896c-bfe3-4217-b8a6-b3eb50358bdf.png)
+
 * When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at ~1.2GB
 
 Option 2: Advanced, download a copy of the meteorological data to your computer
 * Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
-`mkdir -p ~/scratch/elmdata`
+`mkdir -p ~/elmdata`
 Note that the terminal window will spit back an address for this new folder that looks like this
 
-![image](https://user-images.githubusercontent.com/72757494/188017466-4dd66884-e841-40de-aceb-c615a6cafd42.png)
-
+![image](https://user-images.githubusercontent.com/72757494/193111152-8d6d0463-6772-4897-9ceb-a11e2c7d63cf.png)
 
 * Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives (Ie, remove and replace C:/Users/vsi/scratch/)
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata \
-fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ``` 
 
 * If this is working you will see lot of lines of code ending in .nc flash by.
