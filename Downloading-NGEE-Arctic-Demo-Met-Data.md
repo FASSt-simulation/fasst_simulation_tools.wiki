@@ -46,6 +46,5 @@ The script should now download the driver data into the directory located on the
 
 <br>
 <br>
-<br>
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
