@@ -16,12 +16,15 @@
 
 # 3. Open Docker Desktop and Modify Settings 
 *  Open Docker Desktop. <br>
-In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"
+_**In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"**_
 * Skip the Docker tutorial.
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app
 *    Select the "Resources" tab on the left-hand menu
 *    Select "Filesharing" tab on the left-hand menu under "Advanced"
-*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".
+*    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. <br>
+_**For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".**_ <br>
+_**If you dont want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_
+
 * When you are done the Resources file sharing table should look something like this (with your username & address)
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG)
 * Hit the "X" on the top bar across from Settings to go back to the main Docker screen
