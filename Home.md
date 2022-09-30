@@ -14,11 +14,8 @@ Instructions for getting your local Docker environment setup to run ELM demos <b
 **Background on the Workshop Docker "stack":** <br>
 We have designed the workshop materials and tutorials to use two main Docker images, one for running the ELM model and a second one used to analyze ELM simulation output in Jupyter-Lab as well as to configure custom parameter experiments. You can think about this as a "stack" of two different containers that can either be run in sequential order (i.e. run the ELM container, once complete run the jupyter-lab container to analyze the output) or can be used at the same time on a single computer. This allows a user to be running ELM simulations while also exploring output of a previous simulation in the jupyter-lab environment. Below we provide instructions for setting up and running ELM simulations in Docker as well as starting and using the Jupyter-Lab environment.  _**Note: because we are using Docker, users do not need to install Python or any special libraries on their computers, just the [Docker Desktop application](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop). Everything needed to run the model or launch jupyter-lab is contained within the two containers**_
 
-<br>
+[Helpful Docker commands](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Helpful-Docker-Commands) for managing your Docker environment
 
-[Helpful Docker commands](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Helpful-Docker-Commands) for managing your Docker environment: 
-
-<br>
 
 ## NGEE-Arctic ELM Docker Demos
 [Downloading Demo Met Data](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data)
@@ -33,6 +30,8 @@ NGEE-Arctic ELM demos are provided for the Utqiagvik and the Seward Peninsula si
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
 Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/) container to view and analyze model output
 
+<br>
+<br>
 <br>
 <br>
 
