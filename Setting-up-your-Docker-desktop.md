@@ -98,4 +98,4 @@ You are ready for the NGEE Arctic Modex workshop!
 <br>
 <br>
 
-### [Return Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
+### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
