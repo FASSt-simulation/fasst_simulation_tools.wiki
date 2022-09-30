@@ -7,8 +7,8 @@
 ***
 
 # 2. Install Docker Desktop on Your Computer 
-*    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer
-<br>_**Windows users:**_ If prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
+*    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer.
+<br>_**Windows users:**_ If prompted, uncheck the box "Use WSL 2 instead of hyper-V (recommended)"
 *    There will be a lot of code whizzing by as files are unpacked and the like
 * Close the installation box when it is done
    
@@ -16,19 +16,19 @@
 
 # 3. Open Docker Desktop and Modify Settings 
 *  Open Docker Desktop. <br>
-_**In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"**_ <br>
+_**Windows users:**_ you will need to do this by right-clicking on the app and selecting "Run as administrator" <br>
 * Skip the Docker tutorial. <br>
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app <br>
 *    Select the "Resources" tab on the left-hand menu <br>
 *    Select "Filesharing" tab on the left-hand menu under "Advanced" <br>
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. <br>
 _**For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".**_ <br>
-_**If you dont want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_ <br>
+_**If you don't want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_ <br>
 
-* When you are done the Resources file sharing table should look something like this _**on Windows**_ (with your username & address) <br>
+* When you are done the Resources file sharing table should look something like the images below <br>
+_**Windows users:**_(with your username & address) <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
-
-or ****on Mac or Linux**** <br>
+_**Mac or Linux users:**_<br>
 ![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
 
 
@@ -36,7 +36,7 @@ or ****on Mac or Linux**** <br>
 ![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
 
 
-**Note:** if Docker Desktop fails to start, you may need to uninstall and reinstall the program. Also, **Windows** users need to remember to _**run with administrative privileges**_! This is an easy one to forget and muck things up for future runs if you forget it once.
+_**Troubleshooting notes:**_ If Docker Desktop fails to start, you may need to uninstall and reinstall the program. A very common mistake for Windows users to is to forget to run with administrative privileges! This is an easy one to forget and even doing it once will muck things up for future runs. If this happens to you, the easiest thing to do is uninstall and reinstall Docker Desktop.
 
 ***
 
