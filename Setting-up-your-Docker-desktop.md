@@ -29,7 +29,8 @@ _**If you dont want to share your whole drive, you can also add specific folders
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
 
 or ****on Mac or Linux**** <br>
-![Screen Shot 2022-09-30 at 8 48 06 AM](https://user-images.githubusercontent.com/3067369/193273138-f695a57b-09a5-4e75-b904-83073d903556.png)
+![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
+
 
 * Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
 ![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
