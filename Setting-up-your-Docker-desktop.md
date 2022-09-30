@@ -62,16 +62,21 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 
 ***
 
-# 5. Download ELM Docker Container (2 options)
- 
+# 5. Download ELM Docker Container<br>
+Note: you need to know what type of processor you are running because we have slightly different ELM containers setup for computers with standard AMD64 processors (most users) and one for newer Apple computers running Apple Silicon chips (i.e. ARM64).
+
 * Open a terminal window on your computer. <br>
- _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
-* The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You will use either of these names to download the appropriate image for your computer <br>
-* In the terminal window type or just copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
-* **Note:** for ARM64 users put `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
+ _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell" <br>
+ _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program <br>
+
+* The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You need to choose the appropriate commands to download the appropriate container based on your processor type <br>
+_**AMD64 users:**_ * In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
+_**ARM64 users:**_ In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
+
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
 
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
+
 * When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee" (TAG column).
 
 ![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
