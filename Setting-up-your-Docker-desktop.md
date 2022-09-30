@@ -91,7 +91,7 @@ Here again, we have two slightly different approaches based on the type of proce
 _**Most users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
-```<br>
+```
 _**ARM64 users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
