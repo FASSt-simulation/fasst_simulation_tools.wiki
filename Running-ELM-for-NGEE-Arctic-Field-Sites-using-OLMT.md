@@ -17,7 +17,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 This code is broken down by color below to show what each part is doing and some of the options you can edit <br>
 ![basic run code breakdown_ short](https://user-images.githubusercontent.com/72757494/193349369-d2ebb4f3-d463-4c27-b51a-71f64af31c7a.png)
 
-* If ELM is successfully performing a quick run, you will see code moving through your terminal window and it will look like the following when it is done:
+* If ELM is successfully performing a quick run, you will see code moving through your terminal window and it will look like the following when it is done: <br>
 ![image](https://user-images.githubusercontent.com/72757494/193352364-6c4ce4ab-895d-4f5b-b4eb-6f486a3f1eba.png)
 
 * If you want to do quick runs for a site other than beo (Utqiagvik), you need need to edit the above code to inlude one of the following:<br>
