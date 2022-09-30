@@ -50,7 +50,9 @@ _**Troubleshooting notes:**_ If Docker Desktop fails to start, you may need to u
    * Make another volume called elmoutput
 
    Option 2: Command Line
-   * Open a terminal window on your computer. _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program.
+   * Open a terminal window on your computer <br>
+ _**Windows users:**_, do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell"<br>
+ _**Mac users:**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
    * In the terminal window type or just copy and paste `docker volume create elmdata` into your terminal and hit enter
    * In the terminal window type or just copy and paste `docker volume create elmoutput` into your terminal and hit enter
    * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be 2 new volumes visible in the table that are called elmdata and elmoutput.
@@ -62,7 +64,8 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 
 # 5. Download ELM Docker Container (2 options)
  
-* Open a terminal window on your computer. _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
+* Open a terminal window on your computer. <br>
+ _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
 * The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You will use either of these names to download the appropriate image for your computer <br>
 * In the terminal window type or just copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
 * **Note:** for ARM64 users put `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
