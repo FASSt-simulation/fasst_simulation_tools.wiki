@@ -129,20 +129,20 @@ docker run -t -i --hostname=docker --user modeluser -v /Users/username/scratch/e
 We are going to be using JupyterLab for exploring output from the ELM model runs. JupyterLab is a environment that allows python code, notebooks, and data to be bundled together. We have setup a specific container on Docker for a JupyterLab that includes code for graphing and analyzing ELM output so that will give folks a few basic tools for data exploration without having to learn python from scratch. 
 You can learn more about JupyterLab here: https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html 
 
+The names of the the two JupyterLab containers we have setup are "elmlab_3.3.2" for the basic environment (most users) and "elmlab_gee_3.3.2" for an environment containing the Google Earth Engine (GEE) and geemap libraries, allowing for comparison of ELM with GEE layers. 
+
 Option 1: Basic Functionality
 * Open a terminal window on your computer (or use existing terminal window). 
-_**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
+* In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` and hit enter
 
 Option 2: Advanced, allows for interface with Google Earth Engine (GEE)
-* The names of the JupyterLab containers are "**elmlab_3.3.2**" for the basic environment (most users) and "**elmlab_gee_3.3.2**" for an environment containing the Google Earth Engine (GEE) and geemap libraries, allowing for comparison of ELM with GEE layers. Using "elmlab_gee_3.3.2" requires that you have a [GEE account](https://earthengine.google.com/faq/) <br>
-
-After you get the
-* To get the jupyter-lab image, in the terminal window type or just copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` for the base jupyter-lab environment or for GEE `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` into your terminal and hit enter <br>
+* Using "elmlab_gee_3.3.2" requires that you have a [GEE account](https://earthengine.google.com/faq/) <br>
+* Open a terminal window on your computer (or use existing terminal window). 
+* In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` and hit enter
 
 ***
 After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running, `docker image ls`
 ![Screen Shot 2022-09-30 at 9 58 58 AM](https://user-images.githubusercontent.com/3067369/193286379-eed5d977-fd42-49ab-8fb6-b085eb481574.png)
-
 
 ***
 # CONGRATULATIONS 
