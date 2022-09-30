@@ -136,14 +136,14 @@ Option 1: Basic Functionality
 * In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` and hit enter
 
 Option 2: Advanced, allows for interface with Google Earth Engine (GEE)
-* Using "elmlab_gee_3.3.2" requires that you have a [GEE account](https://earthengine.google.com/faq/) <br>
+* This option will require you have a [GEE account](https://earthengine.google.com/faq/) <br>
 * Open a terminal window on your computer (or use existing terminal window). 
 * In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` and hit enter
 
 ***
-After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running, `docker image ls`
-![Screen Shot 2022-09-30 at 9 58 58 AM](https://user-images.githubusercontent.com/3067369/193286379-eed5d977-fd42-49ab-8fb6-b085eb481574.png)
+After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee" and one will be named "elmlab_3.3.2"
 
+![image](https://user-images.githubusercontent.com/72757494/193303706-32da8fa1-e5f9-4f13-ba0b-a4fcf3c5b3fc.png)
 ***
 # CONGRATULATIONS 
 _**You are ready for the NGEE Arctic Modex workshop!**_
