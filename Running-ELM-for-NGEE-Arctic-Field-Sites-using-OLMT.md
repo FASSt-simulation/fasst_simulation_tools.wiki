@@ -20,10 +20,10 @@ This code is broken down by color below to show what each part is doing and some
 * If ELM is successfully performing a quick run, you will see code moving through your terminal window and it will look like the following when it is done:
 ![image](https://user-images.githubusercontent.com/72757494/193352364-6c4ce4ab-895d-4f5b-b4eb-6f486a3f1eba.png)
 
-* If you want to do quick runs for a site other than beo (Utqiagvik), you need need to edit the above code to inlude one of the following:
-'--site_name=council'
-'--site_name=kougarok'
-'--site_name=teller'
+* If you want to do quick runs for a site other than beo (Utqiagvik), you need need to edit the above code to inlude one of the following:<br>
+`--site_name=council`<br>
+`--site_name=kougarok`<br>
+`--site_name=teller`<br>
 
 # Option 2: Long Run (~2+ hours per site)
 ```
