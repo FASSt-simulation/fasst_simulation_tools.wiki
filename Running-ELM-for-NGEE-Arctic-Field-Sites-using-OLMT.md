@@ -29,7 +29,7 @@ This code is broken down by color below to show what each part is doing and some
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600
 ```
-This slightly modified version of the code is broken down by color below to show what each part is doing and highlight changes made here to make the run longer <br>
+This slightly modified version of the code is broken down by color below to show what each part is doing and highlight changes made here to make the run longer and output more robust. <br>
 ![basic run code breakdown_ LONG](https://user-images.githubusercontent.com/72757494/193349473-d38ea8d1-8cf3-4310-97d7-c00de4adb776.png)
 
 * When ELM is performing a long run, you will see code moving through your terminal window with a few stops and starts. Similar to the quick run above, when the run is complete the terminal window will say: <br>
