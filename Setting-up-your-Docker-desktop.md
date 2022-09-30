@@ -15,7 +15,7 @@
 ***
 
 # 3. Open Docker Desktop and Modify Settings 
-*  Open Docker Desktop. <br>
+*  Open Docker Desktop <br>
 _**Windows users:**_ you will need to do this by right-clicking on the app and selecting "Run as administrator" <br>
 * Skip the Docker tutorial. <br>
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app <br>
@@ -29,6 +29,7 @@ If you don't want to share your whole drive, you can also add only specific fold
 * When you are done the Resources file sharing table should look something like the images below <br>
 _**Windows users:**_(with your username & address) <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
+
 _**Mac or Linux users:**_<br>
 ![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
 
