@@ -82,10 +82,10 @@ _**ARM64 users:**_ In the terminal window type or copy and paste `docker pull fa
 ![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
  
 ***
-# 6. Download meteorological data
+# 6. Download meteorological data (2 options)
+For both options, note that there are slightly different commands based on what type of processor your computer uses.
 
-Option 1: Basic functionality
-Here again, we have two slightly different approaches based on the type of processor your computer is running
+Option 1: Basic functionality<br>
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type or just copy and paste the following command into your terminal and hit enter <br>
 _**Most users:**_
@@ -97,7 +97,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fassts
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
 ```
 
-* If this is working, you should see the download progressing with an arrow bouncing left to right like this
+* If the meteorological data download is working, you should see the download progressing with an arrow bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/193110661-1146896c-bfe3-4217-b8a6-b3eb50358bdf.png)
 
 * When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at ~1.2GB
@@ -110,9 +110,13 @@ Note that the terminal window will spit back an address for this new folder that
 ![image](https://user-images.githubusercontent.com/72757494/193111152-8d6d0463-6772-4897-9ceb-a11e2c7d63cf.png)
 
 * Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives (Ie, remove and replace C:/Users/vsi/scratch/)
-
+_**Most users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+``` 
+_**ARM64 users:**_
+```
+docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
 ``` 
 
 * If this is working you will see lot of lines of code ending in .nc flash by <br>
