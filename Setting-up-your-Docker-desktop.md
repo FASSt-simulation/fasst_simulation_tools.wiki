@@ -117,7 +117,7 @@ docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmd
 
 ***
 # CONGRATULATIONS 
-You are ready for the NGEE Arctic Modex workshop!
+_**You are ready for the NGEE Arctic Modex workshop!**_
 
 ![image](https://user-images.githubusercontent.com/72757494/188019766-64b69c9f-de6d-4b82-acb4-a41919946fa1.png)
 
