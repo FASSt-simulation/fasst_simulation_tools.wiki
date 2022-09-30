@@ -36,7 +36,7 @@ or ****on Mac or Linux**** <br>
 ![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
 
 
-Note: if Docker Desktop fails to start, you may need to uninstall and reinstall the program. Also, windows users need to remember to run with administrative privileges! This is an easy one to forget and muck things up for future runs if you forget it once.
+**Note:** if Docker Desktop fails to start, you may need to uninstall and reinstall the program. Also, **Windows** users need to remember to _**run with administrative privileges**_! This is an easy one to forget and muck things up for future runs if you forget it once.
 
 ***
 
