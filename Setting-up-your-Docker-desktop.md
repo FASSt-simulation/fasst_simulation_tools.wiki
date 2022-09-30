@@ -25,9 +25,15 @@ _**In Windows, you will need to do this by right-clicking on the app and selecti
 _**For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".**_ <br>
 _**If you dont want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_ <br>
 
-* When you are done the Resources file sharing table should look something like this (with your username & address)
-![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG)
-* Hit the "X" on the top bar across from Settings to go back to the main Docker screen
+* When you are done the Resources file sharing table should look something like this _**on Windows**_ (with your username & address)
+![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
+
+or ****on Mac or Linux**** <br>
+![Screen Shot 2022-09-30 at 8 48 06 AM](https://user-images.githubusercontent.com/3067369/193273138-f695a57b-09a5-4e75-b904-83073d903556.png)
+
+* Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
+![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
+
 
 Note: if Docker Desktop fails to start, you may need to uninstall and reinstall the program. Also, windows users need to remember to run with administrative privileges! This is an easy one to forget and muck things up for future runs if you forget it once.
 
