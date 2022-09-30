@@ -98,4 +98,4 @@ You are ready for the NGEE Arctic Modex workshop!
 <br>
 <br>
 
-### [Return to the Quick Start Instructions for ELM Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
+### [Return Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
