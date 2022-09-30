@@ -110,9 +110,18 @@ docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmd
 * Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
 
 ***
-# 7. Download jupyter-lab Docker container for analyzing ELM output (2 Options)
-* Open a terminal window on your computer (or use existing terminal window). _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
-* The names of the Jupyter-Lab containers are "**elmlab_3.3.2**" for the basic environment (most users) and "**elmlab_gee_3.3.2**" for an enviroment containing the Google Earth Engine (GEE) and geemap libraries, allowing for comparison of ELM with GEE layers. Using "elmlab_gee_3.3.2" requires that you have a [GEE account](https://earthengine.google.com/faq/) <br>
+# 7. Download JupyterLab Docker container for analyzing ELM output (2 Options)
+We are going to be using JupyterLab for exploring output from the ELM model runs. JupyterLab is a environment that allows python code, notebooks, and data to be bundled together. We have setup a specific container on Docker for a JupyterLab that includes code for graphing and analyzing ELM output so that will give folks a few basic tools for data exploration without having to learn python from scratch. 
+You can learn more about JupyterLab here: https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html 
+
+Option 1: Basic Functionality
+* Open a terminal window on your computer (or use existing terminal window). 
+_**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
+
+Option 2: Advanced, allows for interface with Google Earth Engine (GEE)
+* The names of the JupyterLab containers are "**elmlab_3.3.2**" for the basic environment (most users) and "**elmlab_gee_3.3.2**" for an environment containing the Google Earth Engine (GEE) and geemap libraries, allowing for comparison of ELM with GEE layers. Using "elmlab_gee_3.3.2" requires that you have a [GEE account](https://earthengine.google.com/faq/) <br>
+
+After you get the
 * To get the jupyter-lab image, in the terminal window type or just copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` for the base jupyter-lab environment or for GEE `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` into your terminal and hit enter <br>
 
 ***
