@@ -76,7 +76,8 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 
 Option 1: Basic functionality
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
-* Type or just copy and paste `docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh` into your terminal and hit enter
+* Type or just copy and paste the following command into your terminal and hit enter <br>
+```docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh```
 * If this is working, you should see the download progressing with an arrow bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/193110661-1146896c-bfe3-4217-b8a6-b3eb50358bdf.png)
 
