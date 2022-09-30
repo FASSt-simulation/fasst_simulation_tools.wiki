@@ -1,7 +1,7 @@
 ## NGEE-Arctic ELM Docker Demos
 
 ### Quickstart Demos
-These examples are for a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
+These examples are for a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
 
 <br>
 
