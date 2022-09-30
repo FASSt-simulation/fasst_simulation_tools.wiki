@@ -22,8 +22,9 @@ _**Windows users:**_ you will need to do this by right-clicking on the app and s
 *    Select the "Resources" tab on the left-hand menu <br>
 *    Select "Filesharing" tab on the left-hand menu under "Advanced" <br>
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. <br>
-_**For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".**_ <br>
-_**If you don't want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_ <br>
+_**Windows users:**_ this will probably look like "C:\Users\username"<br>
+_**Mac users:**_ this will probably look like "/Users/username".**_ <br>
+If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"<br>
 
 * When you are done the Resources file sharing table should look something like the images below <br>
 _**Windows users:**_(with your username & address) <br>
