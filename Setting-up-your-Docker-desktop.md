@@ -1,8 +1,8 @@
 
 # 1. Download the Docker Desktop Application 
-*    This download will likely take 2-3 minutes and can be accessed at: https://docs.docker.com/get-docker/ 
-*    What is Docker Desktop?  Docker Desktop "enables developers to locally build, share, and run containerized applications and microservices. Docker Desktop includes Docker Engine, Docker CLI client, Docker Build/BuildKit, Docker Compose, Docker Content Trust, Kubernetes, Docker Scan, and Credential Helper. Docker Desktop is for Mac and Windows and includes the Docker Dashboard for working with local and remote container images, Dev Environments and more new features are being delivered every month such as Volume Management." 
-*    You can learn more about containers here: https://www.docker.com/resources/what-container/
+*    This download will likely take 2-3 minutes and can be accessed at: https://docs.docker.com/get-docker/ <br>
+*    What is Docker Desktop?  Docker Desktop "enables developers to locally build, share, and run containerized applications and microservices. Docker Desktop includes Docker Engine, Docker CLI client, Docker Build/BuildKit, Docker Compose, Docker Content Trust, Kubernetes, Docker Scan, and Credential Helper. Docker Desktop is for Mac and Windows and includes the Docker Dashboard for working with local and remote container images, Dev Environments and more new features are being delivered every month such as Volume Management." <br>
+*    You can learn more about containers here: https://www.docker.com/resources/what-container/ 
 
 ***
 
@@ -16,14 +16,14 @@
 
 # 3. Open Docker Desktop and Modify Settings 
 *  Open Docker Desktop. <br>
-_**In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"**_
-* Skip the Docker tutorial.
-* Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app
-*    Select the "Resources" tab on the left-hand menu
-*    Select "Filesharing" tab on the left-hand menu under "Advanced"
+_**In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"**_ <br>
+* Skip the Docker tutorial. <br>
+* Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app <br>
+*    Select the "Resources" tab on the left-hand menu <br>
+*    Select "Filesharing" tab on the left-hand menu under "Advanced" <br>
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. <br>
 _**For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".**_ <br>
-_**If you dont want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_
+_**If you dont want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_ <br>
 
 * When you are done the Resources file sharing table should look something like this (with your username & address)
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG)
