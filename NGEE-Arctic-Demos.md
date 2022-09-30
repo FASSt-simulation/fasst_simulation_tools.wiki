@@ -1,40 +1,26 @@
-## NGEE-Arctic ELM Docker Demos
+## NGEE-Arctic ELM Docker Demos <br>
+The following resources are the basis for the NGEE Arctic Modex workshop.
 
-### Quickstart Demos
-These examples are for a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
+### Modex Workshop homework
+[Setting up your Docker Desktop](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop) 
+is where you where you will find the homework instructions. We request all attendees to complete this homework assignment before the workshop. If you have difficulties, please reach out to the organizers on Slack. <br> 
+NGEE Arctic Slack: [https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg](https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg)
+Specific channel on the NGEE Arctic Slack for workshop attendees: [https://ngee-arctic.slack.com/archives/C045DKLNKAL ](https://ngee-arctic.slack.com/archives/C045DKLNKAL )
+
+### Basic runs of ELM
+This demo outlines out to run a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
 
 <br>
 <a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
 <br>
-These instructions go through how to run single-pixel (half-degree) ELM simulations for each of the four NGEE Arctic Field sites: <br>
-1. Utqiagvik BEO study site<br>
-2. Council Road Mile 71 study site<br>
-3. Kougarok Road Mile 64 study site<br>
-4. Teller Road Mile 27 study site<br>
-
-
+Instructions at this link go through how to run single-pixel (half-degree) ELM simulations for each of the four NGEE Arctic Field sites: <br>
+   1. Utqiagvik BEO study site<br>
+   2. Council Road Mile 71 study site<br>
+   3. Kougarok Road Mile 64 study site<br>
+   4. Teller Road Mile 27 study site<br>
 <br>
 
-
-[AK-BEOG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-BEOG-Demo-Quick-Start-Guide)
-A single-pixel (half-degree) ELM simulation example for the Utqiagvik BEO study site
-
-<br>
-
-[AK-CLG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-CLG-Demo-Quick-Start-Guide)
-A single-pixel (half-degree) ELM simulation example for the Council Road Mile 71 study site
-
-<br>
-
-[AK-K64G Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide)
-A single-pixel (half-degree) ELM simulation example for the Kougarok Road Mile 64 study site
-
-<br>
-
-[AK-TLG Quick Start](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-TLG-Demo-Quick-Start-Guide)
-A single-pixel (half-degree) ELM simulation example for the Teller Road Mile 27 study site
-
-<br>
+# How to look at model output in Jupyter notebook <br>
 
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/) container to view and analyze model output
 
