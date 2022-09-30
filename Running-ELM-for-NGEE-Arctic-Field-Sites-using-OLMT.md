@@ -10,8 +10,7 @@ To perform a quick run for a single site, you can copy and paste the following c
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5
 ```
 This code is broken down by color below to show what each part is doing and some of the options you can edit <br>
-![basic run code breakdown](https://user-images.githubusercontent.com/72757494/193320291-6eda31f7-873a-4f8c-9c35-2c4b56873cc9.png)
-
+![basic run code breakdown](https://user-images.githubusercontent.com/72757494/193320445-51ac8442-a200-4c3a-baca-e889b6f043be.png)
 
 # Option 2: Long Run (~2+ hours per site)
 ```
