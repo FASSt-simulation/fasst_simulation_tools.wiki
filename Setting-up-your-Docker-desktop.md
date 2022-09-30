@@ -58,7 +58,7 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 
 ***
 
-# 5. Download Docker Container (2 options)
+# 5. Download ELM Docker Container (2 options)
  
 * Open a terminal window on your computer. _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
 * The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You will use either of these names to download the appropriate image for your computer <br>
@@ -109,6 +109,11 @@ docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmd
 * When you are done, the last line on the terminal will read *** DONE*** <br>
 * Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
 
+***
+# 7. Download jupyter-lab Docker container for analyzing ELM output (2 Options)
+* Open a terminal window on your computer (or use existing terminal window). _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
+* The names of the Jupyter-Lab containers are "**elmlab_3.3.2**" for the basic environment (most users) and "**elmlab_gee_3.3.2**" for an enviroment containing the Google Earth Engine (GEE) and geemap libraries, allowing for comparison of ELM with GEE layers. Using "elmlab_gee_3.3.2" requires that you have a [GEE account](https://earthengine.google.com/faq/) <br>
+* To get the jupyter-lab image, in the terminal window type or just copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` for the base jupyter-lab environment or for GEE `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` into your terminal and hit enter <br>
 
 ***
 # CONGRATULATIONS 
