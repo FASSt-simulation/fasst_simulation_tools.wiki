@@ -5,7 +5,7 @@ The following resources are the basis for the NGEE Arctic Modex workshop.
 is where you where you will find the homework instructions. We request all attendees to complete this homework assignment before the workshop. If you have difficulties, please reach out to the organizers on Slack. <br> 
 <br>
 [Click here to join NGEE Arctic Slack](https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg) <br>
-The specific channel on NGEE Arctic Slack that we have set up for workshop attendees is called #modeling_workshop_attendees <br>
+Once you join NGEE Arctic Slack, you can join the specific channel we have set up for workshop attendees by hovering your mouse over the "Channels" tab in the left hand menu of slack and clicking the "+" symbol that shows up. Click "Browse Channels" and then select the channel called "#modeling_workshop_attendees" <br>
 
 ## Basic runs of ELM
 This demo outlines out to run a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). Please note that this demo was setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)). Thanks Dan for creating the OLMT tool that provides the foundation for our whole workshop's code!
