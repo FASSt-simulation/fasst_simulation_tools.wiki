@@ -8,7 +8,7 @@
 
 # 2. Install Docker Desktop on Your Computer 
 *    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer
-<br>_**Windows users:**_ When prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
+<br>_**Windows users:**_ If prompted, UNCHECK the box "Use WSL 2 instead of hyper-V (recommended)"
 *    There will be a lot of code whizzing by as files are unpacked and the like
 * Close the installation box when it is done
    
@@ -16,7 +16,7 @@
 
 # 3. Open Docker Desktop and Modify Settings 
 *  Open Docker Desktop. <br>
-_**Windows users:**_ you will need to do this by right-clicking on the app and selecting "Run as administrator"
+_**In Windows, you will need to do this by right-clicking on the app and selecting "Run as administrator"**_ <br>
 * Skip the Docker tutorial. <br>
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app <br>
 *    Select the "Resources" tab on the left-hand menu <br>
@@ -123,6 +123,11 @@ Option 2: Advanced, allows for interface with Google Earth Engine (GEE)
 
 After you get the
 * To get the jupyter-lab image, in the terminal window type or just copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` for the base jupyter-lab environment or for GEE `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` into your terminal and hit enter <br>
+
+***
+After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running, `docker image ls`
+![Screen Shot 2022-09-30 at 9 58 58 AM](https://user-images.githubusercontent.com/3067369/193286379-eed5d977-fd42-49ab-8fb6-b085eb481574.png)
+
 
 ***
 # CONGRATULATIONS 
