@@ -15,6 +15,7 @@ Demo instructions for these basic runs are located at <a href="https://github.co
 
 ## How to look at model output in Jupyter notebook <br>
 
+_Verity is working on this next_
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/) container to view and analyze model output
 
 <br>
