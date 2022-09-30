@@ -69,7 +69,7 @@ Note: you need to know what type of processor you are running because we have sl
  _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell" <br>
  _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program <br>
 
-* The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You need to choose the appropriate commands to download the appropriate container based on your processor type <br>
+* The names of the ELM Docker containers are "elm_v2-for-ngee" for AMD64 processors (likely most users) and "elm_v2-for-ngee_arm64" for ARM64 processors (e.g. Apple Silicon chips). You need to choose the appropriate commands to download the appropriate container based on your processor type <br>
 _**AMD64 users:**_ * In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
 _**ARM64 users:**_ In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
 
