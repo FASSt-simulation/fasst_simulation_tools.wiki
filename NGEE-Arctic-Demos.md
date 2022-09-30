@@ -4,10 +4,9 @@
 These examples are for a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
 
 <br>
-<a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Azure DDOS Protection Standard</a>
+<a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
 <br>
-
-A single-pixel (half-degree) ELM simulation that includes options for running at each of the four NGEE Arctic Field sites: <br>
+These instructions go through how to run single-pixel (half-degree) ELM simulations for each of the four NGEE Arctic Field sites: <br>
 1. Utqiagvik BEO study site<br>
 2. Council Road Mile 71 study site<br>
 3. Kougarok Road Mile 64 study site<br>
