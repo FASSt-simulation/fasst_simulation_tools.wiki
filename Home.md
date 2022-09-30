@@ -3,7 +3,10 @@ Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulat
 
 ## Setting up your Docker Environment
 [Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)
-Instructions for getting your local Docker environment setup to run ELM demos
+Instructions for getting your local Docker environment setup to run ELM demos <br>
+
+**Note:** We have created two different ELM containers - one for computers with standard AMD64 processors (most users) and one for newer Apple computers running Apple Silicon chips (i.e. ARM64). We have provided instructions in the relevant locations for how to run the tutorials depending on which version you are using for the Workshop
+
 
 <br>
 
