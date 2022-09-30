@@ -25,7 +25,7 @@ _**In Windows, you will need to do this by right-clicking on the app and selecti
 _**For Windows this will probably look like "C:\Users\username". For Macs this will probably look like "/Users/username".**_ <br>
 _**If you dont want to share your whole drive, you can also add specific folders, e.g. "/Users/username/scratch"**_ <br>
 
-* When you are done the Resources file sharing table should look something like this _**on Windows**_ (with your username & address)
+* When you are done the Resources file sharing table should look something like this _**on Windows**_ (with your username & address) <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
 
 or ****on Mac or Linux**** <br>
