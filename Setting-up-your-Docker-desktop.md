@@ -92,7 +92,7 @@ _**Most users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ```
-_**   ARM64 users:**_
+   _**ARM64 users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
 ```
