@@ -63,14 +63,14 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 ***
 
 # 5. Download ELM Docker Container<br>
-Note: you need to know what type of processor you are running because we have slightly different ELM containers setup for computers with standard AMD64 processors (most users) and one for newer Apple computers running Apple Silicon chips (i.e. ARM64).
+Note: you need to know what type of processor you are running because we have slightly different ELM containers setup for computers with standard AMD64 processors (most users) and versus ARM64 processors (in newer Mac computers running Apple Silicon chips).
 
 * Open a terminal window on your computer. <br>
  _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell" <br>
  _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program <br>
 
 * The names of the ELM Docker containers are "elm_v2-for-ngee" for AMD64 processors (likely most users) and "elm_v2-for-ngee_arm64" for ARM64 processors (e.g. Apple Silicon chips). You need to choose the appropriate commands to download the appropriate container based on your processor type <br>
-_**AMD64 users:**_ * In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
+_**Most users:**_ In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
 _**ARM64 users:**_ In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
 
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
@@ -85,13 +85,14 @@ _**ARM64 users:**_ In the terminal window type or copy and paste `docker pull fa
 # 6. Download meteorological data
 
 Option 1: Basic functionality
+Here again, we have two slightly different approaches based on the type of processor your computer is running
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type or just copy and paste the following command into your terminal and hit enter <br>
+_**Most users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ```
-* For ARM64 users, use
-
+_**ARM64 users:**_
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
 ```
