@@ -1,5 +1,9 @@
 # Quick Start Instructions for ELM Demos
-Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulations within a [Docker environment](https://www.docker.com/), or within the HPC environment on the modex.bnl.gov cluster
+Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulations within a [Docker environment](https://www.docker.com/)
+
+Some resources to learn more about Docker: <br>
+[Docker for beginners](https://docker-curriculum.com/) <br>
+[Docker for Dummies](https://dev.to/stevenmcgown/docker-for-dummies-2bff)
 
 ## Setting up your Docker Environment
 [Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)
