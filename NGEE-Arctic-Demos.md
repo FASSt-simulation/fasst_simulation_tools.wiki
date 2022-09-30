@@ -5,20 +5,12 @@ The following resources are the basis for the NGEE Arctic Modex workshop.
 is where you where you will find the homework instructions. We request all attendees to complete this homework assignment before the workshop. If you have difficulties, please reach out to the organizers on Slack. <br> 
 <br>
 [Click here to join NGEE Arctic Slack](https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg) <br>
-The specific channel on NGEE Arctic Slack that we have set up for workshop attendees is called #modeling_workshop_attendees
-[https://ngee-arctic.slack.com/archives/C045DKLNKAL](https://ngee-arctic.slack.com/archives/C045DKLNKAL)
+The specific channel on NGEE Arctic Slack that we have set up for workshop attendees is called #modeling_workshop_attendees <br>
 
 ## Basic runs of ELM
-This demo outlines out to run a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
-
+This demo outlines out to run a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)). 
 <br>
-<a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
-<br>
-Instructions at this link go through how to run single-pixel (half-degree) ELM simulations for each of the four NGEE Arctic Field sites: <br>
-   1. Utqiagvik BEO study site<br>
-   2. Council Road Mile 71 study site<br>
-   3. Kougarok Road Mile 64 study site<br>
-   4. Teller Road Mile 27 study site<br>
+Demo instructions are located at <a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
 <br>
 
 ## How to look at model output in Jupyter notebook <br>
