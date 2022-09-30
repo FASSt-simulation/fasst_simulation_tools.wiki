@@ -60,10 +60,10 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 
 # 5. Download Docker Container (2 options)
  
-* Open a terminal window on your computer. _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program.
-* The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You will use either of these names to download the appropriate image for your computer
-* In the terminal window type or just copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter
-* **Note:** for ARM64 users put `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter
+* Open a terminal window on your computer. _**In Windows**_, do this by going to the search bar on your bottom taskbar and search/select "**Windows PowerShell**." _**On a Mac**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "**Terminal**", then open the Terminal program <br>
+* The names of the ELM Docker container are "**elm_v2-for-ngee**" for AMD64 processors (likely most users) and "**elm_v2-for-ngee_arm64**" for ARM64 processors (e.g. Apple Silicon chips). You will use either of these names to download the appropriate image for your computer <br>
+* In the terminal window type or just copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
+* **Note:** for ARM64 users put `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
 
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
@@ -77,7 +77,15 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 Option 1: Basic functionality
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type or just copy and paste the following command into your terminal and hit enter <br>
-```docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh```
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+```
+* For ARM64 users, use
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
+```
+
 * If this is working, you should see the download progressing with an arrow bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/193110661-1146896c-bfe3-4217-b8a6-b3eb50358bdf.png)
 
@@ -96,9 +104,9 @@ Note that the terminal window will spit back an address for this new folder that
 docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
 ``` 
 
-* If this is working you will see lot of lines of code ending in .nc flash by.
-* The download will pause at one point and ask if you want to replace or a file. Hit y and enter
-* When you are done, the last line on the terminal will read *** DONE***
+* If this is working you will see lot of lines of code ending in .nc flash by <br>
+* The download will pause at one point and ask if you want to replace or a file. Hit y and enter <br>
+* When you are done, the last line on the terminal will read *** DONE*** <br>
 * Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
 
 
