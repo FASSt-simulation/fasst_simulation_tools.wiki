@@ -17,7 +17,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 This code is broken down by color below to show what each part is doing and some of the options you can edit <br>
 ![basic run code breakdown_ short](https://user-images.githubusercontent.com/72757494/193349369-d2ebb4f3-d463-4c27-b51a-71f64af31c7a.png)
 
-* If ELM is successfully performing a quick run, you will see code moving through your terminal window and it will look like the following when it is done: <br>
+* When ELM is performing a quick run, you will see code moving through your terminal window with a few stops and starts. When the run is complete the terminal window will say the following: <br>
 ![image](https://user-images.githubusercontent.com/72757494/193352364-6c4ce4ab-895d-4f5b-b4eb-6f486a3f1eba.png)
 
 * If you want to do quick runs for a site other than beo (Utqiagvik), you need need to edit the above code to inlude one of the following:<br>
@@ -31,6 +31,9 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 ```
 This slightly modified version of the code is broken down by color below to show what each part is doing and highlight changes made here to make the run longer <br>
 ![basic run code breakdown_ LONG](https://user-images.githubusercontent.com/72757494/193349473-d38ea8d1-8cf3-4310-97d7-c00de4adb776.png)
+
+* When ELM is performing a long run, you will see code moving through your terminal window with a few stops and starts. Similar to the quick run above, when the run is complete the terminal window will say: <br>
+![image](https://user-images.githubusercontent.com/72757494/193352364-6c4ce4ab-895d-4f5b-b4eb-6f486a3f1eba.png)
 
 
 # What next?
