@@ -5,8 +5,8 @@ The following resources are the basis for the NGEE Arctic Modex workshop.
 [Setting up your Docker Desktop](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop) 
 is where you where you will find the homework instructions. We request all attendees to complete this homework assignment before the workshop. If you have difficulties, please reach out to the organizers on Slack. <br> 
 <br>
-NGEE Arctic Slack: [https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg](https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg)
-Specific channel on the NGEE Arctic Slack for workshop attendees: [https://ngee-arctic.slack.com/archives/C045DKLNKAL ](https://ngee-arctic.slack.com/archives/C045DKLNKAL )
+[Click here to join NGEE Arctic Slack](https://join.slack.com/t/ngee-arctic/shared_invite/zt-1h46x5gus-sH6WErdH~xFcAGoHAFfpGg) <br>
+[Click here to join the specific channel on NGEE Arctic Slack that we have set up for workshop attendees ](https://ngee-arctic.slack.com/archives/C045DKLNKAL )
 
 ### Basic runs of ELM
 This demo outlines out to run a single-pixel ELM v2 simulation at an NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)).
