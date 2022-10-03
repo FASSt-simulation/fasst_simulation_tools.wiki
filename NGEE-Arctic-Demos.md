@@ -12,6 +12,7 @@ This demo illustrates how to execute a single-pixel ELM v2 simulation at each of
 
 <br>
 
+### How to get started with basic ELM simulations:
 Instructions for running basic ELM simulations are located in <a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
 
 <br>
