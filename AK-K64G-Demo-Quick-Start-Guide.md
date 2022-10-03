@@ -16,3 +16,10 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 
 **Note:** The simulation above will take 2+ hours to complete. 
 
+
+
+<br>
+
+#### NEXT, visualizing ELM outputs using jupyter notebook. 
+
+See (Visualizing AK-K64G simulation results)[https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter:-Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)#how-to-run-dockercontainer-of-jupyter-notebook-for-visualizing-elm-output---ak-k64g-example]
