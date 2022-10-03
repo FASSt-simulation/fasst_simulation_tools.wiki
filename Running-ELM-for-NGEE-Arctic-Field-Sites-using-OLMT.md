@@ -9,10 +9,10 @@ If you are wanting to do a more serious model run to generate robust model outpu
 # Option 1: Quick Run (~10 mins per site)
 
 * To perform a quick run for a single site, you can copy and paste the following code in your terminal window
-* Note that this code currently specifies a quick run for the beo site (Utqiavgik)
+* Note that this code currently specifies a quick but short (i.e. not good for data comparison) run for the beo site (Utqiavgik)
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5
 ```
 This code is broken down by color below to show what each part is doing and some of the options you can edit <br>
 ![basic run code breakdown_ short](https://user-images.githubusercontent.com/72757494/193349369-d2ebb4f3-d463-4c27-b51a-71f64af31c7a.png)
@@ -25,9 +25,9 @@ This code is broken down by color below to show what each part is doing and some
 `--site_name=kougarok`<br>
 `--site_name=teller`<br>
 
-# Option 2: Long Run (~2+ hours per site)
+# Option 2: Regular Run (~2+ hours per site)
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600
 ```
 This slightly modified version of the code is broken down by color below to show what each part is doing and highlight changes made here to make the run longer and output more robust. <br>
 ![basic run code breakdown_ LONG](https://user-images.githubusercontent.com/72757494/193349473-d38ea8d1-8cf3-4310-97d7-c00de4adb776.png)
