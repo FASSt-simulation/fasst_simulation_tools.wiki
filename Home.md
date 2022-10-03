@@ -35,14 +35,3 @@ Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/) conta
 
 <br>
 <br>
-<br>
-<br>
-
-## FASSt-simulation ELM Ensemble Demos
-Instructions for setting up a work environment and running single-pixel, one or many ensemble simulations of ELM on modex.bnl.gov using the [OLMT tool](https://github.com/dmricciuto/OLMT)
-
-[Environment setup](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-environment-to-run-OLMT-w--ELM-on-modex)
-
-<br>
-
-[Basic simulation](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Basic-OLMT-simulation-on-modex.bnl.gov)
