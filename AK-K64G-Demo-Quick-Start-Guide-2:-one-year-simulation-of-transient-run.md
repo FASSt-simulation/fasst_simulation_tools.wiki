@@ -1,7 +1,7 @@
 ## NGEE-Arctic: AK-K64G simulation example 2
 This example 2 runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. 
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example) 
+(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```
 
 (2) It will copy 4 default ELM point input files, namely 'domain.nc', 'surfdata.nc', 'surfdata.pftdyn.nc', and 'clm_parameters.nc', to a temporary work directory for purpose of user modification.
 
@@ -15,7 +15,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 ### I. Quick Start Example 2
 
-**NOTE** IF NOT YET, please do a full run of AK-64G exampe as in [AK-K64G Demo Quick Start Example](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example)
+**NOTE** IF NOT YET, please do a full run of AK-64G exampe as in [Quick Start Example](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example), but with option ``` --site_name=kougarok```
 
 
 **Step 1. Create docker volume named "elmwork"** <br>
