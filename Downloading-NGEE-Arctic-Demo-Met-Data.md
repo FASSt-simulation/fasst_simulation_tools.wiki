@@ -22,6 +22,9 @@ Initially you will see the script download the "master.zip" file from GitHub
 After this step, it will extract all of the data into the proper directory structure for using with ELM
 ![Screen Shot 2022-10-03 at 11 10 15 AM](https://user-images.githubusercontent.com/3067369/193612350-f3a98013-f466-4cd9-8f38-18481fae7b61.png)
 
+Finally, once complete you will see the script print *** DONE ***. At that point, you are ready to run ELM simulations!  Note: you may see some messages saying "tar: Ignoring unknown extended header keyword ". You can ignore those warnings.
+
+![Screen Shot 2022-10-03 at 11 11 49 AM](https://user-images.githubusercontent.com/3067369/193612815-1353d6ae-b07c-421f-baa2-4e20db396b0f.png)
 
 
 <br>
