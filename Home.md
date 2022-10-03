@@ -1,5 +1,5 @@
-# How to communicate during this worksho
-Throughout this workshop, we will be using Slack to discuss obstacles and make sure folks are on the same page. 
+# How to communicate during this workshop
+Throughout this workshop, we will be using Slack to make sure folks are on the same page and getting the most out of our planned activities. 
 If you have any difficulties before, during, or after the workshop please reach out the workshop organizers on Slack!
 Click here to join NGEE Arctic Modeling Workshop Slack (right-click, open in new tab)
 
