@@ -45,4 +45,5 @@ This slightly modified version of the code is broken down by color below to show
 
 # What next?
 Next you will want to look at model output from the short or long runs using Jupyter notebooks <br>
-INSERT URL HERE
+
+[Click here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) to open the tutorial on using Jupyter notebooks with ELM output (!!THIS IS DRAFT!!)
