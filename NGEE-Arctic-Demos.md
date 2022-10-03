@@ -8,9 +8,12 @@ is where you where you will find the homework instructions. We request all atten
 <br>
 
 ## Basic runs of ELM
-This demo outlines out to run a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). Please note that this demo was setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)). Thanks Dan for creating the OLMT tool that provides the foundation for our whole workshop's code!
+This demo outlines out to run a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). Please note that this demo was setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov))
+
 <br>
+
 Demo instructions for these basic runs are located at <a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
+
 <br>
 
 ## How to look at model output in Jupyter notebook <br>
