@@ -68,7 +68,11 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
  _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell" <br>
  _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program <br>
 
-* In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch` into your terminal and hit enter <br>
+* In the terminal window type or copy and paste the text below into your terminal and hit enter <br>
+```
+docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
+``` 
+<br>
 
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
 
