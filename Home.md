@@ -1,7 +1,7 @@
 # How to communicate during this workshop
 Throughout this workshop, we will be using Slack to make sure folks are on the same page and getting the most out of our planned activities. 
 If you have any difficulties before, during, or after the workshop please reach out the workshop organizers on Slack!
-Click here to join NGEE Arctic Modeling Workshop Slack (right-click, open in new tab)
+Click [here](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1gzg6a8lj-tClL_b8Su~C6MKR6ZS48CA) to join NGEE Arctic Modeling Workshop Slack (right-click, open in new tab)
 
 # What is Docker?
 Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulations within a [Docker environment](https://www.docker.com/)
