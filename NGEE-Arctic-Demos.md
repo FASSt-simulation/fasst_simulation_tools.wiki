@@ -4,7 +4,7 @@ The following resources are the basis for the NGEE Arctic Modex workshop.
 [Setting up your Docker Desktop](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop) 
 is where you where you will find the homework instructions. We request all attendees to complete this homework assignment before the workshop. If you have difficulties, please reach out to the organizers on Slack. <br> 
 <br>
-[Click here to join NGEE Arctic Modeling Workshop Slack](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1h48ihv5g-37Bf717HbDtaZ7Ca5PRDOA) <br>
+[Click here to join NGEE Arctic Modeling Workshop Slack](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1h48ihv5g-37Bf717HbDtaZ7Ca5PRDOA) (right-click, open in new tab) <br>
 <br>
 
 ## Basic NGEE-Arctic runs of ELM
