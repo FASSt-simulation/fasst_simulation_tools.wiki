@@ -11,14 +11,12 @@ Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulat
 [Docker for Dummies](https://dev.to/stevenmcgown/docker-for-dummies-2bff)
 [Helpful Docker commands](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Helpful-Docker-Commands) for managing your Docker environment
 
-### Setting up your Docker Environment
-[Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)
-Instructions for getting your local Docker environment setup to run ELM demos <br>
-
 ### Background on how we will use Docker in this workshop:<br>
 We have designed the workshop materials and tutorials to use two main Docker images, one for running the ELM model, which is built on a precursor container where all of the required libraries for ELM are compiled (e.g. netCDF, HDF5, Python), and a second that is used to analyze ELM simulation output in [Jupyter-Lab](https://jupyter.org/), as well as to configure custom parameter experiments. You can think about this as a "stack" of two different containers that can either be run in sequential order (i.e. run the ELM container, once complete run the jupyter-lab container to analyze the output) or can be used at the same time on a single computer. This allows a user to be running ELM simulations while also exploring the output of a previous simulation in Jupyter notebooks. Below we provide instructions for setting up and running ELM simulations in Docker as well as starting and using the Jupyter-Lab environment.  _**Note: because we are using Docker, users do not need to install Python or any special libraries on their computers, just the [Docker Desktop application](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop). Everything needed to run the model or launch jupyter-lab is contained within the two containers**_
 
-
+# Setting up your Docker Environment for the NGEE-Arctic modeling workshop
+[Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)
+Instructions for getting your local Docker environment setup to run ELM demos <br>
 
 # NGEE-Arctic ELM Docker Demos
 [NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT) Instructions for how to setup and run single-pixel ELM simulations at the core NGEE-Arctic study sites
