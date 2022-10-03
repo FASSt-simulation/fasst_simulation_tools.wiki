@@ -15,7 +15,7 @@ If you are wanting to do a more serious model run to generate robust model outpu
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5
 ```
 This code is broken down by color below to show what each part is doing and some of the options you can edit <br>
-![basic run code breakdown_ short](https://user-images.githubusercontent.com/72757494/193349369-d2ebb4f3-d463-4c27-b51a-71f64af31c7a.png)
+![basic run code breakdown_ short](https://user-images.githubusercontent.com/72757494/193601577-e9df8a81-3643-400e-a4fb-5c84ba0e2f0b.png)
 
 * When ELM is performing a quick run, you will see code moving through your terminal window with a few stops and starts. When the run is complete the terminal window will say the following: <br>
 ![image](https://user-images.githubusercontent.com/72757494/193352364-6c4ce4ab-895d-4f5b-b4eb-6f486a3f1eba.png)
@@ -30,7 +30,8 @@ This code is broken down by color below to show what each part is doing and some
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=200 --final_spinup_years=600
 ```
 This slightly modified version of the code is broken down by color below to show what each part is doing and highlight changes made here to make the run longer and output more robust. <br>
-![basic run code breakdown_ LONG](https://user-images.githubusercontent.com/72757494/193349473-d38ea8d1-8cf3-4310-97d7-c00de4adb776.png)
+![basic run code breakdown_ LONG](https://user-images.githubusercontent.com/72757494/193601666-1f09f829-b66f-46c9-a117-a97ae7871cfb.png)
+
 
 * When ELM is performing a long run, you will see code moving through your terminal window with a few stops and starts. Similar to the quick run above, when the run is complete the terminal window will say: <br>
 ![image](https://user-images.githubusercontent.com/72757494/193352364-6c4ce4ab-895d-4f5b-b4eb-6f486a3f1eba.png)
