@@ -21,9 +21,6 @@ We have designed the workshop materials and tutorials to use two main Docker ima
 
 
 # NGEE-Arctic ELM Docker Demos
-[Downloading Demo Met Data](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-NGEE-Arctic-Demo-Met-Data)
-Instructions for downloading the met forcing data for the NGEE Docker demos
-
 [NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT) Instructions for how to setup and run single-pixel ELM simulations at the core NGEE-Arctic study sites
 
 **Note:**
