@@ -8,7 +8,7 @@ is where you where you will find the homework instructions. We request all atten
 <br>
 
 ## Basic NGEE-Arctic runs of ELM
-This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, 165 years, respectively. The Docker simulation environment makes use of the 
+This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, 165 years, respectively. The Docker simulation environment makes use of the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) to 
 
 Please note that this demo was setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov))
 
