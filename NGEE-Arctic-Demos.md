@@ -8,13 +8,11 @@ is where you where you will find the homework instructions. We request all atten
 <br>
 
 ## Basic NGEE-Arctic runs of ELM
-This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, 165 years, respectively. The Docker simulation environment makes use of the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) to 
-
-Please note that this demo was setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov))
+This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, and 165 years, respectively. The simulations are controlled by [a wrapper script](https://github.com/FASSt-simulation/fasst_simulation_tools/blob/main/elm_scripts/ngeearctic_elm_scripts/olmt_scripts/ngeearctic_site_fullrun_userdata_docker.sh) that utilizes the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT), developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)). OLMT controls the creation, configuration, and execution each simulation, and at the completion of each simulation the wrapper uses "nrcat" in the [NCO](https://nco.sourceforge.net/) library to concatenate all transient simulation years and model variables into a new output file called "ELM_output.nc."
 
 <br>
 
-Demo instructions for these basic runs are located at <a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
+Instructions for running basic ELM simulations are located in <a href="https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT">Running ELM for NGEE Arctic Field Sites using OLMT</a>
 
 <br>
 
