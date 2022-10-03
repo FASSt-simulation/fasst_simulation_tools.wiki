@@ -16,29 +16,14 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fassts
 
 The script should download the driver data into the "elmdata" Docker volume
 
-<br>
+Initially you will see the script download the "master.zip" file from GitHub
+![Screen Shot 2022-10-03 at 11 09 00 AM](https://user-images.githubusercontent.com/3067369/193612069-a19b2179-d38e-4d36-928a-278e08b16b59.png)
+
+After this step, it will extract all of the data into the proper directory structure for using with ELM
+![Screen Shot 2022-10-03 at 11 10 15 AM](https://user-images.githubusercontent.com/3067369/193612350-f3a98013-f466-4cd9-8f38-18481fae7b61.png)
 
 
 
-#### Advanced: Selecting a custom data directory on the host computer
-
-##### Create a local directory on the host computer to contain the met forcing data
-e.g. 
-```
-mkdir -p ~/scratch/elmdata
-```
-
-##### Run the download script provided in the ELM Docker container. Replace "elmdata" with the new path
-```
-docker run -t -i --hostname=docker --user modeluser -v ~/scratch/elmdata:/inputdata 
-fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/download_elm_singlesite_forcing_data.sh
-```
-
-The script should now download the driver data into the directory located on the host computer. If you're using a PC, it's in C:\Users\YOUR_ACCOUNT_NAME\scratch\elmdata\. For Mac, is's in /Users/YOUR_ACCOUNT_NAME/scratch/elmdata/
-
-![Screen Shot 2022-08-11 at 9 10 14 AM](https://user-images.githubusercontent.com/3067369/184140969-42694d71-91e1-4c7e-a925-187c3001a441.png)
-
-<br>
 <br>
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
