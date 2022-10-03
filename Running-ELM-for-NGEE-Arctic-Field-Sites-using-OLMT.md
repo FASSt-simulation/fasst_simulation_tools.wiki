@@ -1,6 +1,12 @@
-# Background
+# Requirements
 
 In order to be able to run ELM for the NGEE Arctic Field Sites you will need to complete ALL of the homework activities for the NGEE Arctic Modex workshop listed in the [Setting up your Docker desktop ](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop) wiki page. 
+
+# What are we simulating and how?
+
+This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, and 165 years, respectively. The simulations are controlled by a wrapper script that utilizes the Offline Land Model Testbed, developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov). OLMT controls the creation, configuration, and execution each simulation, and at the completion of each simulation the wrapper calls the "nrcat" in the NCO library to concatenate all transient simulation years and model variables into a new output file called "ELM_output.nc". For each simulation set, we will use the "ELM_output.nc" file to analyze the model output in Jupyter-Lab notebooks.
+
+#Why are two options for running a simulation?
 
 When getting geared up to look at a suite of output variables, getting a feel for initial differences across sites, or just figuring out how changes to the model settings/ inputs/ parameters will broadly impact model output it can be extremely useful to do run a "quick" version of a simulation that only takes about 10 minutes to complete but still produces all the output variables. These output values will be somewhat reasonable but should not be considered fully trustworthy, because the shorter simulation length does not allow enough time for slower model pools (like soil organic matter) to reach a steady state, and the shorter simulation only includes a few years of the transient (historical) part of the simulation starting in 1850.
  
