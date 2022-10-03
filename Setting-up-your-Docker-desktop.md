@@ -63,21 +63,18 @@ Regardless of whether you followed option 1 or 2, your Docker desktop volumes sh
 ***
 
 # 5. Download ELM Docker Container<br>
-Note: you need to know what type of processor you are running because we have slightly different ELM containers setup for computers with standard AMD64 processors (most users) and versus ARM64 processors (in newer Mac computers running Apple Silicon chips).
 
 * Open a terminal window on your computer. <br>
  _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell" <br>
  _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program <br>
 
-* The names of the ELM Docker containers are "elm_v2-for-ngee" for AMD64 processors (likely most users) and "elm_v2-for-ngee_arm64" for ARM64 processors (e.g. Apple Silicon chips). You need to choose the appropriate commands to download the appropriate container based on your processor type <br>
-_**Most users:**_ In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee` into your terminal and hit enter <br>
-_**ARM64 users:**_ In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_arm64` into your terminal and hit enter <br>
+* In the terminal window type or copy and paste `docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch` into your terminal and hit enter <br>
 
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.
 
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
 
-* When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee" (TAG column).
+* When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee_multiarch" (TAG column).
 
 ![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
  
@@ -88,14 +85,11 @@ For both options, note that there are slightly different commands based on what 
 Option 1: Basic functionality<br>
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type or just copy and paste the following command into your terminal and hit enter <br>
-_**Most users:**_
+
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/download_elm_singlesite_forcing_data.sh
 ```
-   _**ARM64 users:**_
-```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
-```
+
 
 * If the meteorological data download is working, you should see the download progressing with an arrow bouncing left to right like this
 ![image](https://user-images.githubusercontent.com/72757494/193110661-1146896c-bfe3-4217-b8a6-b3eb50358bdf.png)
@@ -110,13 +104,8 @@ Note that the terminal window will spit back an address for this new folder that
 ![image](https://user-images.githubusercontent.com/72757494/193111152-8d6d0463-6772-4897-9ceb-a11e2c7d63cf.png)
 
 * Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives that showed up when you ran the above command (Ie, remove and replace C:/Users/vsi/scratch/) <br>
-_**Most users:**_
 ```
-docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee /scripts/download_elm_singlesite_forcing_data.sh
-``` 
-_**ARM64 users:**_
-```
-docker run -t -i --hostname=docker --user modeluser -v /Users/username/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_arm64 /scripts/download_elm_singlesite_forcing_data.sh
+docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/download_elm_singlesite_forcing_data.sh
 ``` 
 
 * If this is working you will see lot of lines of code ending in .nc flash by <br>
@@ -141,7 +130,7 @@ Option 2: Advanced, allows for interface with Google Earth Engine (GEE)
 * In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` and hit enter
 
 ***
-After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee" and one will be named "elmlab_3.3.2"
+After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee_multiarch" and one will be named "elmlab_3.3.2"
 
 ![image](https://user-images.githubusercontent.com/72757494/193303706-32da8fa1-e5f9-4f13-ba0b-a4fcf3c5b3fc.png)
 ***
