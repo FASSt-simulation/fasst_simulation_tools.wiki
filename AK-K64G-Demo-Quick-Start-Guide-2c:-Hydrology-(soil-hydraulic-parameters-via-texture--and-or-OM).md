@@ -2,7 +2,8 @@
 
 This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-provided soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`,  to allow ELM derive its soil hydraulic (and thermal) parameters, namely Clapp-Hornberger constants. 
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
+(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```
+
 
 (2) It will modify 'surfdata.nc', land surface properties for ELM to read, in a temporary work directory.
 
@@ -110,7 +111,7 @@ To, `129.9990416468083`, a value nearly representing peat (130 kg m-3 at maximum
 - In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
 
 <br>
