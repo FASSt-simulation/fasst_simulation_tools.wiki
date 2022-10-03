@@ -1,7 +1,7 @@
 ## NGEE-Arctic: AK-K64G simulation example 2
 This example 2 runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. 
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide:-full-run) 
+(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example) 
 
 (2) It will copy 4 default ELM point input files, namely 'domain.nc', 'surfdata.nc', 'surfdata.pftdyn.nc', and 'clm_parameters.nc', to a temporary work directory for purpose of user modification.
 
@@ -15,7 +15,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 ### I. Quick Start Example 2
 
-**NOTE** IF NOT YET, please do Step 1 ~ 4 as in [AK-K64G Demo Quick Start Example](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#quick-start-example)
+**NOTE** IF NOT YET, please do a full run of AK-64G exampe as in [AK-K64G Demo Quick Start Example](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example)
 
 
 **Step 1. Create docker volume named "elmwork"** <br>
@@ -44,14 +44,14 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
 
 <br>
 
 ***NOTE:*** ` /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh` can have 3 options:
 
-(1) `--transient_years=*` or `-trsy=*` : for user-provided transient run years from 1850, by default 10 (i.e. 1850-1859). Full transient run is 165 (i.e. from 1850 - 2015).
+(1) `--transient_years=*` or `-trsy=*` : for user-provided transient run years from 1850, by default 10 (i.e. 1850-1859). Full transient run is 165 (i.e. from 1850 - 2014).
 
 (2) `--init_ncfile=*` or `-finit=*` : for user-provided restart initial file, including full path. By default is `/tools/OLMT/examples/site_fullrun_docker_tr_demo_ini.nc`, which is provided for `AK-K64G` transient run as an example. 
 
