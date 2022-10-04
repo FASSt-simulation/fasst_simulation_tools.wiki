@@ -66,10 +66,10 @@ docker volume create elmoutput
 # 5. Download ELM Docker Container<br>
 
 * Open a terminal window on your computer. <br>
- _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell" <br>
+ _**Windows users:**_ do this by going to the search bar on your bottom taskbar, searching and then selecting "Windows PowerShell" <br>
  _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program <br>
 
-* In the terminal window type or copy and paste the text below into your terminal and hit enter <br>
+* In the terminal window, type or copy and paste the code below and hit enter <br>
 ```
 docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
 ``` 
@@ -86,9 +86,8 @@ docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
 ***
 # 6. Download meteorological data
 
-* Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
-* Type or just copy and paste the following command into your terminal and hit enter <br>
-
+* Open a terminal window on your computer the same way you did for previous steps (using the same window again is fine too if you still have it open)
+* Type or copy and paste the following command into your terminal and hit enter <br>
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/download_elm_singlesite_forcing_data.sh
 ```
@@ -112,6 +111,8 @@ You can learn more about JupyterLab here: https://jupyterlab.readthedocs.io/en/s
 After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee_multiarch" and one will be named "elmlab_3.3.2"
 
 ![image](https://user-images.githubusercontent.com/72757494/193303706-32da8fa1-e5f9-4f13-ba0b-a4fcf3c5b3fc.png)
+
+The image "elm_v2-for-ngee_multiarch" is the tool for actually running ELM while the image "elmlab_3.3.2" is a series of JupyterLab notebooks we will use for looking at output from the ELM runs.
 ***
 # CONGRATULATIONS 
 _**You are ready for the NGEE Arctic Modex workshop!**_
