@@ -11,7 +11,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
       --site AK-K64 --sitegroup NGEEArctic --caseidprefix NGEE \
       --nyears_ad_spinup 200 --nyears_final_spinup 600 --tstep 1 \
       --machine docker --compiler gnu --mpilib openmpi \
-      --cpl_bypass --gswp3 --daymet \
+      --cpl_bypass --gswp3 --daymet4 \
       --model_root /E3SM \
       --caseroot /output \
       --ccsm_input /inputdata \
