@@ -4,7 +4,7 @@ In order to be able to run ELM for the NGEE Arctic Field Sites you will need to 
 
 # What are we simulating and how?
 
-This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, and 165 years, respectively. The simulations are controlled by a wrapper script that utilizes the Offline Land Model Testbed, developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov). OLMT controls the creation, configuration, and execution each simulation, and at the completion of each simulation the wrapper calls the "nrcat" in the NCO library to concatenate all transient simulation years and model variables into a new output file called "ELM_output.nc". For each simulation set, we will use the "ELM_output.nc" file to analyze the model output in Jupyter-Lab notebooks.
+This demo illustrates how to execute a single-pixel ELM v2 simulation at each of the four NGEE-Arctic study site (Utqiagvik, Council, Kougarok, Teller). The simulation options include the number of Accelerated Decomposition (AD) spin-up years, standard spin-up years, and finally how many transient years to run each simulation. The default is 200, 600, and 165 years, respectively. The simulations are controlled by a wrapper script that utilizes the Offline Land Model Testbed, developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov). OLMT controls the creation, configuration, and execution each simulation. At the completion of each simulation, the wrapper calls the "nrcat" command to concatenate all transient simulation years and model variables into a new output file called "ELM_output.nc". This is a netcdf file that we will use Jupyter-Lab notebooks to analyze and explore.
 
 # Why are we sharing two options for running a simulation?
 
@@ -44,8 +44,7 @@ This slightly modified version of the code is broken down by color below to show
 
 
 # What next?
-Next you will want to look at model output from the short or long runs using Jupyter notebooks <br>
-
+You scan see that each simulation run generated its own volume in your docker desktop. Next, we will want to look at model output from the short or long runs using Jupyter Lab notebooks <br>
 [Click here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) to open the tutorial on using Jupyter notebooks with ELM output (!!THIS IS DRAFT!!)
 
 <br>
