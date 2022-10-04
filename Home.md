@@ -28,7 +28,7 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 
 # 4. Additional resources for advanced use
 NEED TO UPDATE
-*   ADD link here to downloading met data to computer
+*   [Downloading-met-data-to-user-computer-instead-of-docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
 *   ADD link here for running with google earth engine layers options
 
 <br>
