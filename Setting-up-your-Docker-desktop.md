@@ -78,8 +78,7 @@ docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.<br>
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
 
-* When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee_multiarch" (TAG column).
-
+* When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee_multiarch" (TAG column).<br>
 ![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
  
 ***
@@ -92,7 +91,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fassts
 ```
 
 
-* If the meteorological data download is working, you should see the download progressing with an arrow bouncing left to right like this
+* If the meteorological data download is working, you should see the download progressing with an arrow bouncing left to right like this: <br>
 ![image](https://user-images.githubusercontent.com/72757494/193110661-1146896c-bfe3-4217-b8a6-b3eb50358bdf.png)
 
 * When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at ~1.2GB
@@ -107,11 +106,12 @@ You can learn more about JupyterLab here: https://jupyterlab.readthedocs.io/en/s
 * In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` and hit enter
 
 ***
-After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee_multiarch" and one will be named "elmlab_3.3.2"
+After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee_multiarch" and one will be named "elmlab_3.3.2"<br>
 
 ![image](https://user-images.githubusercontent.com/72757494/193303706-32da8fa1-e5f9-4f13-ba0b-a4fcf3c5b3fc.png)
 
-The image "elm_v2-for-ngee_multiarch" is the tool for actually running ELM while the image "elmlab_3.3.2" is a series of JupyterLab notebooks we will use for looking at output from the ELM runs.
+Remember that image "elm_v2-for-ngee_multiarch" is the tool we will use for actually running ELM while the image "elmlab_3.3.2" is a series of JupyterLab notebooks we will use for looking at output from the ELM runs.
+
 ***
 # CONGRATULATIONS 
 _**You are ready for the NGEE Arctic Modex workshop!**_
