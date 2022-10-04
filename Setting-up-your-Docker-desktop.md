@@ -26,10 +26,10 @@ _**Windows users:**_ this will probably look like "C:\Users\username"<br>
 _**Mac users:**_ this will probably look like "/Users/username" <br>
 _**All users:**_ If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"<br>
 
-*    When you are done the Resources file sharing table should look something like the images below <br>
-_**Windows users:**_ your username & address should show up instead of vsi! <br>
+*    When you are done, the Resources file sharing table should look like one of the images below <br>
+_**Windows users:**_ your username & address should show up instead of vsi <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
-_**Mac users:**_ your username & address should show up instead of sserbin!<br>
+_**Mac users:**_ your username & address should show up instead of sserbin <br>
 ![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
 
 *    Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
