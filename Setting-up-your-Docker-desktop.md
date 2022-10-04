@@ -50,8 +50,14 @@ _**Troubleshooting notes:**_ If Docker Desktop fails to start, you may need to u
    * Open a terminal window on your computer <br>
  _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell"<br>
  _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
-   * In the terminal window type or copy and paste `docker volume create elmdata` into your terminal and hit enter
-   * In the terminal window type or copy and paste `docker volume create elmoutput` into your terminal and hit enter
+   * In the terminal window type or copy and paste the following code into your terminal window and hit enter
+```
+docker volume create elmdata
+```
+   * In the terminal window type or copy and paste the following code into your terminal window and hit enter
+```
+docker volume create elmoutput
+```
    * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be 2 new volumes visible in the table that are called elmdata and elmoutput.
 
 Regardless of whether you followed option 1 or 2, your Docker desktop volumes should now look like this: 
