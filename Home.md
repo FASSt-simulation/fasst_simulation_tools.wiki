@@ -25,7 +25,7 @@ This page includes a series of demonstration activities that we will be working 
 # 3. How will we look at model output?
 We will be using a series of Jupyter-Lab notebooks to dig through model output together. These are available here:
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
-Instructions for using the NGEE-Arctic [jupyter-lab](https://jupyter.org/)
+
 
 <br>
 <br>
