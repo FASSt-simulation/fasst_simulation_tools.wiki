@@ -29,7 +29,6 @@ _**All users:**_ If you don't want to share your whole drive, you can also add o
 *    When you are done the Resources file sharing table should look something like the images below <br>
 _**Windows users:**_ your username & address should show up instead of vsi! <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
-
 _**Mac users:**_ your username & address should show up instead of sserbin!<br>
 ![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
 
