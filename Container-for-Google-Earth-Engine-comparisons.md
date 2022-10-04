@@ -2,7 +2,11 @@ We have two JupyterLab containers we have setup: "elmlab_3.3.2" is the primary o
 
 * This option will require you have a [GEE account](https://earthengine.google.com/faq/) <br>
 * Open a terminal window on your computer (or use existing terminal window). 
-* In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` and hit enter
+* In the terminal window type or copy and paste the command below into the terminal and hit enter
+
+```
+docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
+```
 
 
 <br>
