@@ -78,7 +78,7 @@ docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
 
 * When this download is done, you can check that the container made it into your docker app. Select the "Images" tab in the left-hand menu in Docker. There should be an item that has an name "fasstsimulation/elm-builds" (NAME column) and "elm_v2-for-ngee_multiarch" (TAG column).<br>
-![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
+![image](https://user-images.githubusercontent.com/72757494/193930180-a4ab67b2-3963-4903-9b75-afc845060e78.png)
  
 ***
 # 6. Download meteorological data
