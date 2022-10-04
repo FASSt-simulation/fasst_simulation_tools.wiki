@@ -26,7 +26,9 @@ This page includes a series of demonstration activities that we will be working 
 We will be using a series of Jupyter-Lab notebooks to dig through model output together. These are available here:
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
 
-# 3. Additional resources for advanced work
-
+# 4. Additional resources for advanced use
+NEED TO UPDATE
+*potential to add links here to downloading met data to computer?*
+*link to GEE option instead of including above?*
 <br>
 <br>
