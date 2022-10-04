@@ -7,7 +7,7 @@ In addition to using the run wrapper script (XXXX), you can also setup an OLMT s
 
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput_custom_run:/output \
-      fasstsimulation/elm-builds:elm_v2-for-ngee bin/bash -c 'cd /tools/OLMT && python3 ./site_fullrun.py \
+      fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash -c 'cd /tools/OLMT && python3 ./site_fullrun.py \
       --site AK-K64 --sitegroup NGEEArctic --caseidprefix NGEE \
       --nyears_ad_spinup 200 --nyears_final_spinup 600 --tstep 1 \
       --machine docker --compiler gnu --mpilib openmpi \
