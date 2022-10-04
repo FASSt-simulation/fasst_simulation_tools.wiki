@@ -73,7 +73,6 @@ docker volume create elmoutput
 ```
 docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
 ``` 
-<br>
 
 * The download can take around 10 minutes or more to complete. If it is going well, your terminal window will show progress with a series of arrows that grow from left to right during each file's download.<br>
 ![image](https://user-images.githubusercontent.com/72757494/183970263-87cd2459-da07-420e-8496-7b952b710965.png)
@@ -110,7 +109,7 @@ docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ***
 After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee_multiarch" and one will be named "elmlab_3.3.2"<br>
 
-![image](https://user-images.githubusercontent.com/72757494/193303706-32da8fa1-e5f9-4f13-ba0b-a4fcf3c5b3fc.png)
+![image](https://user-images.githubusercontent.com/72757494/193303706-32da8fa1-e5f9-4f13-ba0b-a4fcf3c5b3fc.png)<br>
 Remember that image "elm_v2-for-ngee_multiarch" is the tool we will use for actually running ELM while the image "elmlab_3.3.2" is a series of JupyterLab notebooks we will use for looking at output from the ELM runs.
 
 ***
