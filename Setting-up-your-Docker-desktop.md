@@ -8,7 +8,7 @@
 
 # 2. Install Docker Desktop on Your Computer 
 *    Open the Docker Desktop Installer that you downloaded. Note that this will require having administrative privileges on your computer.
-<br>_**Windows users:**_ When prompted, uncheck the box "Use WSL 2 instead of hyper-V (recommended)"
+<br>_**Windows users:**_ When prompted, uncheck the box for "Use WSL 2 instead of hyper-V (recommended)"
 *    There will be a lot of code whizzing by as files are unpacked and the like
 * Close the installation box when it is done
    
@@ -24,19 +24,17 @@ _**Windows users:**_ you will need to do this by right-clicking on the app and s
 *    Select the "+" symbol and add your computer's main drive here so Docker can access and write to your computer. <br>
 _**Windows users:**_ this will probably look like "C:\Users\username"<br>
 _**Mac users:**_ this will probably look like "/Users/username" <br>
-If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"<br>
+_**All users:**_ If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"<br>
 
 * When you are done the Resources file sharing table should look something like the images below <br>
-_**Windows users:**_ (your username & address should show up instead of vsi!) <br>
+_**Windows users:**_ your username & address should show up instead of vsi! <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
 
-_**Mac or Linux users:**_ (your username & address should show up instead of sserbin!)<br>
+_**Mac users:**_ your username & address should show up instead of sserbin!<br>
 ![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
-
 
 * Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
 ![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
-
 
 _**Troubleshooting notes:**_ If Docker Desktop fails to start, you may need to uninstall and reinstall the program. A very common mistake for Windows users to is to forget to run with administrative privileges! This is an easy one to forget and even doing it once will muck things up for future runs. If this happens to you, the easiest thing to do is uninstall and reinstall Docker Desktop.
 
@@ -51,10 +49,10 @@ _**Troubleshooting notes:**_ If Docker Desktop fails to start, you may need to u
 
    Option 2: Command Line
    * Open a terminal window on your computer <br>
- _**Windows users:**_, do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell"<br>
- _**Mac users:**_, click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
-   * In the terminal window type or just copy and paste `docker volume create elmdata` into your terminal and hit enter
-   * In the terminal window type or just copy and paste `docker volume create elmoutput` into your terminal and hit enter
+ _**Windows users:**_ do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell"<br>
+ _**Mac users:**_ click the magnifying glass on the right side of the menu bar on top of the screen (to open Spotlight search) and type "Terminal", then open the Terminal program.
+   * In the terminal window type or copy and paste `docker volume create elmdata` into your terminal and hit enter
+   * In the terminal window type or copy and paste `docker volume create elmoutput` into your terminal and hit enter
    * You can check that this was successful by opening the docker app and navigating to the "Volumes" tab on the left hand menu. There should be 2 new volumes visible in the table that are called elmdata and elmoutput.
 
 Regardless of whether you followed option 1 or 2, your Docker desktop volumes should now look like this: 
