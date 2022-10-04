@@ -26,14 +26,14 @@ _**Windows users:**_ this will probably look like "C:\Users\username"<br>
 _**Mac users:**_ this will probably look like "/Users/username" <br>
 _**All users:**_ If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"<br>
 
-* When you are done the Resources file sharing table should look something like the images below <br>
+*    When you are done the Resources file sharing table should look something like the images below <br>
 _**Windows users:**_ your username & address should show up instead of vsi! <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
 
 _**Mac users:**_ your username & address should show up instead of sserbin!<br>
 ![Screen Shot 2022-09-30 at 8 51 18 AM](https://user-images.githubusercontent.com/3067369/193273559-53e09685-a858-43f0-9a34-90be464cc557.png)
 
-* Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
+*    Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
 ![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
 
 _**Troubleshooting notes:**_ If Docker Desktop fails to start, you may need to uninstall and reinstall the program. A very common mistake for Windows users to is to forget to run with administrative privileges! This is an easy one to forget and even doing it once will muck things up for future runs. If this happens to you, the easiest thing to do is uninstall and reinstall Docker Desktop.
