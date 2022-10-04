@@ -4,7 +4,7 @@ If you have any difficulties before, during, or after the workshop please reach 
 Click [here](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1gzg6a8lj-tClL_b8Su~C6MKR6ZS48CA) to join NGEE Arctic Modeling Workshop Slack (right-click, open in new tab)
 
 # What is Docker?
-Docker is an open-source project that allows programmers to deploy their applications in a sandbox (called containers) to run on the host operating system (Linux). Docker allows programmers to package an application with all of its dependencies into a standardized unit for software development and use by other users. There is a lot more background information available on Docker [at their website.](https://docker-curriculum.com/)
+Docker is an open-source project that allows programmers to deploy their applications in a sandbox (called containers) to run on the host operating system (Linux). Docker allows programmers to package an application with all of its dependencies (code, data, etc) into a standardized unit that other users can work with despite running different types of operating systems. There is a lot more background information available on Docker [at their website.](https://docker-curriculum.com/)
 
 ### Some resources to learn more about Docker (right-click, open in a new tab): <br>
 [Docker for beginners](https://docker-curriculum.com/) <br>
@@ -15,11 +15,10 @@ Docker is an open-source project that allows programmers to deploy their applica
 We have designed the workshop materials and tutorials to use two main Docker images, one for running the ELM model, which is built on a precursor container where all of the required libraries for ELM are compiled (e.g. netCDF, HDF5, Python), and a second that is used to analyze ELM simulation output in [Jupyter-Lab](https://jupyter.org/), as well as to configure custom parameter experiments. You can think about this as a "stack" of two different containers that can either be run in sequential order (i.e. run the ELM container, once complete run the jupyter-lab container to analyze the output) or can be used at the same time on a single computer. This allows a user to be running ELM simulations while also exploring the output of a previous simulation in Jupyter notebooks. Below we provide instructions for setting up and running ELM simulations in Docker as well as starting and using the Jupyter-Lab environment.  _**Note: because we are using Docker, users do not need to install Python or any special libraries on their computers, just the [Docker Desktop application](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop). Everything needed to run the model or launch jupyter-lab is contained within the two containers**_
 
 # Setting up your Docker Environment for the NGEE-Arctic modeling workshop
-[Docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)
-Instructions for getting your local Docker environment setup to run ELM demos <br>
+Instructions for getting your local Docker environment setup are [available here.](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Setting-up-your-Docker-desktop)<br>
 
 # NGEE-Arctic ELM Docker Demos
-[NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT) Instructions for how to setup and run single-pixel ELM simulations at the core NGEE-Arctic study sites
+This page includes a series of demos that we will be working through during the workshop so that folks g[NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT) Instructions for how to setup and run single-pixel ELM simulations at the core NGEE-Arctic study sites
 
 **Note:**
 NGEE-Arctic ELM demos are provided for the Utqiagvik and the Seward Peninsula sites.  The site options are: "beo", "council", "kougarok", and "teller". These are used with the --site_name option in **OLMT_docker_example.sh** script to select the site for each simulation.
