@@ -13,3 +13,7 @@ docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmd
 * The download will pause at one point and ask if you want to replace or a file. Hit y and enter <br>
 * When you are done, the last line on the terminal will read *** DONE*** <br>
 * Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
+<br>
+<br>
+
+### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
