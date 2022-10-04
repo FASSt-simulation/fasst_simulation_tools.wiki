@@ -27,9 +27,9 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
 
 # 4. Additional resources for advanced use
-NEED TO UPDATE
+NEED TO UPDATE, there are more tools to list here and these two are currently very bare bones drafts
 *   [Downloading-met-data-to-user-computer-instead-of-docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
-*   ADD link here for running with google earth engine layers options
+*   [Container-for-Google-Earth-Engine-comparisons](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Container-for-Google-Earth-Engine-comparisons)
 
 <br>
 <br>
