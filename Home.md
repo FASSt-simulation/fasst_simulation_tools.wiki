@@ -4,7 +4,7 @@ If you have any difficulties before, during, or after the workshop please reach 
 Click [here](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1gzg6a8lj-tClL_b8Su~C6MKR6ZS48CA) to join NGEE Arctic Modeling Workshop Slack (right-click, open in new tab)
 
 # What is Docker?
-Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulations within a [Docker environment](https://www.docker.com/)
+Docker is an open-source project that allows programmers to deploy their applications in a sandbox (called containers) to run on the host operating system (Linux). Docker allows programmers to package an application with all of its dependencies into a standardized unit for software development and use by other users. There is a lot more background information available on Docker [at their website.](https://docker-curriculum.com/)
 
 ### Some resources to learn more about Docker (right-click, open in a new tab): <br>
 [Docker for beginners](https://docker-curriculum.com/) <br>
