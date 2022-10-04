@@ -83,10 +83,8 @@ docker pull fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch
 ![image](https://user-images.githubusercontent.com/72757494/193109488-37e4f880-2a3a-4a8f-aeb2-9fefaf4a4f47.png)
  
 ***
-# 6. Download meteorological data (2 options)
-For both options, note that there are slightly different commands based on what type of processor your computer uses.
+# 6. Download meteorological data
 
-Option 1: Basic functionality<br>
 * Open a terminal window on your computer the same way you did for previous steps (using the same one again is fine too if it is still open!)
 * Type or just copy and paste the following command into your terminal and hit enter <br>
 
@@ -100,38 +98,14 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata fassts
 
 * When the download is done, you can look in the volumes on your Docker app and see that the elm data folder is now at ~1.2GB
 
-Option 2: Advanced, download a copy of the meteorological data to your computer
-* Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
-`mkdir -p ~/elmdata`
-Note that the terminal window will spit back an address for this new folder that looks like this
-
-![image](https://user-images.githubusercontent.com/72757494/193111152-8d6d0463-6772-4897-9ceb-a11e2c7d63cf.png)
-
-* Download the data to this location by typing the following code BUT you will need to modify the folder location to match the address on you computer where the folder elmdata lives that showed up when you ran the above command (Ie, remove and replace C:/Users/vsi/scratch/) <br>
-```
-docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmdata:/inputdata fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/download_elm_singlesite_forcing_data.sh
-``` 
-
-* If this is working you will see lot of lines of code ending in .nc flash by <br>
-* The download will pause at one point and ask if you want to replace or a file. Hit y and enter <br>
-* When you are done, the last line on the terminal will read *** DONE*** <br>
-* Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
 
 ***
-# 7. Download JupyterLab Docker container for analyzing ELM output (2 Options)
+# 7. Download JupyterLab Docker container for analyzing ELM output
 We are going to be using JupyterLab for exploring output from the ELM model runs. JupyterLab is a environment that allows python code, notebooks, and data to be bundled together. We have setup a specific container on Docker for a JupyterLab that includes code for graphing and analyzing ELM output so that will give folks a few basic tools for data exploration without having to learn python from scratch. 
 You can learn more about JupyterLab here: https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html 
 
-The names of the the two JupyterLab containers we have setup are "elmlab_3.3.2" for the basic environment (most users) and "elmlab_gee_3.3.2" for an environment containing the Google Earth Engine (GEE) and geemap libraries, allowing for comparison of ELM with GEE layers. 
-
-Option 1: Basic Functionality
 * Open a terminal window on your computer (or use existing terminal window). 
 * In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_3.3.2` and hit enter
-
-Option 2: Advanced, allows for interface with Google Earth Engine (GEE)
-* This option will require you have a [GEE account](https://earthengine.google.com/faq/) <br>
-* Open a terminal window on your computer (or use existing terminal window). 
-* In the terminal window type or copy and paste `docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2` and hit enter
 
 ***
 After all of these steps, you should have the two primary Docker images on your computer. You can check this in your open terminal by running `docker image ls` or by looking on Docker Desktop and clicking on the "Images" tab on the left-hand menu. One image should be named "elm_v2-for-ngee_multiarch" and one will be named "elmlab_3.3.2"
