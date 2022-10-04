@@ -28,7 +28,8 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 
 # 4. Additional resources for advanced use
 NEED TO UPDATE
-*potential to add links here to downloading met data to computer?*
-*link to GEE option instead of including above?*
+*   ADD link here to downloading met data to computer
+*   ADD link here for running with google earth engine layers options
+
 <br>
 <br>
