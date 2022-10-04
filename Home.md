@@ -1,6 +1,6 @@
 # How to communicate during this workshop
 Throughout this workshop, we will be using Slack to make sure folks are on the same page and getting the most out of our planned activities. 
-If you have any difficulties before, during, or after the workshop please reach out the workshop organizers on Slack!
+If you have any difficulties before, during, or after the workshop please reach out the workshop organizers on Slack!<br>
 Click [here](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1gzg6a8lj-tClL_b8Su~C6MKR6ZS48CA) to join NGEE Arctic Modeling Workshop Slack (right-click, open in new tab)
 
 # What is Docker?
@@ -8,7 +8,7 @@ Wiki pages demonstrating how to run example ELM single-pixel or ensemble simulat
 
 ### Some resources to learn more about Docker (right-click, open in a new tab): <br>
 [Docker for beginners](https://docker-curriculum.com/) <br>
-[Docker for Dummies](https://dev.to/stevenmcgown/docker-for-dummies-2bff)
+[Docker for Dummies](https://dev.to/stevenmcgown/docker-for-dummies-2bff)<br>
 [Helpful Docker commands](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Helpful-Docker-Commands) for managing your Docker environment
 
 ### Background on how we will use Docker in this workshop:<br>
