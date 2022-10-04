@@ -20,7 +20,7 @@ We request that workshop attendees complete this homework prior to arriving at t
 
 # 2.  NGEE-Arctic ELM Docker Demos
 This page includes a series of demonstration activities that we will be working through together during the workshop:
-[NGEE-Arctic ELM Docker Demos](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/NGEE-Arctic-Demos) 
+[Running ELM for NGEE Arctic Field Sites](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT)
 
 # 3. How will we look at model output?
 We will be using a series of Jupyter-Lab notebooks to dig through model output together. These are available here:
