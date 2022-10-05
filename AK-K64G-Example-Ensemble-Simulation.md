@@ -52,8 +52,13 @@ slatop 12 0.009 0.045
 <br>
 
 * You will also see that the transient directory in your elmoutput/UQ folder will contain 6 ensemble members, as well as a copy of the file that controlled the parameter perturbation experiment used in this short demo
+
 ![Screen Shot 2022-10-05 at 9 40 35 AM](https://user-images.githubusercontent.com/3067369/194074763-3924cf63-ea51-4451-aa38-5f6fdd2d809a.png)
 
+<br>
+
+### Part 2: Viewing the ensemble output from the short demo 
+* If you have not already done so, create a new docker volume called "elmwork" either in the Docker Desktop app or by typing `docker volume create elmwork` in your open terminal
 
 
 
