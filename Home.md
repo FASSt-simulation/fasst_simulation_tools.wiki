@@ -42,7 +42,7 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 
 * [Example ELM ensemble simulation](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Example-Ensemble-Simulation)
 
-* [Perturbing inputs from meteorological forcing files](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Scaling-Demo)
+* [Perturbing inputs from meteorological forcing files](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Meteorology-Scaling-Demo)
 
 * [Scaling N or P deposition from forcing files](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Scaling-N-P-Deposition-Demo)
 
