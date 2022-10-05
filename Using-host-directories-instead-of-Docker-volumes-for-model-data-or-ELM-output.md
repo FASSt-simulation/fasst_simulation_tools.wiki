@@ -23,7 +23,11 @@ docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmd
 
 2. Next, make sure the desired output directory exists on your host machine. e.g. `mkdir -p /Users/sserbin/scratch/elmoutput`
 
-3. 
+3. Once you have your new host directory and its mapped in Docker, you can use this location to store ELM simulation output. You can do this within the standard Docker call for starting a simulation.  For example, to store in "/Users/sserbin/scratch/elmoutput" you can copy and past this text into an open terminal:
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v /Users/sserbin/scratch/elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=beo --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5
+```
+Note: The default `elmoutput:/output` has been replaced with `/Users/sserbin/scratch/elmoutput:/output` Also note that Docker requires full paths to output locations, e.g. `/Users/sserbin/scratch/elmoutput:/output` and not `~/scratch/elmoutput:/output`
 
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
