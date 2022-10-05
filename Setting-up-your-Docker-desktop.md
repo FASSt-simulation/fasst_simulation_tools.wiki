@@ -11,12 +11,17 @@
 <br>_**Windows users:**_ When prompted, uncheck the box for "Use WSL 2 instead of hyper-V (recommended)"
 *    There will be a lot of code whizzing by as files are unpacked and the like
 * Close the installation box when it is done
-   
+*   This last step is for _**Windows users only**_. You will need to add your computer to the docker-users group. Do this by going to the search bar on your bottom taskbar and search/select "Windows PowerShell." The select this app by right-clicking and choosing "Run as administrator." In the terminal window that opens up, you will type the following code but you need to replace "ornl\vsi" with the appropriate details for your username and computer. The code below currently is for Verity's username (vsi) on her ORNL computer.
+NEED TO ADD INFO ON HOW TO CHECK CORRECT STRUCTURE FOR YOUR COMPUTER
+
+```
+   net localgroup docker-users ornl\vsi /ADD
+```
 ***
 
 # 3. Open Docker Desktop and Modify Settings 
 *  Open Docker Desktop <br>
-_**Windows users:**_ you will need to do this by right-clicking on the app and selecting "Run as administrator" <br>
+_**Windows users:**_ you will need to do this by right-clicking on the docker app and selecting "Run as administrator" <br>
 * Skip the Docker tutorial. <br>
 * Go to Settings by opening the gear symbol in the upper right hand corner of the Docker app <br>
 *    Select the "Resources" tab on the left-hand menu <br>
