@@ -26,12 +26,11 @@ This page includes a series of demonstration activities that we will be working 
 We will be using a series of Jupyter-Lab notebooks to dig through model output together. These are available here:
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
 
-# 4. Additional resources for advanced use
+# 4. Additional resources and advanced simulation options
 NEED TO UPDATE, there are more tools to list here and these two are currently very bare bones drafts
 *   [Using a host directory instead of a Docker volume to store model data and/or ELM output](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
 *   [Jupyter Lab Container with Google Earth Engine](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Lab-Container-with-Google-Earth-Engine:-for-model-data-evaluation) You can use this alternative Jupyter-Lab environment to analyze ELM output and develop notebooks that can compare model output with GEE remote sensing layers
 
-# 5. Advanced simulation options
 * [Run restart: 1-year transient simulation](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run)
 
 * [Modifying the leaf parameter SLA](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Modifying-the-vegetation-parameter-Specific-Leaf-Area)
