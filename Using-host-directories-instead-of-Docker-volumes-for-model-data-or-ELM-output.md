@@ -16,6 +16,14 @@ docker run -t -i --hostname=docker --user modeluser -v C:/Users/vsi/scratch/elmd
 * When you are done, the last line on the terminal will read *** DONE*** <br>
 * Navigate to the elmdata folder on your computer and check that it is full of data (should be ~1.2GB in size)
 <br>
-<br>
+
+## Using a host directory to store ELM simulation output
+1. First, you need to decide where you want to create the output folder on your host machine and make sure the path is mapped as a resource in your Docker Desktop application. For example "/Users/sserbin/scratch/elmoutput" In this case "/Users/sserbin/scratch/" needs to be mapped in the File Sharing Resources page
+![Screen Shot 2022-10-05 at 8 55 38 AM](https://user-images.githubusercontent.com/3067369/194065647-19f4dddb-f097-4af3-a890-66058aeb3a66.png)
+
+2. Next, make sure the desired output directory exists on your host machine. e.g. `mkdir -p /Users/sserbin/scratch/elmoutput`
+
+3. 
+
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
