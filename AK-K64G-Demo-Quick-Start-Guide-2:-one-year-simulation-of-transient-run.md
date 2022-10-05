@@ -5,7 +5,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 (2) It will copy 4 default ELM point input files, namely 'domain.nc', 'surfdata.nc', 'surfdata.pftdyn.nc', and 'clm_parameters.nc', to a temporary work directory for purpose of user modification.
 
-(3) The model run will output user-specified variables and for individual PFT if variable(s) are for plants. An example user namelist for such a purpose is in the temporary work directory as well. 
+(3) The model run will output an EXTRA user-specified variables and for individual PFT if variable(s) are for plants. An example user namelist for such a purpose is in the temporary work directory as well. 
 
 (4) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
@@ -15,7 +15,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 ### I. Quick Start Example 2
 
-**NOTE** IF NOT YET, please do a full run of AK-64G exampe as in [Quick Start Example](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide#ngee-arctic-ak-k64g-simulation-example), but with option ``` --site_name=kougarok```
+**NOTE** IF NOT YET but you'd like try a NGEE-Arctic site other than Kougarok (code name: AK-64G), please do a full run of example using ` --site_name=beo`, or ` --site_name=teller`, or `--site_name=council`, as in [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site)
 
 
 **Step 1. Create docker volume named "elmwork"** <br>
@@ -173,7 +173,7 @@ For an example, by clicking `Create New View for Output`,
 
 <br>
 
-***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `ELM_output.nc`, etc. 
+***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `My_AK-K64G_ICB20TRCNPRDCTC.elm.h1.1850-01-01-00000.nc`, `ELM_output.nc`, `ELM_output_pft.nc`, etc.  TIPS - those file(s) with *.elm.h0.*.nc is (are) default ELM output, while *.elm.h1.*.nc is (are) user-defined output.
 
 (1) ELM case. <br>
 
