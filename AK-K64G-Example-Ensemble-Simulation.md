@@ -10,7 +10,31 @@ docker pull fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch
 
 * To perform a quick ensemble, you can copy and paste the following code in your terminal window
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=10 --num_groups=4
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=4 --num_groups=2
+```
+
+This will execute an ensemble with the following options:
+site_name=kougarok
+ad_spinup_years=10
+final_spinup_years=20
+transient_years=5
+num_ens=4
+num_groups=2
+
+* The default file to control parameter options (param_list_example_kougarok) is located in the /scripts folder in the ELM container.  We can view this later, for now here is a copy of what that file contains
+```
+flnr 11 0.07 0.145
+flnr 12 0.07 0.145
+vcmaxha 11 50000 75000
+vcmaxha 12 50000 75000
+jmaxha 11 35000 55000
+jmaxha 12 35000 55000
+roota_par 11 4.0 10
+roota_par 12 6 15
+mbbopt 11 2 13
+mbbopt 12 2 13
+slatop 11 0.009 0.045
+slatop 12 0.009 0.045
 ```
 
 <br>
