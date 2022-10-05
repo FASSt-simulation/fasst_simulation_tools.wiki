@@ -32,7 +32,9 @@ NEED TO UPDATE, there are more tools to list here and these two are currently ve
 *   [Jupyter-Lab-Container-with-Google-Earth-Engine](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Lab-Container-with-Google-Earth-Engine:-for-model-data-evaluation)
 
 # 5. Advanced simulation options
-* [Run restart: 1-year transient simulation] https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run
+* [Run restart: 1-year transient simulation](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run)
+
+* [Modifying the leaf parameter SLA](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Modifying-the-vegetation-parameter-Specific-Leaf-Area)
 
 <br>
 <br>
