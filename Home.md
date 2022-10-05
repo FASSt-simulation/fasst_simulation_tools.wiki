@@ -36,5 +36,7 @@ NEED TO UPDATE, there are more tools to list here and these two are currently ve
 
 * [Modifying the leaf parameter SLA](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Modifying-the-vegetation-parameter-Specific-Leaf-Area)
 
+* [Modifying the leaf Vcmax via the ELM parameter flnr](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2b:--C-Cycle-(adjusting-Vcmax-via-flnr))
+
 <br>
 <br>
