@@ -15,7 +15,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 ```
 
 This will execute an ensemble with the following options: <br>
-case_prefix=OLM_ens (default, can be changed.  We will explore changing this below)
+case_prefix=OLM_ens (default, can be changed.  We will explore changing this below) <br>
 site_name=kougarok <br>
 ad_spinup_years=10 <br> 
 final_spinup_years=20 <br>
@@ -46,6 +46,10 @@ slatop 12 0.009 0.045
 ![Screen Shot 2022-10-05 at 9 40 05 AM](https://user-images.githubusercontent.com/3067369/194074656-71652ba2-2c53-4232-a287-ed214dae248e.png)
 
 <br>
+
+You may also note some warning messages during the model execution that are safe to ignore, e.g. 
+<img width="1153" alt="Screen Shot 2022-10-05 at 2 48 09 PM" src="https://user-images.githubusercontent.com/3067369/194138642-6617db9a-7774-4a7d-a06f-823074a8a7ad.png">
+
 
 * When the simulation completes you will see a message similar to this show up in your terminal screen
 <img width="836" alt="Screen Shot 2022-10-05 at 9 43 07 AM" src="https://user-images.githubusercontent.com/3067369/194075410-7903e880-40ab-4bb1-a4b3-03227d41517b.png">
