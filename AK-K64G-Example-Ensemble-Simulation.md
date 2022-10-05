@@ -62,6 +62,11 @@ slatop 12 0.009 0.045
 
 
 
+
+* Select the ensemble output folder you wish to review, e.g. 
+<img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
+
+
 <br>
 <br>
 
