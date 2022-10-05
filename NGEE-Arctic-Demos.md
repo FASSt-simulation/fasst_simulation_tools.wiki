@@ -37,6 +37,9 @@ A custom single-pixel ELM simulation example for the Kougarok Mile 64 study site
 [AK-K64G OLMT Ensemble - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Ensemble-Demo)
 A single-pixel ensemble ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT to setup a custom ensemble AK-KG64 run with a user-selected number of spinup years and the provided OLMT example parameter option file
 
+[AK-K64G OLMT Scaling - example 1](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-OLMT-Scaling-Demo)
+A single-pixel ensemble ELM simulation example for the Kougarok Mile 64 study site. This example shows how to run OLMT to scale temperature and precipitation (rain/snow) separately and jointly. We analyze output against a base case to look at how these changes in scaling meteorological data will change different model outputs.
+
 <br>
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
