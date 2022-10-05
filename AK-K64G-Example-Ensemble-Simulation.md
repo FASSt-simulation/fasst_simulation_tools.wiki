@@ -14,6 +14,7 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 ```
 
 This will execute an ensemble with the following options: <br>
+case_prefix=OLM_ens (default, can be changed.  We will explore changing this below)
 site_name=kougarok <br>
 ad_spinup_years=10 <br> 
 final_spinup_years=20 <br>
@@ -38,14 +39,22 @@ mbbopt 12 2 13
 slatop 11 0.009 0.045
 slatop 12 0.009 0.045
 ```
+<br>
+* Once you start the ensemble simulations and after the model builds and the cases start executing, you will see a new "UQ" folder show up in your "elmoutput" docker volume.  Inside you will see the three core case groups show up as the execute, AD spinup, spinup and transient
 
 ![Screen Shot 2022-10-05 at 9 40 05 AM](https://user-images.githubusercontent.com/3067369/194074656-71652ba2-2c53-4232-a287-ed214dae248e.png)
 
+<br>
 
+* When the simulation completes you will see a message similar to this show up in your terminal screen
+<img width="836" alt="Screen Shot 2022-10-05 at 9 43 07 AM" src="https://user-images.githubusercontent.com/3067369/194075410-7903e880-40ab-4bb1-a4b3-03227d41517b.png">
+
+<br>
+
+* You will also see that the transient directory in your elmoutput/UQ folder will contain 6 ensemble members, as well as a copy of the file that controlled the parameter perturbation experiment used in this short demo
 ![Screen Shot 2022-10-05 at 9 40 35 AM](https://user-images.githubusercontent.com/3067369/194074763-3924cf63-ea51-4451-aa38-5f6fdd2d809a.png)
 
 
-<img width="836" alt="Screen Shot 2022-10-05 at 9 43 07 AM" src="https://user-images.githubusercontent.com/3067369/194075410-7903e880-40ab-4bb1-a4b3-03227d41517b.png">
 
 
 <br>
