@@ -10,7 +10,7 @@ docker pull fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch
 
 * To perform a quick ensemble, you can copy and paste the following code in your terminal window
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=4 --num_groups=2
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=6 --num_groups=3
 ```
 
 This will execute an ensemble with the following options: <br>
@@ -18,8 +18,10 @@ site_name=kougarok <br>
 ad_spinup_years=10 <br> 
 final_spinup_years=20 <br>
 transient_years=5 <br>
-num_ens=4 <br>
+num_ens=6 <br>
 num_groups=2 <br>
+
+This translates to 10 years of accelerated decomposition spinup, 20 years of standard spinup, and a 5 (1850-1855) year transient simulation per ensemble member.  The additional options are the number of parameter ensembles (6) and the number of MPI groups (2) to run these cases.
 
 * The default file to control parameter options (param_list_example_kougarok) is located in the /scripts folder in the ELM container.  We can view this later, for now here is a copy of what that file contains
 ```
