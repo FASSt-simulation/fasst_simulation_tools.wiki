@@ -10,7 +10,11 @@ Snow is projected...
 
 Figure.
 
-List out code lines.
+We can use options in OLMT as to see how ELM simulations would change under different temperature and precipitation conditions.
+
+
+### Case 1: Increasing temperature by +8.5°C.
+
 
 Go through analysis script.
 
