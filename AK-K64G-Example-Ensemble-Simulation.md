@@ -69,6 +69,14 @@ slatop 12 0.009 0.045
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
 
+### Part 3: Revising and restart an ELM ensemble run
+* You can revise the previous simulation experiment by increasing the length of the spinup and transient runs
+
+* You can also edit the parameter list and options and re-run the simulation using the latest options
+
+MORE HERE
+
+
 <br>
 <br>
 
