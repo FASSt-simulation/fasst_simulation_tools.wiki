@@ -29,7 +29,7 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 # 4. Additional resources for advanced use
 NEED TO UPDATE, there are more tools to list here and these two are currently very bare bones drafts
 *   [Downloading-met-data-to-user-computer-instead-of-docker](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
-*   [Container-for-Google-Earth-Engine-comparisons](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Container-for-Google-Earth-Engine-comparisons)
+*   [Jupyter-Lab-Container-with-Google-Earth-Engine](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Lab-Container-with-Google-Earth-Engine:-for-model-data-evaluation)
 
 <br>
 <br>
