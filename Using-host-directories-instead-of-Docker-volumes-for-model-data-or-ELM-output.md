@@ -1,3 +1,5 @@
+## Using a host directory to store the required ELM input data (i.e. met forcing, surface files, parameter files, etc)
+
 * Create a local directory on the host computer to contain the met forcing data by running this code in your terminal
 `mkdir -p ~/elmdata`
 Note that the terminal window will spit back an address for this new folder that looks like this
