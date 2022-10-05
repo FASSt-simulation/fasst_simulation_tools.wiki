@@ -8,6 +8,10 @@ We have two JupyterLab containers we have setup: "elmlab_3.3.2" is the primary o
 docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
 ```
 
+### Using the GEE notebook to explore model-data comparisons and benchmarking
+
+Within 
+
 
 <br>
 <br>
