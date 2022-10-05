@@ -12,8 +12,23 @@ Figure.
 
 We can use options in OLMT as to see how ELM simulations would change under different temperature and precipitation conditions.
 
-
 ### Case 1: Increasing temperature by +8.5°C.
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10 --add_temperature=8.5 --startdate_add_temperature=18550101 --case_prefix="future_T"
+```
+
+### Case 2: Scaling precipitation (increase snow by 40% and rain by 100%).
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10 --scale_snow=1.4 --startdate_scale_snow=18550101 --scale_rain=2.0 --startdate_scale_rain=18550101 --case_prefix="future_P"
+```
+
+### Case 3: Incorporating changes to both temperature and precipitation 
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10 --scale_snow=1.4 --startdate_scale_snow=18550101 --scale_rain=2.0 --startdate_scale_rain=18550101 --add_temperature=8.5 --startdate_add_temperature=18550101 --case_prefix="future_TP"
+```
 
 
 Go through analysis script.
