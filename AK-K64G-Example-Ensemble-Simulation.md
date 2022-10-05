@@ -61,6 +61,8 @@ slatop 12 0.009 0.045
 * If you have not already done so, create a new docker volume called "elmwork" either in the Docker Desktop app or by typing `docker volume create elmwork` in your open terminal
 
 
+<img width="480" alt="Screen Shot 2022-10-05 at 9 59 18 AM" src="https://user-images.githubusercontent.com/3067369/194079254-dbb90bd9-c8f3-42de-9d8e-cde9bdb1aaf1.png">
+
 
 
 * Select the ensemble output folder you wish to review, e.g. 
