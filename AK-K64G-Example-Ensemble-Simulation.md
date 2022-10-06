@@ -41,6 +41,7 @@ slatop 11 0.009 0.045
 slatop 12 0.009 0.045
 ```
 <br>
+
 * Once you start the ensemble simulations and after the model builds and the cases start executing, you will see a new "UQ" folder show up in your "elmoutput" docker volume.  Inside you will see the three core case groups show up as the execute, AD spinup, spinup and transient
 
 ![Screen Shot 2022-10-05 at 9 40 05 AM](https://user-images.githubusercontent.com/3067369/194074656-71652ba2-2c53-4232-a287-ed214dae248e.png)
@@ -68,16 +69,26 @@ You may also note some warning messages during the model execution that are safe
 
 <img width="480" alt="Screen Shot 2022-10-05 at 9 59 18 AM" src="https://user-images.githubusercontent.com/3067369/194079254-dbb90bd9-c8f3-42de-9d8e-cde9bdb1aaf1.png">
 
-
+<br>
 
 * Select the ensemble output folder you wish to review, e.g. 
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
+<br>
+<br>
 
-### Part 3: Revising and restart an ELM ensemble run
-* You can revise the previous simulation experiment by increasing the length of the spinup and transient runs
+### Part 3: Revising and restarting an ELM ensemble run
+* You can revise the previous simulation experiment by increasing the length of the spinup and transient runs. For example, you could modify the spinup and transient run length. The below example will run a 200 year AD and 600 final spinup, and simulate then full transient period (1850-2014) for a similar 6-ensemble simulation
 
-* You can also edit the parameter list and options and re-run the simulation using the latest options
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --num_ens=6 --num_groups=3
+```
+
+<br>
+
+* You may also want to experiment with changing the parameter options, including what ELM parameters are considered in the perturbation experiment, what PFTs to target for each site, as well as the parameter ranges. 
+
+
 
 MORE HERE
 
