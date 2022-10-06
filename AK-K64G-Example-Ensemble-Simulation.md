@@ -75,6 +75,14 @@ You may also note some warning messages during the model execution that are safe
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
 <br>
+
+![Screen Shot 2022-10-06 at 3 06 32 PM](https://user-images.githubusercontent.com/3067369/194397894-623e9364-e8a4-4406-abf1-75f66fa7325d.png)
+
+![ensGPP](https://user-images.githubusercontent.com/3067369/194400571-3920d01f-bdbf-44e2-9b9b-217cd6260737.png)
+
+
+
+<br>
 <br>
 
 ### Part 3: Revising and restarting an ELM ensemble run
