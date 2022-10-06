@@ -3,11 +3,10 @@ ELM requires a set of forcing timeseries in order to run. In most E3SM simulatio
 ## Setting up model simulations.
 First, we will run the model scenarios for different iterations of temperature and rain/snow changes.
 
-Temperature is projected to shift by up to +8.5 degrees by CMIP6 models, downscaled using ClimateNA data sets (link/reference).
+Temperature is projected to shift by up to +8.5°C by CMIP6 models, downscaled using ClimateNA data sets .
 
-Rain is projected...
-
-Snow is projected...
+| Site   | High-emissions scenario                                     | Low-emissions scenario                                      |
+|        | Temperature change (°C) | Rainfall change | Snowfall Change | Temperature change (°C) | Rainfall change | Snowfall Change | 
 
 Figure.
 
