@@ -5,16 +5,16 @@ ELM requires a set of forcing timeseries in order to run. In most E3SM simulatio
 ## Setting up model simulations
 First, we will run the model scenarios for different iterations of temperature and rain/snow changes.
 
-Temperature is projected to shift by up to +8.5°C by CMIP6 models, downscaled using a 13 member ensemble from CMIP6, calculated based on ClimateNA data (https://climatena.ca/). Rainfall and snowfall changes are based on 
+Temperature is projected to shift by up to +8.5°C at the NGEE sites by CMIP6 models, downscaled using a 13 member ensemble from CMIP6, calculated based on ClimateNA data (https://climatena.ca/). Rainfall and snowfall changes are based on 
 
 #### High-emissions scenario, annual means (SSP585, 2041-2070/2071-2100)
 
-| Site      | Temperature change (°C) | Summer precipitation change | Winter snowfall Change |
+| Site      | Temperature change (°C) | Summer precipitation change (%) | Winter snowfall Change |
 | :---:     | :---:                   | :---:           | :---:           |
-| Council   |5.0/8.4                  | 1.17/1.28
-| Kougarok  |5.4/5.6
-| Teller    |5.2/8.5
-| Utqiagvik |
+| Council   |5.0/8.4                  | 17/28           |11/-29           |
+| Kougarok  |5.4/5.6                  | 21/20           |11/12            |
+| Teller    |5.2/8.5                  | 21/32           |-1/-36           |
+| Utqiagvik |X.X/X.X                  | YY/YY           |ZZ/ZZ            |
 
 #### Low/medium-emissions scenario, annual means (SSP245, period? 2041-2070 or 2071-2100?)
 
