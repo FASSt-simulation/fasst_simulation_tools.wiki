@@ -90,6 +90,7 @@ You can then navigate to the ensemble output by going to `/output/cime_run_dirs/
 <br>
 
 The transient results are in `OLMT_ens_AK-K64G_ICB20TRCNPRDCTCBC`, where you will see a series of sub-directories (e.g. g00001, g00002, ...)
+
 ![Screen Shot 2022-10-07 at 11 58 18 AM](https://user-images.githubusercontent.com/3067369/194597122-2ca962cb-25cb-4f4c-8c47-270f5ac4529a.png)
 
 <br>
