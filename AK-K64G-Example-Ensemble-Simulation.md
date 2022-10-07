@@ -220,6 +220,22 @@ slatop 11 0.009 0.045
 slatop 12 0.009 0.045
 ```
 
+<br>
+
+After you create the new parameter file, you can start a new ensemble simulation the same way you setup the previous runs. In this case, you create another new `case_prefix` to store the new results, e.g. `--case_prefix=OLMT_ens_sla_flnr`. An example of the full run command is
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output \
+-v elmwork:/example_inputs fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh \
+--site_name=kougarok --case_prefix=OLMT_ens_sla_flnr --ad_spinup_years=30 --final_spinup_years=60 \
+--transient_years=20 --num_ens=4 --num_groups=2 --param_list=/example_inputs/param_list_example_kougarok_flnr_sla
+```
+
+<br>
+
+Once the new simulation is complete, you can then review the output using the same `plot_ELM_ensembles.ipynb` notebook but opening the new ensemble location (set earlier when creating the runs), e.g. `OLMT_ens_sla_flnr_AK-K64G_ICB20TRCNPRDCTCBC`
+
+![ensNEE](https://user-images.githubusercontent.com/3067369/194644572-52cbdfeb-ed22-40f6-aa9a-e6a6dadf5edd.png)
 
 
 
