@@ -206,6 +206,18 @@ Once you hit enter and start the new run, you will see the new cases build and t
 <br>
 <br>
 
+### Part 4: Ensemble targeting SLA and flnr (and as a result Vcmax)
+Using this same approach, we can also re-create the earlier SLA and flnr parameter experiments but using the OLMT parameter ensemble perturbation capabilities.  In this case we will make another version of the parameter file but only retain the SLA and flnr rows, e.g. 
+
+```
+flnr 11 0.07 0.145
+flnr 12 0.07 0.145
+slatop 11 0.009 0.045
+slatop 12 0.009 0.045
+```
+
+
+
 ### Ensemble simulation options: <br>
 There are several options you can tweak for running ensemble simulations.  These are: <br>
 `--case_prefix` which allows you to change the output path, e.g. `--case_prefix=OLMT_ens_kougarok_v1` <br>
