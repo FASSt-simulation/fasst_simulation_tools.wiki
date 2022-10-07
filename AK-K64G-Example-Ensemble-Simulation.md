@@ -92,14 +92,29 @@ The transient results are in `OLMT_ens_AK-K64G_ICB20TRCNPRDCTCBC`, where you wil
 
 ![Screen Shot 2022-10-07 at 11 58 18 AM](https://user-images.githubusercontent.com/3067369/194597122-2ca962cb-25cb-4f4c-8c47-270f5ac4529a.png)
 
+<br>
 
+You will also see the parameter settings file used for the ensemble simulation.
 
+<br>
+
+To plot the results of this first ensemble simulation, navigate back to home by clicking the folder icon in the path browser
+![Screen Shot 2022-10-07 at 12 00 40 PM](https://user-images.githubusercontent.com/3067369/194597666-2326f96e-3065-42ed-969c-5e0c42d9c2b0.png)
+
+<br>
+
+Once back, navigate into the scripts folder and open the "plot_ELM_ensembles.ipynb" file
+
+![Screen Shot 2022-10-07 at 12 02 23 PM](https://user-images.githubusercontent.com/3067369/194597872-b95c4868-4ae6-4df8-bc5c-fac958e5163a.png)
+
+<br>
 <br>
 
 Select the ensemble output folder you wish to review, e.g. 
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
 <br>
+
 
 ![Screen Shot 2022-10-06 at 3 06 32 PM](https://user-images.githubusercontent.com/3067369/194397894-623e9364-e8a4-4406-abf1-75f66fa7325d.png)
 
