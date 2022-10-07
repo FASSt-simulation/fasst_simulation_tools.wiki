@@ -7,13 +7,13 @@ First, we will run the model scenarios for different iterations of temperature a
 
 Temperature is projected to shift by up to +8.5°C by CMIP6 models, downscaled using a 13 member ensemble from CMIP6, calculated based on ClimateNA data (https://climatena.ca/). Rainfall and snowfall changes are based on 
 
-#### High-emissions scenario, annual means (SSP585, 2041-2070/2071-2100?)
+#### High-emissions scenario, annual means (SSP585, 2041-2070/2071-2100)
 
-| Site      | Temperature change (°C) | Rainfall change | Snowfall Change |
+| Site      | Temperature change (°C) | Precipitation change | Snowfall Change |
 | :---:     | :---:                   | :---:           | :---:           |
-| Council   |
-| Kougarok  |
-| Teller    |
+| Council   |5.0/8.4
+| Kougarok  |5.4/5.6
+| Teller    |5.2/8.5
 | Utqiagvik |
 
 #### Low/medium-emissions scenario, annual means (SSP245, period? 2041-2070 or 2071-2100?)
