@@ -5,18 +5,18 @@ ELM requires a set of forcing timeseries in order to run. In most E3SM simulatio
 ## Setting up model simulations
 First, we will run the model scenarios for different iterations of temperature and rain/snow changes.
 
-Temperature is projected to shift by up to +8.5°C at the NGEE sites by CMIP6 models, downscaled using a 13 member ensemble from CMIP6, calculated based on ClimateNA data (https://climatena.ca/). Rainfall and snowfall changes are based on 
+Mean annual temperature is projected to shift by up to +8.5°C at the NGEE sites by CMIP6 models, downscaled using a 13 member ensemble from CMIP6, calculated based on ClimateNA data (https://climatena.ca/). Precipitation in summer and winter precipitation as snow changes are based on percent differences from a climate normal (1971-2000). Temperature changes are the °C differences from this normal.
 
-#### High-emissions scenario, annual means (SSP585, 2041-2070/2071-2100)
+#### High-emissions scenario, mean annual or seasonal (SSP585, 2041-2070/2071-2100)
 
-| Site      | Temperature change (°C) | Summer precipitation change (%) | Winter snowfall Change |
+| Site      | Temperature change (°C) | Summer precipitation change (%) | Winter precipitation Change |
 | :---:     | :---:                   | :---:           | :---:           |
 | Council   |5.0/8.4                  | 17/28           |11/-29           |
 | Kougarok  |5.4/5.6                  | 21/20           |11/12            |
 | Teller    |5.2/8.5                  | 21/32           |-1/-36           |
 | Utqiagvik |X.X/X.X                  | YY/YY           |ZZ/ZZ            |
 
-#### Low/medium-emissions scenario, annual means (SSP245, period? 2041-2070 or 2071-2100?)
+#### Low/medium-emissions scenario, annual means (SSP245, period? 2041-2070 or 2071-2100?) ##Do we need to do this do you think?
 
 | Site      | Temperature change (°C) | Rainfall change | Snowfall Change |
 | :---:     | :---:                   | :---:           | :---:           |
@@ -26,8 +26,6 @@ Temperature is projected to shift by up to +8.5°C at the NGEE sites by CMIP6 mo
 | Utqiagvik |
 
 
-
-Figure.
 
 We can use options in OLMT as to see how ELM simulations would change under using these different temperature and precipitation conditions.
 
@@ -39,11 +37,11 @@ First, we run a case with no changes to the forcing data to use as a comparison 
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10
 ``` 
 
-#### Case 1: Increasing temperature by +8.5°C.
-This first case adds 8.5°C to the forcing temperature input files, starting on 1855-01-01. The `--case_prefix` flag here is important - if we did not supply it, running this case would overwrite the values from case 0! As we have specified 10 transient years in the simulation, our transient simulation will run from 1/1/1850 to 1/1/1860:
+#### Case 1: Increasing temperature by +5.6°C.
+This first case adds 5.6°C to the forcing temperature input files, starting on 1855-01-01. The `--case_prefix` flag here is important - if we did not supply it, running this case would overwrite the values from case 0! As we have specified 10 transient years in the simulation, our transient simulation will run from 1/1/1850 to 1/1/1860:
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10 --add_temperature=8.5 --startdate_add_temperature=18550101 --case_prefix="future_T"
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10 --add_temperature=5.6 --startdate_add_temperature=18550101 --case_prefix="future_T"
 ```
 
 #### Case 2: Scaling precipitation (increase snow by 40% and rain by 100%).
