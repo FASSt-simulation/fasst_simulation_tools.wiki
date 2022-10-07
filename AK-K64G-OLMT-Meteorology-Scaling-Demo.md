@@ -9,9 +9,9 @@ Temperature is projected to shift by up to +8.5°C by CMIP6 models, downscaled u
 
 #### High-emissions scenario, annual means (SSP585, 2041-2070/2071-2100)
 
-| Site      | Temperature change (°C) | Precipitation change | Snowfall Change |
+| Site      | Temperature change (°C) | Summer precipitation change | Winter snowfall Change |
 | :---:     | :---:                   | :---:           | :---:           |
-| Council   |5.0/8.4
+| Council   |5.0/8.4                  | 1.17/1.28
 | Kougarok  |5.4/5.6
 | Teller    |5.2/8.5
 | Utqiagvik |
