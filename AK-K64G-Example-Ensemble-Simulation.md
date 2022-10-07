@@ -235,9 +235,27 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 
 Once the new simulation is complete, you can then review the output using the same `plot_ELM_ensembles.ipynb` notebook but opening the new ensemble location (set earlier when creating the runs), e.g. `OLMT_ens_sla_flnr_AK-K64G_ICB20TRCNPRDCTCBC`
 
+<br>
+
+For example, the variation in Net Ecosystem Exchange (NEE) given the parameter options for flnr and SLA.  In this case, flnr alters the value of Vcmax which is a key physiological parameter controlling carbon fluxes
+
 ![ensNEE](https://user-images.githubusercontent.com/3067369/194644572-52cbdfeb-ed22-40f6-aa9a-e6a6dadf5edd.png)
 
+<br>
 
+![ensGPP](https://user-images.githubusercontent.com/3067369/194645724-8775d54e-0631-4e02-9cec-00b556ad349e.png)
+
+
+Similar to above, but for LAI (which is partially controlled by variation in SLA)
+
+![ensTLAI](https://user-images.githubusercontent.com/3067369/194645620-59484c9e-59d6-49d2-a043-abc1466f0da4.png)
+
+<br>
+<br>
+
+Congratulations, at this point you should be a pro at setting up ensembles! Try experimenting with different parameters, parameter options, or spinup or transient run lengths to see how the results change. And don't forget that if you change the notebooks and want to save a copy for later you need to download a copy to your host computer!
+
+<br>
 
 ### Ensemble simulation options: <br>
 There are several options you can tweak for running ensemble simulations.  These are: <br>
