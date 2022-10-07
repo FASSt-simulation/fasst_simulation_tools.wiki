@@ -76,7 +76,7 @@ docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jov
 
 <br>
 
-One the container loads and you open the browser tab to enter into the Jupyter-Lab environment, you can navigate to the output location fo the new ensemble run.  Do this by opening the `output` folder in the directory tree on the left
+Once the container loads and you open the browser tab to enter into the Jupyter-Lab environment, you can navigate to the output location fo the new ensemble run.  Do this by opening the `output` folder in the directory tree on the left
 
 ![Screen Shot 2022-10-07 at 11 55 26 AM](https://user-images.githubusercontent.com/3067369/194596528-16a77180-cf0a-48e4-95e5-5bfd3f6de62f.png)
 
@@ -207,7 +207,11 @@ Once you hit enter and start the new run, you will see the new cases build and t
 <br>
 
 ### Part 4: Ensemble targeting SLA and flnr (and as a result Vcmax)
-Using this same approach, we can also re-create the earlier SLA and flnr parameter experiments but using the OLMT parameter ensemble perturbation capabilities.  In this case we will make another version of the parameter file but only retain the SLA and flnr rows, e.g. 
+Using this same approach, we can also re-create the earlier SLA and flnr parameter experiments but using the OLMT parameter ensemble perturbation capabilities.  In this case we will make another version of the parameter file but only retain the SLA and flnr rows
+
+<br>
+
+In the "work" folder, make another copy of the original parameter file, and give it a new name like `param_list_example_kougarok_flnr_sla` In that file edit so that the contents look like the example below and save the file
 
 ```
 flnr 11 0.07 0.145
@@ -215,6 +219,7 @@ flnr 12 0.07 0.145
 slatop 11 0.009 0.045
 slatop 12 0.009 0.045
 ```
+
 
 
 
