@@ -87,9 +87,9 @@ You can then navigate to the ensemble output by going to `/output/cime_run_dirs/
 <img width="480" alt="Screen Shot 2022-10-05 at 9 59 18 AM" src="https://user-images.githubusercontent.com/3067369/194079254-dbb90bd9-c8f3-42de-9d8e-cde9bdb1aaf1.png">
 
 <br>
+<br>
 
 The transient results are in `OLMT_ens_AK-K64G_ICB20TRCNPRDCTCBC`, where you will see a series of sub-directories (e.g. g00001, g00002, ...)
-
 ![Screen Shot 2022-10-07 at 11 58 18 AM](https://user-images.githubusercontent.com/3067369/194597122-2ca962cb-25cb-4f4c-8c47-270f5ac4529a.png)
 
 <br>
@@ -116,21 +116,24 @@ Once you open the "plot_ELM_ensembles.ipynb" notebook, you can start analyzing t
 
 <br>
 
-Also note that like the other notebooks, you will select which simulation output you want to review.  You do this on step 3 where you select the ensemble output folder you wish to review, e.g. 
+Also note that like the other notebooks, you will select which simulation output you want to review.  You do this in step 3 where you select the ensemble output folder you wish to review, e.g. 
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
 <br>
 
-And then on step 4 you will see a list of all ensemble sub-directories printed to the screen
+And then in step 4 you will see a list of all ensemble sub-directories printed to the screen
 ![Screen Shot 2022-10-06 at 3 06 32 PM](https://user-images.githubusercontent.com/3067369/194397894-623e9364-e8a4-4406-abf1-75f66fa7325d.png)
 
-Once you select the output you wish to plot, on step 5 the notebook will load the output from
+Once you select the output you wish to plot, in step 5 the notebook will load the output from each sub-directory into new objects labeled "output_0, output_1, ...:"
 
+<br>
 
+Using these output objects, a series of standardized plots will then generate ensemble plots including all ensemble member output read into Python in step 5, for example a plot of Gross Primary Productivity (GPP)
 ![ensGPP](https://user-images.githubusercontent.com/3067369/194400571-3920d01f-bdbf-44e2-9b9b-217cd6260737.png)
 
+Using this provided notebook, you can modify the plots, add new variables or change the way the ensemble results are plotted.  Just dont forget to save a copy of your new notebook to your host computer before logging out of the Jupyter-Lab environment!
 
-
+<br>
 <br>
 <br>
 
