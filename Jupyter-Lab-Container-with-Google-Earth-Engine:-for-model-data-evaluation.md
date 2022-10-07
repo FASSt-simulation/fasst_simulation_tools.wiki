@@ -10,7 +10,7 @@ docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
 
 ### Using the GEE notebook to explore model-data comparisons and benchmarking
 
-Within 
+_Shawn to add instructions here_
 
 
 <br>
