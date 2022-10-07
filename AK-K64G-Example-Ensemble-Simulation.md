@@ -203,6 +203,27 @@ Importantly the `--param_list=/example_inputs/param_list_example_kougarok_v2` fl
 
 Once you hit enter and start the new run, you will see the new cases build and the ensemble members execute the simulations.  Once complete you can go back into your Jupyter-Lab environment and you should see the new output path as an option in the dropdown menu.  Using this new set of ensemble outputs, you should be able to create new plots of the results.  If you save the figures, you can also compare the new run with the old
 
+<br>
+<br>
+
+### Ensemble simulation options: <br>
+There are several options you can tweak for running ensemble simulations.  These are: <br>
+`--case_prefix` which allows you to change the output path, e.g. `--case_prefix=OLMT_ens_kougarok_v1` <br>
+
+`--site_name` which allows you to change which site to run the model, e.g. `--site_name=council` <br>
+
+`--ad_spinup_years` which allows you to change the accelerated spinup length, e.g. `--ad_spinup_years=200` <br> 
+
+`--final_spinup_years` which allows you to change the length of spinup, e.g. `--final_spinup_years=600` <br>
+
+`--transient_years` which allows you to change the length of the transient simulation period, e.g. `--transient_years=50` or you can just remove this so that the simulations cover the full transient period, 1850-2014 <br>
+
+`--num_ens` which allows you to change the number of ensemble members, e.g. `--num_ens=50` <br>
+
+`--num_groups` which controls the number of MPI groups, e.g. `--num_groups=5` <br>
+
+`--param_list` which controls which parameter file to use to control the parameter perturbation experiment, e.g. `--param_list=/example_inputs/param_list_example_kougarok_sla_and_flnr` <br>
+
 
 <br>
 <br>
