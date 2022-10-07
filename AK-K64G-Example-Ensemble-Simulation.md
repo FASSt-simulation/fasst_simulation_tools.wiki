@@ -4,12 +4,12 @@
 This advanced demo illustrates how to execute a single-pixel ELM v2 simulation at an NGEE-Arctic study site (i.e. Utqiagvik, Council, Kougarok, Teller). This example illustrates how to configure, run, edit then re-run ELM ensemble simulations. We will start with the Kougarok site but the same approach can be used at any of the four main sites (i.e. Utqiagvik, Council, Kougarok, Teller). The initial demo will demonstrate how to run a shorted ensemble experiment as well as how to setup a proper ensemble simulation that you can run at a later time.  As usual, the simulations are controlled by a wrapper script that utilizes the Offline Land Model Testbed, developed and maintained by Dan Ricciuto ([ricciutodm@ornl.gov](mailto:ricciutodm@ornl.gov)). OLMT controls the creation, configuration, and execution of each ensemble simulation. At the completion of each simulation, the wrapper calls the "ncrcat" command to concatenate all transient simulation years and model variables into a new output file called "ELM_output.nc" within each ensemble member directory. Once complete, the ensemble output will be analyzed in a Jupyter notebook using the provided Jupyter-Lab container environment.
 
 ### Part 1: Running a short ensemble simulation to demonstrate setting up, running, and viewing ensemble output
-* First, you will need to download the ELM container designed to run ensembles. You can copy and paste the following code in your terminal window
+First, you will need to download the ELM container designed to run ensembles. You can copy and paste the following code in your terminal window
 ```
 docker pull fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch
 ```
 
-* To perform a quick ensemble, you can copy and paste the following code in your terminal window
+To perform a quick ensemble, you can copy and paste the following code in your terminal window
 ```
 docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=6 --num_groups=3
 ```
@@ -25,7 +25,9 @@ num_groups=2 <br>
 
 This translates to 10 years of accelerated decomposition spinup, 20 years of standard spinup, and a 5 (1850-1855) year transient simulation per ensemble member.  The additional options are the number of parameter ensembles (6) and the number of MPI groups (2) to run these cases.
 
-* The default file to control parameter options (param_list_example_kougarok) is located in the /scripts folder in the ELM container.  We can view this later, for now here is a copy of what that file contains
+<br>
+
+The default file to control parameter options (param_list_example_kougarok) is located in the /scripts folder in the ELM container.  We can view this later, for now here is a copy of what that file contains
 ```
 flnr 11 0.07 0.145
 flnr 12 0.07 0.145
@@ -42,7 +44,7 @@ slatop 12 0.009 0.045
 ```
 <br>
 
-* Once you start the ensemble simulations and after the model builds and the cases start executing, you will see a new "UQ" folder show up in your "elmoutput" docker volume.  Inside you will see the three core case groups show up as the execute, AD spinup, spinup and transient
+Once you start the ensemble simulations and after the model builds and the cases start executing, you will see a new "UQ" folder show up in your "elmoutput" docker volume.  Inside you will see the three core case groups show up as the execute, AD spinup, spinup and transient
 
 ![Screen Shot 2022-10-05 at 9 40 05 AM](https://user-images.githubusercontent.com/3067369/194074656-71652ba2-2c53-4232-a287-ed214dae248e.png)
 
@@ -52,31 +54,57 @@ You may also note some warning messages during the model execution that are safe
 <img width="1153" alt="Screen Shot 2022-10-05 at 2 48 09 PM" src="https://user-images.githubusercontent.com/3067369/194138642-6617db9a-7774-4a7d-a06f-823074a8a7ad.png">
 
 
-* When the simulation completes you will see a message similar to this show up in your terminal screen
+When the simulation completes you will see a message similar to this show up in your terminal screen
 <img width="836" alt="Screen Shot 2022-10-05 at 9 43 07 AM" src="https://user-images.githubusercontent.com/3067369/194075410-7903e880-40ab-4bb1-a4b3-03227d41517b.png">
 
 <br>
 
-* You will also see that the transient directory in your elmoutput/UQ folder will contain 6 ensemble members, as well as a copy of the file that controlled the parameter perturbation experiment used in this short demo
+You will also see that the transient directory in your elmoutput/UQ folder will contain 6 ensemble members, as well as a copy of the file that controlled the parameter perturbation experiment used in this short demo
 
 ![Screen Shot 2022-10-05 at 9 40 35 AM](https://user-images.githubusercontent.com/3067369/194074763-3924cf63-ea51-4451-aa38-5f6fdd2d809a.png)
 
 <br>
 
 ### Part 2: Viewing the ensemble output from the short demo 
-* If you have not already done so, create a new docker volume called "elmwork" either in the Docker Desktop app or by typing `docker volume create elmwork` in your open terminal
+If you have not already done so, create a new docker volume called "elmwork" either in the Docker Desktop app or by typing `docker volume create elmwork` in your open terminal
 
+To view the output from the initial ensemble output, you need to start the elmlab_3.3.2 container (if its not already running on your host machine)
+
+```
+docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
+```
+
+<br>
+
+One the container loads and you open the browser tab to enter into the Jupyter-Lab environment, you can navigate to the output location fo the new ensemble run.  Do this by opening the `output` folder in the directory tree on the left
+
+![Screen Shot 2022-10-07 at 11 55 26 AM](https://user-images.githubusercontent.com/3067369/194596528-16a77180-cf0a-48e4-95e5-5bfd3f6de62f.png)
+
+<br>
+
+You can then navigate to the ensemble output by going to `/output/cime_run_dirs/UQ/`
 
 <img width="480" alt="Screen Shot 2022-10-05 at 9 59 18 AM" src="https://user-images.githubusercontent.com/3067369/194079254-dbb90bd9-c8f3-42de-9d8e-cde9bdb1aaf1.png">
 
 <br>
 
-* Select the ensemble output folder you wish to review, e.g. 
+The transient results are in `OLMT_ens_AK-K64G_ICB20TRCNPRDCTCBC`, where you will see a series of sub-directories (e.g. g00001, g00002, ...)
+
+![Screen Shot 2022-10-07 at 11 58 18 AM](https://user-images.githubusercontent.com/3067369/194597122-2ca962cb-25cb-4f4c-8c47-270f5ac4529a.png)
+
+
+
+<br>
+
+Select the ensemble output folder you wish to review, e.g. 
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
 <br>
 
 ![Screen Shot 2022-10-06 at 3 06 32 PM](https://user-images.githubusercontent.com/3067369/194397894-623e9364-e8a4-4406-abf1-75f66fa7325d.png)
+
+
+
 
 ![ensGPP](https://user-images.githubusercontent.com/3067369/194400571-3920d01f-bdbf-44e2-9b9b-217cd6260737.png)
 
