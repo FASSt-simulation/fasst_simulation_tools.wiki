@@ -103,22 +103,28 @@ To plot the results of this first ensemble simulation, navigate back to home by 
 
 <br>
 
-Once back, navigate into the scripts folder and open the "plot_ELM_ensembles.ipynb" file
+Once back, navigate into the scripts folder and open the "plot_ELM_ensembles.ipynb" notebook
 
 ![Screen Shot 2022-10-07 at 12 02 23 PM](https://user-images.githubusercontent.com/3067369/194597872-b95c4868-4ae6-4df8-bc5c-fac958e5163a.png)
 
 <br>
 <br>
 
-Select the ensemble output folder you wish to review, e.g. 
+Once you open the "plot_ELM_ensembles.ipynb" notebook, you can start analyzing the ensemble simulation results. Note that this notebook has an option to output the figures as a png and pdf file in the `work/figures` folder. The default behavior is to save the figure files, you can turn this off by changing `generate_plots=False`, or changing "True" to "False" (with the capital F)
+
+![Screen Shot 2022-10-07 at 12 07 52 PM](https://user-images.githubusercontent.com/3067369/194598853-50ffca65-6853-43aa-94b5-d54d9ca4a9dc.png)
+
+<br>
+
+Also note that like the other notebooks, you will select which simulation output you want to review.  You do this on step 3 where you select the ensemble output folder you wish to review, e.g. 
 <img width="1151" alt="Screen Shot 2022-10-05 at 9 57 54 AM" src="https://user-images.githubusercontent.com/3067369/194078866-862a8f31-273c-413a-8473-b148bc555a9a.png">
 
 <br>
 
-
+And then on step 4 you will see a list of all ensemble sub-directories printed to the screen
 ![Screen Shot 2022-10-06 at 3 06 32 PM](https://user-images.githubusercontent.com/3067369/194397894-623e9364-e8a4-4406-abf1-75f66fa7325d.png)
 
-
+Once you select the output you wish to plot, on step 5 the notebook will load the output from
 
 
 ![ensGPP](https://user-images.githubusercontent.com/3067369/194400571-3920d01f-bdbf-44e2-9b9b-217cd6260737.png)
