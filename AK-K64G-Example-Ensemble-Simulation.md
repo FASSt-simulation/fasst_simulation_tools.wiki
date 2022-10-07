@@ -153,19 +153,25 @@ You may also want to experiment with changing the parameter options, including w
 docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output -v elmwork:/home/jovyan/work/ fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ```
 
+<br>
+
 After you have run the default example ensemble case you can copy the file that controls the parameter options from that case directory to the "work" directory in the jupyter-lab environment.  To do this navigate, go to the `output/cime_run_dirs/UQ/OLMT_ens_AK-K64G_ICB20TRCNPRDCTCBC` and copy the file labeled `param_list_example_kougarok` Go back to the root of the "work" directory and paste the file
+
+<br>
 
 Once you copy the `param_list_example_kougarok` file to "work" you can open the file in the viewer by "double-clicking" the file.  It will open in a new tab on the right, e.g. 
 
 ![Screen Shot 2022-10-06 at 3 01 05 PM](https://user-images.githubusercontent.com/3067369/194396796-0a0bc0dc-3f71-41a5-9bab-6781ee7032bb.png)
 
-You may want to right-click and "duplicate" this file, rename it e.g. `param_list_example_kougarok_v2` so that you can keep a copy of the original file as well as your modified files.
+<br>
+
+You may want to right-click and "duplicate" this file, and rename it e.g. `param_list_example_kougarok_v2` so that you can keep a copy of the original file as well as your modified files.
 
 You can also add new parameters to the ensemble experiment. For example, you could add in some parameters that control canopy radiation transfer, e.g. 
 
 ![Screen Shot 2022-10-06 at 3 04 55 PM](https://user-images.githubusercontent.com/3067369/194397527-342e2784-f8cb-43e8-ad69-d33da5ddbe10.png)
 
-
+<br>
 
 
 
