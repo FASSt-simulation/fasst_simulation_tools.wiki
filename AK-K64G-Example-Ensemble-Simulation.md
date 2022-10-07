@@ -68,10 +68,10 @@ You will also see that the transient directory in your elmoutput/UQ folder will 
 ### Part 2: Viewing the ensemble output from the short demo 
 If you have not already done so, create a new docker volume called "elmwork" either in the Docker Desktop app or by typing `docker volume create elmwork` in your open terminal
 
-To view the output from the initial ensemble output, you need to start the elmlab_3.3.2 container (if its not already running on your host machine)
+To view the output from the initial ensemble output, you need to start the elmlab_3.3.2 container (if it's not already running on your host machine). If you plan to edit the ensemble run and restart, you should open the elmlab_3.3.2 container with the additional `elmwork` volume mapped to the internal container directory "work"
 
 ```
-docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
+docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output -v elmwork:/home/jovyan/work/ fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ```
 
 <br>
@@ -173,10 +173,35 @@ You can also add new parameters to the ensemble experiment. For example, you cou
 
 <br>
 
+Once you have made the edits you want to include in your new ensemble run, make sure to save the new parameter file either by going to "File/Save File" or by doing command+s or ctrl+s on Mac or Windows, respectively
 
+<br>
 
+After you have saved your new parameter file in the /work directory, you can start a new ensemble simulation using that edited file.  For example, to start a new ensemble simulation using a file called `param_list_example_kougarok_v2` you can do:
 
-MORE HERE
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output \
+-v elmwork:/example_inputs fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh \
+--site_name=kougarok --case_prefix=OLMT_ens2 --ad_spinup_years=10 --final_spinup_years=20 \
+--transient_years=5 --num_ens=6 --num_groups=2 --param_list=/example_inputs/param_list_example_kougarok_v2
+```
+where we have the options:
+case_prefix=OLMT_ens2 (to save the results in a new ensemble folder and not overwrite the previous simulation)
+site_name=kougarok
+ad_spinup_years=10
+final_spinup_years=20
+transient_years=5
+num_ens=6
+num_groups=2
+param_list=/example_inputs/param_list_example_kougarok_v2 
+
+<br>
+
+Importantly the `--param_list=/example_inputs/param_list_example_kougarok_v2` flag locates the file you just edited and uses it for the ensemble experiment
+
+<br>
+
+Once you hit enter and start the new run, you will see the new cases build and the ensemble members execute the simulations.  Once complete you can go back into your Jupyter-Lab environment and you should see the new output path as an option in the dropdown menu.  Using this new set of ensemble outputs, you should be able to create new plots of the results.  If you save the figures, you can also compare the new run with the old
 
 
 <br>
