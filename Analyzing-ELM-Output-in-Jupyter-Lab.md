@@ -36,7 +36,7 @@ The different parts of this code are broken down by color below <br>
 ![JupyterNotebookArrows](https://user-images.githubusercontent.com/72757494/194943131-c9181761-d753-4f9f-9980-181d19f95e9a.png)<br>
 <br>
 
-*   From here, you can follow the tutorial in the python lab notebook as it takes you through finding model output, plotting time series, and graphing the relationship between two output variables <br>
+*   From here, you can follow the tutorial in the python lab notebook as it takes you through finding model output, choosing a variable from the list of all available, and graphing the model output from the transient period <br>
 
 *   Have fun exploring these graphs and don't forget to ask any questions you make have on the [Slack Channel](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1h48ihv5g-37Bf717HbDtaZ7Ca5PRDOA)! 
 <br>
