@@ -1,4 +1,5 @@
 # Draft - note: these results seem to suffer quite badly if the spinup isn't long enough. Trying again with 200/600/10
+Might also take a little bit longer of a transient run.
 
 ELM requires time series of nitrogen (N) and phosphorus (P) deposition from the atmosphere, in addition to the meteorological time series. Atmospheric deposition of N and P is an important source of these nutrients to vegetation, and in this example, we'll demonstrate how OLMT can be used to look at sensitivity of ELM to changes in these deposition rates.
 
