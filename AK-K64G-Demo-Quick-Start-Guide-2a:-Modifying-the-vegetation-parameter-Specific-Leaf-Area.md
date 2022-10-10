@@ -68,7 +68,10 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 ***NOTE*** that Jupyter Notebook text editor will automatically save this modified `clm_params.txt` file. For sure, you may click open menu `File` and chose `save text` to save your change(s).
 
-![Screen Shot 2022-08-30 at 3 01 23 PM](https://user-images.githubusercontent.com/1952960/187521042-2e94c1a2-19c0-4116-afca-5102492627ef.png)
+<img width="1038" alt="Screen Shot 2022-10-10 at 3 03 06 PM" src="https://user-images.githubusercontent.com/1952960/194935902-b7c50c97-d6cf-41c6-acd5-5e432c2cdcbd.png">
+
+
+<br>
 
 ***AND***, this modified `clm_params.txt` will be converted back to overwrite `clm_params.nc` when running OLMT example script in STEP 3 of this Demo.
 
@@ -80,12 +83,13 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 <br>
 
-**STEP 2. (OPTIONALLY) Add ELM output of `LEAFC` into `user_nl_elm`, which will control ELM's actual output variable list.** <br>
+**STEP 2. (OPTIONALLY) Add ELM output of `LEAFN` and other vegetation N varibles into `user_nl_elm`, which will control ELM's actual output variable list.** <br>
 
 - Click-open file `user_nl_elm` in folder /work/kougarok, which had already customized but NO vegetation N variables output originally, as shown:
 
 <img width="1038" alt="Screen Shot 2022-10-10 at 2 53 02 PM" src="https://user-images.githubusercontent.com/1952960/194934395-b4af5fc5-8aa1-4d88-a056-113c94dbb374.png">
 
+<br>
 
 <br>
 
@@ -94,10 +98,13 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 <img width="1035" alt="Screen Shot 2022-10-10 at 2 50 17 PM" src="https://user-images.githubusercontent.com/1952960/194934416-1a9a872f-49cc-4179-9056-45a6519232fb.png">
 
 
+<br>
+<br>
+<br>
 
 **STEP 3. Re-Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
-- In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
+- In the Terminal for running ELM docker container, Type the following command, OR, copy/paste it. NOTE the command line is appended one more option ` --case_prefix=MySLA` so that this demo won't erase [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run):
 
 ```
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --case_prefix=MySLA
@@ -123,10 +130,19 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 - Scrolling up to move your mouse pointer to cell `[3]`, and clicking the dropdown arrow, choose case name `MySLA_...`:  
 <br>
 
-- Scrolling up to move your mouse pointer to cell `[5]`, and clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```TLAI```, total leaf area index:  
+<img width="714" alt="Screen Shot 2022-10-10 at 3 15 10 PM" src="https://user-images.githubusercontent.com/1952960/194937743-1063c20a-bfd8-4c00-bba9-548af20b82e0.png">
+
 <br>
 
-<img width="1281" alt="Screen Shot 2022-08-30 at 10 49 12 PM" src="https://user-images.githubusercontent.com/1952960/187582685-ce62770e-a3d6-409c-b807-53f4bf93ed01.png">
+- Click the `one-step advance` button (OR CTRL+Enter) and move cursor down to cell `[5]`, chose `Individual PFTs`:
+
+<img width="774" alt="Screen Shot 2022-10-10 at 3 15 26 PM" src="https://user-images.githubusercontent.com/1952960/194938071-39a46ef5-dd98-4d4f-80c8-35a7606238f6.png">
+
+
+- - Click the `one-step advance` button (OR CTRL+Enter) and move cursor down further to Choose Variable Name dropdow, and clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```TLAI```, total leaf area index:  
+<br>
+<img width="749" alt="Screen Shot 2022-10-10 at 3 13 53 PM" src="https://user-images.githubusercontent.com/1952960/194938480-3ac40dc6-4951-4bed-bbd6-675bef76d5bc.png">
+
 
 <br>
 
@@ -138,13 +154,16 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 THEN, it will plot like following:
 
-<img width="1151" alt="Screen Shot 2022-09-05 at 4 44 40 PM" src="https://user-images.githubusercontent.com/1952960/188511100-d43e81ee-81dc-490f-9c85-8a0be2b5310a.png">
+<img width="1041" alt="Screen Shot 2022-10-10 at 3 17 30 PM" src="https://user-images.githubusercontent.com/1952960/194938698-8afac4a6-94e1-4bc6-b34a-63a0677579e6.png">
+
 
 <br>
 
 FOR `LEAFC`, we can do similarly to show as following: <br>
 
-<img width="1153" alt="Screen Shot 2022-09-05 at 4 48 05 PM" src="https://user-images.githubusercontent.com/1952960/188511288-48f081c6-eea4-4f45-86bf-712a9171322d.png">
+
+<img width="1042" alt="Screen Shot 2022-10-10 at 3 26 34 PM" src="https://user-images.githubusercontent.com/1952960/194938949-9390f93e-c2cb-47cb-9f74-7908c49b6400.png">
+
 
 <br>
 
