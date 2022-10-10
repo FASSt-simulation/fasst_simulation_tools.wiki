@@ -126,6 +126,8 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 - THEN, click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
 , it will run script in all-steps at once, and will plot ```**GPP**``` by default. NOTE this rerun script is Needed to refresh simulations just finished.
 
+<br>
+
 - Scrolling up to move your mouse pointer to cell `[3]`, and clicking the dropdown arrow, choose case name `MySLA_...`:  
 <br>
 
@@ -133,7 +135,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 <br>
 
-- Click the `one-step advance` button (OR CTRL+Enter) and move cursor down to cell `[5]`, chose `Individual PFTs`:
+- Click the `one-step advance` button (OR CTRL+Enter) to move cursor down to cell `[5]`, choose `Individual PFTs`:
 
 <img width="774" alt="Screen Shot 2022-10-10 at 3 15 26 PM" src="https://user-images.githubusercontent.com/1952960/194938071-39a46ef5-dd98-4d4f-80c8-35a7606238f6.png">
 
