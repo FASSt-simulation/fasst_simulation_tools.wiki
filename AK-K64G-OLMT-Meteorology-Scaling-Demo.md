@@ -23,7 +23,7 @@ We can use options in OLMT as to see how ELM simulations would change under usin
 First, we run a case with no changes to the forcing data to use as a comparison with the other cases. If you have already run a case for Kougarok using [these instructions](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT). If you're not sure if you've run this case, you could always run the following to ensure you have the control case:
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=10 --case_prefix=base
 ``` 
 
 #### Case 1: Increasing temperature by +5.6°C.
@@ -47,8 +47,22 @@ docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elm
 
 ### Results:
 
-Go through analysis script.
+In the `elmlab_3.3.2` docker image, there is a script that allows us to compare results from two different simulations: `compare_cases_variable.ipynb`. You'll need an `elmlab_3.3.2` container running; you may already have one (check in docker desktop). If there isn't one running, you can start one using the instructions here: [Analyzing ELM Output in Jupyter Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab).
 
-Look at output and discuss.
+#### Comparing case 1 and case 0    
+Let's take a look at the impact that the temperature change had on soil temperature. In the second cell of the `compare_cases_variable_v2.ipynb` notebook, you'll see there is a place to select the cases we'd like to compare. Let's choose the base case (either OLMT_AK-K64G* or base_AK-K64G if you ran case 0 above) and the future temperature case (future_T_AK-K64G*):       
+<img width="672" alt="Screen Shot 2022-10-10 at 11 28 30 AM" src="https://user-images.githubusercontent.com/17805542/194922876-6ac2e2f6-f06e-45d7-8850-5037fa5303db.png">
+<br>
+In the next cell, we select the variable and time period we wish to look at across the two cases. Select TSOI for soil temperature, a start year of 1850, and an end year of 1860:<br>
+<img width="1255" alt="Screen Shot 2022-10-10 at 11 35 39 AM" src="https://user-images.githubusercontent.com/17805542/194930622-448c5bab-9488-4874-855c-a54643a6294f.png">
+<br>
+In the last cell, you should get a plot that looks like this:<br>
+<img width="600" alt="Screen Shot 2022-10-10 at 12 24 06 PM" src="https://user-images.githubusercontent.com/17805542/194930678-99f7e612-ea96-4ff8-929d-c4c09a799f1e.png"><br>
+<br>
+This plot shows the soil temperature by depth for the control case (top row), the perturbed/experimental case (middle row), and the difference between the experimental and control cases (bottom row). The cases are identical until 1855, when the temperature perturbation is applied. After 1855, soil temperature is usually higher in the experimental case than the control case, with the largest changes seen at shallow depths.
+
+What about soil temperature for the case where we change the precipitation only, leaving temperature the same (case 2)?
+
+
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
