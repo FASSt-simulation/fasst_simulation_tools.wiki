@@ -22,9 +22,9 @@ The different parts of this code are broken down by color below <br>
 
 
 ### Step 2. Run Jupyter notebook scripts to look at ELM output <br>
-*   After your notebook environment starts in your browser, you can open and run different notebook scripts.  You can find example scripts on the "scripts" folder on the left of the screen, e.g. br>
+*   After your notebook environment starts in your browser, you can open and run different notebook scripts.  You can find example scripts on the "scripts" folder on the left of the screen, e.g. <br>
 ![Screen Shot 2022-09-22 at 4 39 40 PM](https://user-images.githubusercontent.com/3067369/191846664-9b5993e5-9cd0-4ae9-ac4e-7f355e9151df.png)
-
+<br>
 *   In the script folder, find the built-in notebook "plot_ELM_radiation.ipynb". You may need to expand the sidebar menu using your cursor so that you can read the full names of the notebooks listed. You can double click on the notebook script to open it in the viewer on the right. You will see a document open in the workspace that says "Tutorial: _Exploring radiation components of ELM Simulations at NGEE Sites_" and features the NGEE Arctic logo.
  <br>
 *   At this screen there are a few details worth pointing out a few details to help you navigate this tool. These are highlighted using colored arrows in the screenshot below <br>
