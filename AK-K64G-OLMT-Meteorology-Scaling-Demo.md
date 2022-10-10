@@ -16,17 +16,6 @@ Mean annual temperature is projected to shift by up to +8.5°C at the NGEE sites
 | Teller    |5.2/8.5                  | 21/32           |-1/-36           |
 | Utqiagvik |X.X/X.X                  | YY/YY           |ZZ/ZZ            |
 
-#### Low/medium-emissions scenario, annual means (SSP245, period? 2041-2070 or 2071-2100?) ##Do we need to do this do you think?
-
-| Site      | Temperature change (°C) | Rainfall change | Snowfall Change |
-| :---:     | :---:                   | :---:           | :---:           |
-| Council   |
-| Kougarok  |
-| Teller    |
-| Utqiagvik |
-
-
-
 We can use options in OLMT as to see how ELM simulations would change under using these different temperature and precipitation conditions.
 
 #### Case 0: Control case to compare against perturbed cases.
