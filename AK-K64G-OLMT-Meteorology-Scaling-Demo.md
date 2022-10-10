@@ -66,16 +66,18 @@ What about soil moisture? We can look at soil moisture by changing the variable 
 
 #### Comparing cases 2 and 0: impact of scaling precipitation only
 
+(need text here)
 
-
+#### Comparing cases 3 and 0: joint impact of temperature and precipitation changes
+Above we saw that increasing the temperature of the atmosphere caused the soil to warm and dry, while increasing precipitation rates caused the soil volumetric water content to increase with little impact on temperature. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
 
 ### How do these simulations differ from a CMIP6 future climate scenario?
+(need text here)
+
 
 ### Your turn - what next?
 A few ideas of things to try:
-1. Each site has distinct predicted temperature and precipitation changes; for example, Council and Teller both have larger increases in temperature than Kougarok, as well as a decrease instead of an increase in winter precipitation. Try simulating one of the other sites, updating the `--site_name`, `--add_temperature`, `--scale_rain`, and `--scale_snow` arguments accordingly.
-
-
-
+1. What are the primary reasons the soil is getting drier in the Kougarok case? You could use the notebook to compare transpiration, soil evaporation, and runoff fluxes across cases, for example.
+2. Each site has distinct predicted temperature and precipitation changes; for example, Council and Teller both have larger increases in temperature than Kougarok, as well as a decrease instead of an increase in winter precipitation. Try simulating one of the other sites, updating the `--site_name`, `--add_temperature`, `--scale_rain`, and `--scale_snow` arguments accordingly.
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
