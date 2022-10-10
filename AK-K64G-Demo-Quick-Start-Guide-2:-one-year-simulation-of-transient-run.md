@@ -55,7 +55,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 (2) `--init_ncfile=*` or `-finit=*` : for user-provided restart initial file, including full path. By default is `/tools/OLMT/examples/site_fullrun_docker_tr_demo_ini.nc`, which is provided for `AK-K64G` transient run as an example. 
 
-If you've already run following [AK-K64G Demo Quick Start Guide](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide), you can set this option, like `-finit=/output/cime_run_dirs/OLMT_AK-K64G_ICB1850CNPRDCTCBC/run/OLMT_AK-64G_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`
+If you've already done [regular run of a site](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```, you can set this option, like `-finit=/output/cime_run_dirs/OLMT_AK-K64G_ICB1850CNPRDCTCBC/run/OLMT_AK-64G_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`
 
 (3) `--site_name=*` or `-sn=*` : for user-provided NGEE Arctic site name, one of `kougarok` (default), `council`, `teller`, or `beo`. Other than default (kougarok), it must be used together with option (2), for an example, like `-finit=/output/cime_run_dirs/OLMT_AK-BEOG_ICB1850CNPRDCTCBC/run/OLMT_AK-BEOG_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`, with `--site_name=beo` for NGEE-Arctic site `Utqiagvik` (beo stands for Barrow Ecological Observatory, a long-term ecological study sites outside Utqiagvik, AK).
 
@@ -152,52 +152,55 @@ AND, Click that fast-forward button, it will run script for current simulations 
 
 
 
-- ***Choose or EDIT*** a few options, e.g. `Case`, `Output file`, `Variable`, `starting/ending year`, ...
+- ***Choose or EDIT*** a few options, e.g. `Case`, `Output file`, `Variable`, `starting year`, `ending year`, ...
 
 <br>
 
-***TIPS*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `My_AK-K64G_ICB20TRCNPRDCTC.elm.h1.1850-01-01-00000.nc`, `ELM_output.nc`, `ELM_output_pft.nc`, etc.  NOTE: those file(s) with *.elm.h0.*.nc is (are) default ELM output, while *.elm.h1.*.nc is (are) user-defined output.
+***TIPS*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file `ELM_output.nc` is default ELM output including a few hundred variables, and `ELM_output_pft.nc` is user-defined output with individual PFT specific varialbes (if any).
 
 (1) ELM case. <br>
 
 Scrolling up to Cell [3], you will see:
 
-<img width="1162" alt="Screen Shot 2022-09-22 at 1 45 20 PM" src="https://user-images.githubusercontent.com/1952960/191825067-7fbdcbd1-aa3e-4c66-a48b-a480f3adfa5e.png">
+<img width="1101" alt="Screen Shot 2022-10-10 at 2 08 47 PM" src="https://user-images.githubusercontent.com/1952960/194929132-ce6ca56b-695d-439e-b4ea-e40e20de01f2.png">
 
+<br>
 
 The CASE name is ```My_AK-K64G_ICB20TRCNPRDCTC```. If you have multiple runs done, will be shown if you click the drop-down arrow.
 
 
 <br>
 
-(2) ELM output file
+(2) ELM output file, Combined PFTs or Individual PFTs
 
-Further Scrolling down to Cell [5], you will see file name choosing for visualizing:
+Further Scrolling down to Cell [5], you will see file choosing for visualizing (by default `Combined PFTs`):
 
-<img width="1161" alt="Screen Shot 2022-09-22 at 1 45 39 PM" src="https://user-images.githubusercontent.com/1952960/191825223-800524ac-fcf0-4765-b869-d06db495fa63.png">
+<img width="1102" alt="Screen Shot 2022-10-10 at 2 09 18 PM" src="https://user-images.githubusercontent.com/1952960/194929371-ad414fb2-03f1-44f5-a61e-c5e717208a18.png">
+
+<br>
+
+
+(3) ELM output variable, starting year, and/or ending year
+
+Scrolling down to [8], it will show drop-down box for variable to pick up (By default, GPP, 1850, 1851 or 2015),
+
+<img width="1100" alt="Screen Shot 2022-10-10 at 2 09 35 PM" src="https://user-images.githubusercontent.com/1952960/194929742-51247e37-133b-4f62-8593-f3736cb47d71.png">
 
 
 <br>
 
+FOR AN EXAMPLE, Let's choose: Individual PFTs, TLAI (total leaf area index), 1850 - 1851, (AND moving mouse cursor or `cell` by clicking ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar):
 
-
-(3) ELM output variable
-
-Scrolling down to [8], it will show drop-down box for variable to pick up (By default, GPP),
-
-<img width="1163" alt="Screen Shot 2022-09-22 at 1 46 02 PM" src="https://user-images.githubusercontent.com/1952960/191825869-feb26efc-647e-4132-a8fd-30110ff38e60.png">
-
+<img width="753" alt="Screen Shot 2022-10-10 at 2 24 41 PM" src="https://user-images.githubusercontent.com/1952960/194930568-4ce4dc2f-d2d7-4a89-b0b1-e562244b2512.png">
 
 <br>
 
-FOR AN EXAMPLE, Let's choose TLAI (total leaf area index),
-
-<img width="1160" alt="Screen Shot 2022-09-22 at 2 40 52 PM" src="https://user-images.githubusercontent.com/1952960/191826437-25846876-363a-447a-9e41-f019ae5350d5.png">
+<img width="774" alt="Screen Shot 2022-10-10 at 2 26 08 PM" src="https://user-images.githubusercontent.com/1952960/194930933-a8b26291-4a29-4179-b2f9-66b5598abcd5.png">
 
 
-AND, then click ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar, until end of script, it will plot like following, 
+Until end of script, it will plot like following, 
 
-<img width="1158" alt="Screen Shot 2022-09-22 at 1 47 20 PM" src="https://user-images.githubusercontent.com/1952960/191826635-612ce98d-c03f-4046-a7bc-fb60e06e97b5.png">
+<img width="1099" alt="Screen Shot 2022-10-10 at 2 26 25 PM" src="https://user-images.githubusercontent.com/1952960/194931103-1cbfb410-5f23-4de5-a1a0-c4bf7425cf54.png">
 
 <br>
 
@@ -205,31 +208,5 @@ AND, then click ```one-step advance button```, ![image](https://user-images.gith
 
 <br>
 
-THEN, if scrolling down to almost bottom, pay attention to the blue-shaded line:
-
-<img width="836" alt="Screen Shot 2022-09-22 at 1 48 08 PM" src="https://user-images.githubusercontent.com/1952960/191829042-84717ce1-bc42-4b52-add3-d52b2c7fe400.png">
-
-AND change `var_data` portion like following, e.g. for PFT 11:
-
-<img width="858" alt="Screen Shot 2022-09-22 at 1 48 39 PM" src="https://user-images.githubusercontent.com/1952960/191830475-e7da5b2d-f3dd-400f-b891-e36395236c9a.png">
-
-
-AND, hit that ```one-step advance button```, ![image](https://user-images.githubusercontent.com/1952960/184708495-bfd0578f-acac-494b-ac94-6ef3205a4857.png) in the upper bar,
-
-<br>
-
-<img width="1158" alt="Screen Shot 2022-09-22 at 1 48 55 PM" src="https://user-images.githubusercontent.com/1952960/191830747-8af99748-b530-4923-86d7-ba0730e1c6f4.png">
-
-<br>
-
-(4) ELM output ***starting/ending*** years. <br> 
-
-SCROLLING up/down to cell just below variable name choosing box, and EDITING starting/ending years for plotting (shown in shade) if simulation longer than one year.
-<br>
-![Screen Shot 2022-08-30 at 11 02 00 AM](https://user-images.githubusercontent.com/1952960/187473093-c31871d1-5ec5-4d1d-9b0e-5cce699514bb.png)
-
-
-<br>
-<br>
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
