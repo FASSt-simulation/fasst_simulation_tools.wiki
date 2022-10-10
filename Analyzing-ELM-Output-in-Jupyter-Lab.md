@@ -27,12 +27,13 @@ The different parts of this code are broken down by color below <br>
 *   After your notebook environment starts in your browser, you can open and run different notebook scripts.  You can find example scripts on the "scripts" folder on the left of the screen, e.g. <br>
 ![Screen Shot 2022-09-22 at 4 39 40 PM](https://user-images.githubusercontent.com/3067369/191846664-9b5993e5-9cd0-4ae9-ac4e-7f355e9151df.png)<br>
 
-*   In the script folder, find the built-in notebook "plot_ELM_radiation.ipynb". You may need to expand the sidebar menu using your cursor so that you can read the full names of the notebooks listed. You can double click on the notebook script to open it in the viewer on the right. You will see a document open in the workspace that says "Tutorial: _Exploring radiation components of ELM Simulations at NGEE Sites_" and features the NGEE Arctic logo.<br>
+*   In the script folder, find the built-in notebook "plot_ELM_variable.ipynb". You may need to expand the sidebar menu using your cursor so that you can read the full names of the notebooks listed. You can double click on the notebook script to open it in the viewer on the right. You will see a document open in the workspace that says "An example of reading in and plotting one variable from ELM output" and features the NGEE Arctic logo.<br>
 *   At this screen  shown below there are a few details worth pointing out a few details to help you navigate this tool. These are highlighted using colored arrows in the screenshot below <br>
    1.   Run Button (green arrow): Hitting this run button will activate the portion of the document currently selected by the blue sidebar. If the portion of the document is a code box, the code will be run <br>
    2.   Blue sidebar (blue arrow): This sidebar shows your current place in the document and it will move downward each time you hit "run"<br>
    3.   Code box (orange arrow): The text in this box is python code. Anything with  "#" is commented out, ie that text does not "do" anything but provides notes and context for organizing the code. In the active code portions of the text, different text colors are used to differentiate different parts of the code (function types, different kinds of input, etc).<br>
-![JupyterNotebookArrows](https://user-images.githubusercontent.com/72757494/194906935-2f02e4e4-ad72-4bbc-851a-93606441f8e0.png)<br>
+   4.   Running code dot (pink arrow): this dot shows up when code is currently being run. If you hit the run button and it seems like nothing happened, check to see if this dot is still present. If so, give your computer a minute to think. The dot disappears when it is done.
+![JupyterNotebookArrows](https://user-images.githubusercontent.com/72757494/194943131-c9181761-d753-4f9f-9980-181d19f95e9a.png)<br>
 <br>
 
 *   From here, you can follow the tutorial in the python lab notebook as it takes you through finding model output, plotting time series, and graphing the relationship between two output variables <br>
