@@ -118,10 +118,9 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 **STEP 4. Visualizing newly-simulated ELM output variable, `TLAI`, `LEAFC`, `LEAFN`, and/or others.** <br>
 
-- AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable_v2.ipynb` file again. And move starting cell to `[1]`.
+- AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable_v2.ipynb` file again.
 
-![Screen Shot 2022-08-30 at 3 21 30 PM](https://user-images.githubusercontent.com/1952960/187525780-63878a29-e6c8-47f5-90bb-0295e8623515.png)
-
+<img width="1149" alt="Screen Shot 2022-10-10 at 3 29 29 PM" src="https://user-images.githubusercontent.com/1952960/194939526-13611c16-99ac-4d9a-987b-293d98f4bb3c.png">
 
 
 - THEN, click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
