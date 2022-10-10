@@ -45,8 +45,7 @@ This slightly modified version of the code is broken down by color below to show
 
 # What next?
 You scan see that each simulation run generated its own volume in your docker desktop. Next, we will want to look at model output from the short or long runs using Jupyter Lab notebooks <br>
-[Click here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) to open the tutorial on using Jupyter notebooks with ELM output (!!THIS IS DRAFT!!)
-
+[Click here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab) to open the tutorial on using Jupyter notebooks with ELM output 
 <br>
 <br>
 
