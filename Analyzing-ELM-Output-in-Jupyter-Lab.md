@@ -29,12 +29,14 @@ The different parts of this code are broken down by color below <br>
 
 *   In the script folder, find the built-in notebook "plot_ELM_radiation.ipynb". You may need to expand the sidebar menu using your cursor so that you can read the full names of the notebooks listed. You can double click on the notebook script to open it in the viewer on the right. You will see a document open in the workspace that says "Tutorial: _Exploring radiation components of ELM Simulations at NGEE Sites_" and features the NGEE Arctic logo.<br>
 *   At this screen  shown below there are a few details worth pointing out a few details to help you navigate this tool. These are highlighted using colored arrows in the screenshot below <br>
-   1. Run Button (green arrow): Hitting this run button will <br>
-   2. Blue sidebar (blue arrow): This sidebar shows your current place in the document and it will move downward each time you hit "run"<br>
-   3. Code box (orange arrow): The text in this box is python code. Anything with  "#" is commented out, ie that text does not "do" anything but provides notes and context for organizing the code. In the active code portions of the text, different text colors are used to differentiate different parts of the code (function types, different kinds of input, etc).<br>
+   1.   Run Button (green arrow): Hitting this run button will <br>
+   2.   Blue sidebar (blue arrow): This sidebar shows your current place in the document and it will move downward each time you hit "run"<br>
+   3.   Code box (orange arrow): The text in this box is python code. Anything with  "#" is commented out, ie that text does not "do" anything but provides notes and context for organizing the code. In the active code portions of the text, different text colors are used to differentiate different parts of the code (function types, different kinds of input, etc).<br>
 ![JupyterNotebookArrows](https://user-images.githubusercontent.com/72757494/194906935-2f02e4e4-ad72-4bbc-851a-93606441f8e0.png)<br>
 <br>
+
 *   From here, you can follow the tutorial in the python lab notebook as it takes you through finding model output, plotting time series, and graphing the relationship between two output variables <br>
+
 *   Have fun and don't forget to ask any questions you make have on the [Slack Channel](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1h48ihv5g-37Bf717HbDtaZ7Ca5PRDOA)! 
 <br>
 <br>
