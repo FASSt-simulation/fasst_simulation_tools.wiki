@@ -2,14 +2,13 @@
 
 This example 2B runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-modified plant physiological parameter, `slatop`, Specific Leaf Area (SLA) at top canopy (unit: m2/gC).
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```
- 
+(1) It will start from an initial restart file from after-final-spinup in [regular run of a site](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok``` 
 
 (2) It will modify `clm_params.nc`, and Customize ELM outputs in `user_nl_elm`, in a temporary work directory.
 
 (3) Re-run ELM, using newly-generated `clm_params.nc` and `user_nl_elm`. 
 
-(4) Check a couple of ELM output variables, e.g. `LAI`, `LEAFC`, etc., in jupyter notebook. 
+(4) Check a couple of ELM output variables, e.g. `TLAI`, `LEAFC`, etc., in jupyter notebook. 
 
 
 
@@ -26,10 +25,19 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 <img width="1262" alt="Screen Shot 2022-08-30 at 12 29 14 PM" src="https://user-images.githubusercontent.com/1952960/187508089-79e8d70d-03ee-4078-94ed-8a30b8250226.png">
 
 
-***ELM visualizing Jupyter notebook in internet brower & Docker App:*** <br>
-![Screen Shot 2022-08-30 at 12 29 14 PM (2)](https://user-images.githubusercontent.com/1952960/187508344-d960c6bf-bba6-423e-8f83-f9f68f5c1e60.png)
+***ELM visualizing Jupyter notebook in internet brower:*** <br>
+
+<img width="1101" alt="Screen Shot 2022-10-10 at 2 41 05 PM" src="https://user-images.githubusercontent.com/1952960/194932772-eca2aa88-1a77-49e8-98f0-b20374c053cf.png">
 
 
+
+<br>
+
+<br>
+
+<br>
+
+<br>
 
 
  
@@ -40,7 +48,7 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 <img width="1153" alt="Screen Shot 2022-09-05 at 4 25 25 PM" src="https://user-images.githubusercontent.com/1952960/188509912-8cf5506a-da5f-4b80-b47b-754202ae08cf.png">
 
 
-***NOTE*** that, in this Demo, we will aslo show how to customize `user_nl_elm`, for output variable `LEAFC`, leaf biomass C, which originally not meant to output, as shown in STEP 2.
+***NOTE*** that, in this Demo, we will aslo show how to customize `user_nl_elm`, for output variable `LEAFN`, leaf biomass N, which originally not meant to output in [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
 
 - Scrolling down the file `clm_params.txt` to `Line 170-172` (shown in shaded), where are the header information of parameter `slatop`. <br>
 
@@ -66,52 +74,56 @@ AND, you should have TWO (2) containers, one for running ELM model (but stopped)
 
 <br>
 
-**STEP 2. Add ELM output of `LEAFC` into `user_nl_elm`, which will control ELM's actual output variable list.** <br>
-
-- Click-open file `user_nl_elm` in folder /work/kougarok, which had already customized but NO leaf biomass output originally, as shown:
-
-![Screen Shot 2022-08-30 at 5 05 16 PM](https://user-images.githubusercontent.com/1952960/187543126-db620a69-308d-4543-b9cc-3c1e14bd928a.png)
+<br>
 
 <br>
 
-- Add `LEAFC` (separated by comma) into the list. NOTE again the file will be automactically saved, but you may manully save it for sure.
+<br>
 
-<img width="1155" alt="Screen Shot 2022-09-05 at 4 34 24 PM" src="https://user-images.githubusercontent.com/1952960/188510359-5df35edc-5e5b-4c70-83fc-6bb81e665795.png">
+**STEP 2. (OPTIONALLY) Add ELM output of `LEAFC` into `user_nl_elm`, which will control ELM's actual output variable list.** <br>
+
+- Click-open file `user_nl_elm` in folder /work/kougarok, which had already customized but NO vegetation N variables output originally, as shown:
+
+<img width="1038" alt="Screen Shot 2022-10-10 at 2 53 02 PM" src="https://user-images.githubusercontent.com/1952960/194934395-b4af5fc5-8aa1-4d88-a056-113c94dbb374.png">
+
+
+<br>
+
+- Add `TOTVEGN`, `LEAFN`, etc. (separated by comma) into the list. NOTE again the file will be automactically saved, but you may manully save it for sure.
+
+<img width="1035" alt="Screen Shot 2022-10-10 at 2 50 17 PM" src="https://user-images.githubusercontent.com/1952960/194934416-1a9a872f-49cc-4179-9056-45a6519232fb.png">
 
 
 
 **STEP 3. Re-Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
-- Before re-run, let's have a look at `TLAI` from default run, [AK-K64G Demo Quick Start GUIDE 2](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
-
-<img width="1153" alt="Screen Shot 2022-09-05 at 5 03 16 PM" src="https://user-images.githubusercontent.com/1952960/188512460-183b8eb4-cef3-46fd-8b24-b2ac1048c9d7.png">
 - In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --case_prefix=MySLA
 ```
 
 <br>
 
-OR, by pressing `UP-ARROW` key one time (to get the same command as used before), as following:
-
-<img width="869" alt="Screen Shot 2022-09-05 at 4 51 44 PM" src="https://user-images.githubusercontent.com/1952960/188511483-d083c8ec-0983-4679-8e8a-c71927851492.png">
-
-<br>
 <br>
 
-**STEP 4. Visualizing newly-simulated ELM output variable, `TLAI`, `LEAFC`, and/or others.** <br>
+<br>
 
-- AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable.ipynb` file again. And move starting cell to `[1]`.
+**STEP 4. Visualizing newly-simulated ELM output variable, `TLAI`, `LEAFC`, `LEAFN`, and/or others.** <br>
+
+- AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable_v2.ipynb` file again. And move starting cell to `[1]`.
 
 ![Screen Shot 2022-08-30 at 3 21 30 PM](https://user-images.githubusercontent.com/1952960/187525780-63878a29-e6c8-47f5-90bb-0295e8623515.png)
 
 
 
 - THEN, click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
-, it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
+, it will run script in all-steps at once, and will plot ```**GPP**``` by default. NOTE this rerun script is Needed to refresh simulations just finished.
 
-- Scrolling up to move your mouse pointer to cell `[4]`, and clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```TLAI```, total leaf area index:  
+- Scrolling up to move your mouse pointer to cell `[3]`, and clicking the dropdown arrow, choose case name `MySLA_...`:  
+<br>
+
+- Scrolling up to move your mouse pointer to cell `[5]`, and clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```TLAI```, total leaf area index:  
 <br>
 
 <img width="1281" alt="Screen Shot 2022-08-30 at 10 49 12 PM" src="https://user-images.githubusercontent.com/1952960/187582685-ce62770e-a3d6-409c-b807-53f4bf93ed01.png">
