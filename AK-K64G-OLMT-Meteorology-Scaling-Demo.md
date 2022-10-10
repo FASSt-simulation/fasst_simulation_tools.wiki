@@ -68,6 +68,14 @@ What about soil moisture? We can look at soil moisture by changing the variable 
 
 
 
-### Your turn: extending 
+
+### How do these simulations differ from a CMIP6 future climate scenario?
+
+### Your turn - what next?
+A few ideas of things to try:
+1. Each site has distinct predicted temperature and precipitation changes; for example, Council and Teller both have larger increases in temperature than Kougarok, as well as a decrease instead of an increase in winter precipitation. Try simulating one of the other sites, updating the `--site_name`, `--add_temperature`, `--scale_rain`, and `--scale_snow` arguments accordingly.
+
+
+
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
