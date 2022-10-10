@@ -1,11 +1,11 @@
 ## NGEE-Arctic: AK-K64G simulation example 2
 This example 2 runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located. 
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```
+(1) It will start from an initial restart file from after-final-spinup in [regular run of a site](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```
 
-(2) It will copy 4 default ELM point input files, namely 'domain.nc', 'surfdata.nc', 'surfdata.pftdyn.nc', and 'clm_parameters.nc', to a temporary work directory for purpose of user modification.
+(2) It will copy 4 default ELM point input files, namely `domain.nc`, `surfdata.nc`, `surfdata.pftdyn.nc`, and `clm_parameters.nc`, to a temporary work directory for purpose of user modification.
 
-(3) The model run will output an EXTRA user-specified variables and for individual PFT if variable(s) are for plants. An example user namelist for such a purpose is in the temporary work directory as well. 
+(3) The model run will output an EXTRA user-specified variables and for individual PFT if variable(s) are for plants. An example user namelist, `user_nl_elm`, for such a purpose is in the temporary work directory as well. 
 
 (4) Once again, the simulation is setup and executed using the [Offline Land Model Testbed](https://github.com/dmricciuto/OLMT) developed and maintained by Dan Ricciuto (ricciutodm@ornl.gov).
 
@@ -15,7 +15,7 @@ This example 2 runs a single-point, extracted from half-degree Global data, ELM 
 
 ### I. Quick Start Example 2
 
-**NOTE** IF NOT YET but you'd like try a NGEE-Arctic site other than Kougarok (code name: AK-64G), please do a full run of example using ` --site_name=beo`, or ` --site_name=teller`, or `--site_name=council`, as in [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site)
+**NOTE** IF NOT YET but you'd like to try a NGEE-Arctic site other than Kougarok (code name: AK-64G), please do a full run of example using ` --site_name=beo`, or ` --site_name=teller`, or `--site_name=council`, as in [regular full run of a site](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site)
 
 
 **Step 1. Create docker volume named "elmwork"** <br>
@@ -34,13 +34,13 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 
 **Step 2. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
-* This example uses the built-in example script ```site_fullrun_docker_transient_nyears.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
+* This example uses an OLMT built-in example script ```/tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
 
- - Prior to OLMT, a few point ELM site input data including parameter files are copied into a work directory for purpose of modification.
+ - Prior to run OLMT, a few ELM input data for a site including parameter files are copied into a work directory for purpose of modification.
 
  - the number of transient simulation years, one year;
 
- - using an initial restart file from spinup stage.
+ - using an initial restart file from final spinup stage.
 
 
 ```
@@ -69,42 +69,33 @@ If you've already run following [AK-K64G Demo Quick Start Guide](https://github.
        
 (1) assuming you've already installed Docker and its Desktop App.
 
-(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)#step-1-download-docker-image-of-fasst_simulation_tools). And better (but not necessary) have practiced with [example here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)).
+(2) assuming you've already had 'fasstsimulations/fasst_simulation_tools' docker pulled as shown [here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab-(AK-K64G-Example)#step-1-download-docker-image-of-fasst_simulation_tools). 
+
+And better (but not necessary) to have practiced with [example here](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab#running-jupyter-lab-and-analyzing-elm-output).
 
 <br>
 
-**STEP 1. (OPTIONAL) inspecting ELM run results in Docker Desktop App.** <br>
-
- - Click to open 'elmoutput', and then click UPPER/LEFT Tab ```DATA```, under which ELM output directories will show like following, if unfolded:
-
-***NOTE:*** the slightly-whiten file ```My_AK-K64G_ICB20TRCNPRDCTCBC.elm.h0.1850-01-01-00000.nc``` is elm output for year 1850, and 'ELM_output.nc' by default will be for visualizing.
-![Screen Shot 2022-08-30 at 9 38 07 AM](https://user-images.githubusercontent.com/1952960/187452053-6d333c28-4365-4042-a421-11177940c372.png)
-
- - Click left-pannel 'Volume' and then click to open 'elmwork', and then click UPPER/LEFT Tab ```DATA```, under which in folder `kougarok`, a few files will show like following, if unfolded. Later we will try to modify some in jupyter notebook:
-
-![Screen Shot 2022-08-30 at 9 42 12 AM](https://user-images.githubusercontent.com/1952960/187452942-901c231a-0910-4a99-b605-4ec87426b297.png)
- 
-
-<br>
-<br>
-
-**STEP 2. Launch/run docker 'fasst_simuation_tools'.** <br>
+**STEP 1. Launch/run docker 'fasst_simuation_tools'.** <br>
 
 ***In a NEW Terminal***, type the following command (OR, when you moving mouse pointer over the following, a 'copy' ibutton will show up and click it to copy, and then Paste it into Terminal):
 ```
-docker run -t -i -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
+docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ```
 
 <br>
 
 ***if successful***, the following message will show in your terminal window,
-<img width="813" alt="Screen Shot 2022-08-30 at 10 06 25 AM" src="https://user-images.githubusercontent.com/1952960/187459010-bbfe94b3-1886-4eb7-939e-8483178c93d0.png">
+
+<img width="829" alt="Screen Shot 2022-10-10 at 1 28 55 PM" src="https://user-images.githubusercontent.com/1952960/194922453-f9a7b0ae-d77c-4564-9b95-dc7bbc9a02e8.png">
 
 
 <br>
 
 ***AS hinted***, do one of 3 methods to lanuch jupyter notebook, e.g. copy the last line with `http:// ` into YOUR internet browser. The following will be showing, maybe slightly different in yours. AND thereforward you're going to do visiualization in this browser windows.
-![Screen Shot 2022-08-30 at 10 11 06 AM](https://user-images.githubusercontent.com/1952960/187459871-aab1798d-a281-400a-b754-8132e5b0ac02.png)
+
+<br>
+
+<img width="899" alt="Screen Shot 2022-10-10 at 1 32 33 PM" src="https://user-images.githubusercontent.com/1952960/194923091-406a985e-d6aa-4160-8af3-90d3305321ff.png">
 
 <br>
 
@@ -126,16 +117,19 @@ The bottom line with `http://` is clickable. By Clicking it will open in your in
 
 **STEP 3. Visualizing specified ELM output variable of customized starting/ending years.** <br>
 - Click-open LEFT pannel's scripts folder.
-![Screen Shot 2022-08-30 at 10 37 01 AM](https://user-images.githubusercontent.com/1952960/187466236-7a948b2f-0ea1-4fe7-a657-36d4fc791fc4.png)
+
+<img width="998" alt="Screen Shot 2022-10-10 at 1 36 13 PM" src="https://user-images.githubusercontent.com/1952960/194923436-fb1bebf3-bcf5-4a78-ac77-e09133b402a4.png">
 
 
-***NOTE that:*** That blue-highlighted file, `plot_ELM_variable.ipynb`, which is going to run in this example with **a few editing**.
+***NOTE that:*** That blue-highlighted file, `plot_ELM_variable_v2.ipynb`, which is going to run in this example with **a few editing**.
 
 <br>
 <br>
 
-- ***Click-open the script file***, `plot_ELM_variable.ipynb`, it shall be showing:
-<img width="1274" alt="Screen Shot 2022-09-22 at 1 38 22 PM" src="https://user-images.githubusercontent.com/1952960/191819328-e7ea8d9b-f015-4d87-90c5-3542aff6d024.png">
+- ***Click-open the script file***, `plot_ELM_variable_v2.ipynb`, it shall be showing:
+
+<img width="1101" alt="Screen Shot 2022-10-10 at 1 38 00 PM" src="https://user-images.githubusercontent.com/1952960/194923745-f4b82e8a-905d-4e34-abc0-0ea6114c8464.png">
+
 
 
 <br>
@@ -146,22 +140,10 @@ NOTE: pay attention to the upper bar with a few useful buttons, like
 
 AND, Click that fast-forward button, it will run script for current simulations in `elmoutput`, and pick the first one and plot default variable, GPP. Scrolling down to bottom, you will see:
 
-<img width="1158" alt="Screen Shot 2022-09-22 at 2 09 32 PM" src="https://user-images.githubusercontent.com/1952960/191820732-6ecf7698-50cb-4ab1-9114-5ab4764046be.png">
-
 <br>
 
-FOR better view, you may right-click the image, and a few actions available for you, e.g. copy ouptput, create new view for this output, etc. 
+<img width="1100" alt="Screen Shot 2022-10-10 at 1 40 04 PM" src="https://user-images.githubusercontent.com/1952960/194924070-ddfb1e9f-038e-411d-83e0-1192483bf9f2.png">
 
-<img width="1165" alt="Screen Shot 2022-09-22 at 1 44 10 PM" src="https://user-images.githubusercontent.com/1952960/191821710-a39ff90d-0d6a-4b8f-8fec-45e71c527f24.png">
-
-
-For an example, by clicking `Create New View for Output`,
-
-<img width="845" alt="Screen Shot 2022-09-22 at 2 18 21 PM" src="https://user-images.githubusercontent.com/1952960/191822137-ba49fb9a-58f7-4380-81cc-9392b073a80c.png">
-
-<br>
-
-<br>
 
 <br>
 
@@ -170,11 +152,11 @@ For an example, by clicking `Create New View for Output`,
 
 
 
-- ***Choose or EDIT*** a few things, e.g. `Case`, `Output file`, `Variable`, `starting/ending year`, ...
+- ***Choose or EDIT*** a few options, e.g. `Case`, `Output file`, `Variable`, `starting/ending year`, ...
 
 <br>
 
-***REMEMBER*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `My_AK-K64G_ICB20TRCNPRDCTC.elm.h1.1850-01-01-00000.nc`, `ELM_output.nc`, `ELM_output_pft.nc`, etc.  TIPS - those file(s) with *.elm.h0.*.nc is (are) default ELM output, while *.elm.h1.*.nc is (are) user-defined output.
+***TIPS*** that elm run above only for 1 year, with output path of `/output/cime_run_dirs/My_AK-K64G_ICB20TRCNPRDCTC/run/`, file name of `My_AK-K64G_ICB20TRCNPRDCTC.elm.h0.1850-01-01-00000.nc`, `My_AK-K64G_ICB20TRCNPRDCTC.elm.h1.1850-01-01-00000.nc`, `ELM_output.nc`, `ELM_output_pft.nc`, etc.  NOTE: those file(s) with *.elm.h0.*.nc is (are) default ELM output, while *.elm.h1.*.nc is (are) user-defined output.
 
 (1) ELM case. <br>
 
