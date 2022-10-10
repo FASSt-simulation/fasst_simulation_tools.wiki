@@ -61,7 +61,7 @@ In the last cell, you should get a plot that looks like this:<br>
 <br>
 This plot shows the soil temperature by depth for the control case (top row), the perturbed/experimental case (middle row), and the difference between the experimental and control cases (bottom row). The cases are identical until 1855, when the temperature perturbation is applied. After 1855, soil temperature is usually higher in the experimental case than the control case, with the largest changes seen at shallow depths.
 
-What about soil moisture? We can look at soil moisture by changing the variable we are comparing from TSOI to H2OSOI, and running the rest of the notebook again. You should get a plot like this, that shows the upper soil drying slightly after the temperature perturbation occurs:
+What about soil moisture? We can look at soil moisture by changing the variable we are comparing from TSOI to H2OSOI, and running the rest of the notebook again. You should get a plot like this, that shows the upper soil drying slightly after the temperature perturbation occurs: <br>
 <img width="600" alt="Screen Shot 2022-10-10 at 12 43 27 PM" src="https://user-images.githubusercontent.com/17805542/194933060-fa7d5553-7c52-4e70-a067-48ae95d92e3a.png">
 
 #### Comparing cases 2 and 0: impact of scaling precipitation only
