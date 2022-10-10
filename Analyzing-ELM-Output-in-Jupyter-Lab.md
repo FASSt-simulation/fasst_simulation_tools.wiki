@@ -31,10 +31,9 @@ The different parts of this code are broken down by color below <br>
 *   At this screen  shown below there are a few details worth pointing out a few details to help you navigate this tool. These are highlighted using colored arrows in the screenshot below <br>
    1.   Run Button (green arrow): Hitting this run button will activate the portion of the document currently selected by the blue sidebar. If the portion of the document is a code box, the code will be run <br>
    2.   Blue sidebar (blue arrow): This sidebar shows your current place in the document and it will move downward each time you hit "run"<br>
-   3.   Code box (orange arrow): The text in this box is python code. Anything with  "#" is commented out, ie that text does not "do" anything but provides notes and context for organizing the code. In the active code portions of the text, different text colors are used to differentiate different parts of the code (function types, different kinds of input, etc).<br>
-   4.   Running code dot (pink arrow): this dot shows up when code is currently being run. If you hit the run button and it seems like nothing happened, check to see if this dot is still present. If so, give your computer a minute to think. The dot disappears when it is done.
-![JupyterNotebookArrows](https://user-images.githubusercontent.com/72757494/194943131-c9181761-d753-4f9f-9980-181d19f95e9a.png)<br>
-<br>
+   3.   Running code dot (pink arrow): this dot shows up when code is currently being run. If you hit the run button and it seems like nothing happened, check to see if this dot is still present. If so, give your computer a minute to think. The dot disappears when it is done.<br>
+   4.   Code box (orange arrow): The text in this box is python code. Anything with  "#" is commented out, ie that text does not "do" anything but provides notes and context for organizing the code. In the active code portions of the text, different text colors are used to differentiate different parts of the code (function types, different kinds of input, etc).<br>
+![JupyterNotebookArrows](https://user-images.githubusercontent.com/72757494/194944674-4ec34492-ae1d-45bc-ba7d-5a4d305af919.png)<br>
 
 *   From here, you can follow the tutorial in the python lab notebook as it takes you through finding model output, choosing a variable from the list of all available, and graphing the model output from the transient period <br>
 
