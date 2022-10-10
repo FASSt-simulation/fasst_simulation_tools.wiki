@@ -34,7 +34,7 @@ If you started Docker Desktop APP, it may be done like shown in following, by cl
 
 **Step 2. Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
-* This example uses the built-in example script ```OLMT_docker_transient_nyears.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
+* This example uses the built-in example script ```site_fullrun_docker_transient_nyears.sh``` to setup the simulation for the AK-64G (Kougarok ELM grid) and set the options including:
 
  - Prior to OLMT, a few point ELM site input data including parameter files are copied into a work directory for purpose of modification.
 
@@ -49,7 +49,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 <br>
 
-***NOTE:*** ` /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh` can have 3 options:
+***NOTE:*** ` /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh` can have 4 options:
 
 (1) `--transient_years=*` or `-trsy=*` : for user-provided transient run years from 1850, by default 10 (i.e. 1850-1859). Full transient run is 165 (i.e. from 1850 - 2014).
 
@@ -59,7 +59,8 @@ If you've already run following [AK-K64G Demo Quick Start Guide](https://github.
 
 (3) `--site_name=*` or `-sn=*` : for user-provided NGEE Arctic site name, one of `kougarok` (default), `council`, `teller`, or `beo`. Other than default (kougarok), it must be used together with option (2), for an example, like `-finit=/output/cime_run_dirs/OLMT_AK-BEOG_ICB1850CNPRDCTCBC/run/OLMT_AK-BEOG_ICB1850CNPRDCTCBC.elm.h0.0601-01-01-00000.nc`, with `--site_name=beo` for NGEE-Arctic site `Utqiagvik` (beo stands for Barrow Ecological Observatory, a long-term ecological study sites outside Utqiagvik, AK).
 
-
+(4) `--case_prefix=*` or `-prefix=*`: for user-defined simulation name prefix, default is `My`. For users to save and later compare ELM outputs of a different setups of a same site, this option is very useful. Otherwise, each time a total new simulation will run.
+  
 <br>
 
 ### II. Visualizing elm outputs in jupyter notebook
