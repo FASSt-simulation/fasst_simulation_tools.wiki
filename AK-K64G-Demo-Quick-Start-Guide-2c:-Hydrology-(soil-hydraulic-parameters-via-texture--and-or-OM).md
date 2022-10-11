@@ -163,38 +163,52 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 **STEP 4. Visualizing new ELM output variable, H2OSOI, TSOI, or others.** <br>
 
+***NOTE*** this time is similar as **STEP 1**, but for new run case `MySoilOM_....`
+
 - AFTER STEP 3 (re-run) finished, Click-open UPPER Tab `Plot_ELM_variable.ipynb` file again. And move starting cell to `[1]`.
 
 
-- THEN, for an example, if click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
-, it will run script in all-steps at once, and will plot ```**GPP**``` by default.
+- THEN, click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
+, it will run script in all-steps at once, and refresh simulation outputs to include the newly-finished one.
 
-- Scrolling up to move your mouse pointer to cell `[4]`, like
+- Scrolling up/down to move your mouse pointer to cell of dropdown box `Choose Case Name`, click-Pickup `MySoilOM_....`, and Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`
 <br>
 
+<img width="1190" alt="Screen Shot 2022-10-10 at 9 25 46 PM" src="https://user-images.githubusercontent.com/1952960/194978451-8df87d26-1b9a-4b17-ba30-c7d0d4d1b57b.png">
+
 <br>
 
-- By clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```H2OSOI```.  
+<img width="1200" alt="Screen Shot 2022-10-10 at 9 38 54 PM" src="https://user-images.githubusercontent.com/1952960/194978618-221a472f-c64f-4133-bcc3-88c4e165ed41.png">
+
+<br>
+
+
+- Scrolling up/down to move your mouse pointer to cell of dropdown box `Choose Output File`, click-Pickup `ELM_output.nc`, and again Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`
+
+<br>
+
+- Scrolling up/down to move your mouse pointer to cell of dropdown box `Choose Variable Name`, by clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```H2OSOI```.  
 
 - AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`
 
 THEN, it will plot like following:
 
-<img width="1112" alt="Screen Shot 2022-09-01 at 12 11 23 AM" src="https://user-images.githubusercontent.com/1952960/187830275-f8465b10-017f-42de-a844-69afdb18b6a7.png">
-
+<img width="1191" alt="Screen Shot 2022-10-10 at 9 39 46 PM" src="https://user-images.githubusercontent.com/1952960/194978853-2c4e7a28-1d31-4339-8913-cc79bd03d23a.png">
 ***YOU may notice*** what have changed, comparing to that in STEP 1, especially first layer (in blue line). 
 
 <br>
 
 ***YOU may check other variable, such as `TSOI` (soil temperature by layers), simulated by ELM.***
 
-<img width="1110" alt="Screen Shot 2022-09-01 at 12 12 02 AM" src="https://user-images.githubusercontent.com/1952960/187830474-98431fe5-37de-46a0-a572-9612fc4d56f4.png">
-
-
-<br>
 <br>
 
-**REPEAT STEP 2 - 4, by changing those values, either by tuning or by real field data, to obtain reasonably well soil moisture, matrical potential, or soil temperaure for site.** <br>
+<img width="1194" alt="Screen Shot 2022-10-10 at 9 40 36 PM" src="https://user-images.githubusercontent.com/1952960/194978981-0f9dd318-5033-4d6a-a4e4-c6af60be225b.png">
+
+<br>
+
+<br>
+
+**REPEAT STEP 2 - 4, by changing those soil property values, either by tuning or by real field data, to obtain reasonably well soil moisture, matrical potential, or soil temperaure for site.** <br>
 
 **FINALLY**, save modified `surfdata.nc` into your file systems, like following (back to Docker App)
 
