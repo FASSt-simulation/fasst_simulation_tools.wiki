@@ -1,13 +1,12 @@
 ## NGEE-Arctic: AK-K64G simulation example 2 - Parameterization
 
-This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-provided soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`,  to allow ELM derive its soil hydraulic (and thermal) parameters, namely Clapp-Hornberger constants. 
+This example 2C runs a single-point, extracted from half-degree Global data, ELM v2 simulation, within which NGEE Kougarok Mile 64 study site located, Using user-provided soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`,  to allow ELM derive its soil hydraulic (and thermal) parameters, namely `Clapp-Hornberger` constants. 
 
-(1) It will start from an initial restart file from [full-run's spinup stage](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok```
+(1) It will start from an initial restart file from after-final-spinup in [regular run of a site](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-2-regular-run-2-hours-per-site), but with option ``` --site_name=kougarok``` 
 
+(2) It will modify `surfdata.nc`, land surface properties for ELM to read, in a temporary work directory.
 
-(2) It will modify 'surfdata.nc', land surface properties for ELM to read, in a temporary work directory.
-
-(3) Re-run ELM, using newly-generated 'surfdata.nc'. 
+(3) Re-run ELM, using newly-generated `surfdata.nc`. 
 
 (4) Check soil moisture or temperature output in jupyter notebook. 
 
@@ -17,30 +16,63 @@ REPEAT (2)-(4), for purpose to obtain a reasonbly well soil moisture simulation 
 ### I. Parametering ELM Demo Example C
 
 
-**NOTE**, assuming that 
+**NOTE that** this demo is using methods same as [Leaf parameter SLA modification](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Modifying-the-vegetation-parameter-Specific-Leaf-Area#ngee-arctic-ak-k64g-simulation-example-2---parameterization), BUT here land surface properties of SOIL are modified.
 
-(1) you've already done with [AK-K64G Demo Quick Start Guide 2. one year simulation of transient run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2:-one-year-simulation-of-transient-run).
+**STEP 1. Prior to modification**, inspect previously simulated soil moisture simulation in Jupyter Notebook, such as following:
 
-AND,
- 
-(2)you should have TWO (2) containers, one for running ELM model (but stopped), another for visualizing outputs in jupyter notebook which is active in your internet brower. Your laptop layout should be in some ways like in [Parametering ELM Demo Example A](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2a:-Vegetation-(leaf-property-SLA)#i-parametering-elm-demo-example-a)
+- Open `/scripts/plot_ELM_variable.ipyn`, and click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png). 
 
-
-**STEP 1. Prior to modification, inspect soil moisture simulation in Jupyter Notebook, such as following:
-
-
-- Chose `H2OSOI`, volume fraction of soil water (for all soil layers), from drop-down box. 
-<img width="1114" alt="Screen Shot 2022-08-31 at 11 05 26 PM" src="https://user-images.githubusercontent.com/1952960/187823571-562f2003-fbbe-4e8c-8b6c-26037e5c8bdf.png">
+- Scrolling down to dropdown box of `Choose Case Name`, choose a previously-run case, such as:
 
 <br>
 
-- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`.
-
-<img width="1115" alt="Screen Shot 2022-08-31 at 11 06 01 PM" src="https://user-images.githubusercontent.com/1952960/187824003-196af0cb-a2a0-4e34-b1ad-51765c25acc5.png">
-
+<img width="1189" alt="Screen Shot 2022-10-10 at 8 39 58 PM" src="https://user-images.githubusercontent.com/1952960/194973421-9fee4001-b80d-4491-9787-28b0045b7571.png">
 
 <br>
- 
+
+- Scrolling down to dropdown box of `Choose Output File`, and Click-Pickup `ELM_output.nc`,
+
+<br>
+
+<img width="828" alt="Screen Shot 2022-10-10 at 8 52 12 PM" src="https://user-images.githubusercontent.com/1952960/194974628-f93d407d-c61b-4bd1-97f9-fd9e7a3408e5.png">
+
+<br>
+
+<br>
+
+- And further Scrolling down to dropdown box of `Choose Variable Name`, and Click-Pickup `H2OSOI`, volume fraction of soil water (for all soil layers), from drop-down box. 
+
+<br>
+
+<img width="832" alt="Screen Shot 2022-10-10 at 8 53 48 PM" src="https://user-images.githubusercontent.com/1952960/194975002-42f2d75d-1b98-4aca-bd8f-3901923d2eb3.png">
+
+<br>
+
+<br>
+
+<br>
+
+   AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`.
+
+<br>
+
+<img width="1190" alt="Screen Shot 2022-10-10 at 8 54 15 PM" src="https://user-images.githubusercontent.com/1952960/194974398-4bad916e-3384-4476-a784-bf7c9e330048.png">
+
+<br>
+
+<br>
+
+  **Similarly**, if choose variable name `TSOI`, soil temperature for all layers, it will show like:
+<br>
+
+ <img width="1196" alt="Screen Shot 2022-10-10 at 8 55 10 PM" src="https://user-images.githubusercontent.com/1952960/194975152-19cd90f1-9a51-4404-aeb7-48bcb88f043a.png">
+
+<br>
+
+<br>
+
+<br>
+
 **STEP 2. Modifying ELM soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`, to adjust hydraulic parameters** <br>
 
 - if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder work/kougarok, like following:
