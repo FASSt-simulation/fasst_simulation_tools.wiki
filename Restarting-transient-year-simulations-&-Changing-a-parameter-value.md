@@ -7,6 +7,11 @@ Note that this example requires having completed a regular run simulation comple
 docker volume create elmwork
 ```
 
-# Step 2: restarting an ELM simulation to produce new transient phase data
+# Step 2: restarting an ELM simulation to produce one year of new transient phase data
+* Run the following code in the terminal window
+```
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
+```
+
 
 # Step 3: Examining new transient year data in Jupyter notebook
