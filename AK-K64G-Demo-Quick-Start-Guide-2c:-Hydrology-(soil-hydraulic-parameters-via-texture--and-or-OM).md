@@ -73,7 +73,7 @@ REPEAT (2)-(4), for purpose to obtain a reasonbly well soil moisture simulation 
 
 <br>
 
-**STEP 2. Modifying ELM soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`, to adjust hydraulic parameters** <br>
+**STEP 2. Modifying ELM soil physical properties, `PCT_SAND`, `PCT_CLAY`, and/or, `ORGANIC`, to adjust hydraulic parameters** <br>
 
 - if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder work/kougarok.
 
@@ -189,12 +189,16 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 - Scrolling up/down to move your mouse pointer to cell of dropdown box `Choose Variable Name`, by clicking the dropdown arrow, it will show whole list of variables from ELM outputs, and Choose one, such as ```H2OSOI```.  
 
-- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`
+- AND, then Clicking open menu `Run`, and clicking `Run Selected Cell and All Below`. <br>
 
-THEN, it will plot like following:
+THEN, it will plot like following: <br>
 
 <img width="1191" alt="Screen Shot 2022-10-10 at 9 39 46 PM" src="https://user-images.githubusercontent.com/1952960/194978853-2c4e7a28-1d31-4339-8913-cc79bd03d23a.png">
 ***YOU may notice*** what have changed, comparing to that in STEP 1, especially first layer (in blue line). 
+
+<br>
+
+<br>
 
 <br>
 
@@ -208,9 +212,11 @@ THEN, it will plot like following:
 
 <br>
 
+<br>
+
 **REPEAT STEP 2 - 4, by changing those soil property values, either by tuning or by real field data, to obtain reasonably well soil moisture, matrical potential, or soil temperaure for site.** <br>
 
-**FINALLY**, save modified `surfdata.nc` into your file systems, like following (back to Docker App)
+**FINALLY**, you may save modified `surfdata.nc` into your file systems (back to Docker Desktop App to do so)
 
 
 <br>
