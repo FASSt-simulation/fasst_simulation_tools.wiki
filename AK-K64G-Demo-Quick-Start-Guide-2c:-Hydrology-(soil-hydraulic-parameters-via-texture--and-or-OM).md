@@ -75,16 +75,17 @@ REPEAT (2)-(4), for purpose to obtain a reasonbly well soil moisture simulation 
 
 **STEP 2. Modifying ELM soil physical properties, `PCT_SAND`, `PCT_CLAY`, `ORGANIC`, to adjust hydraulic parameters** <br>
 
-- if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder work/kougarok, like following:
-
-<img width="1114" alt="Screen Shot 2022-08-31 at 11 12 53 PM" src="https://user-images.githubusercontent.com/1952960/187824262-8f3c8c45-341c-45c7-a75c-36c0764c02b9.png">
+- if not yet, Click Jupyter Notebook for visualizing's Left Panel Folder brower so that it back to folder work/kougarok.
 
 <br>
 
-- Click open file, `surfdata.txt`, like following:
+- Click open file, `surfdata.txt`, like following: <br>
 
-<img width="1225" alt="Screen Shot 2022-08-31 at 11 13 20 PM" src="https://user-images.githubusercontent.com/1952960/187824321-fd8f8788-0153-4c5d-b2b9-b789a690fa87.png">
+<img width="1034" alt="Screen Shot 2022-10-10 at 7 46 49 PM" src="https://user-images.githubusercontent.com/1952960/194975921-7dfb9270-0c23-4a3f-9a3f-ea66f86162e3.png">
 
+<br>
+
+<br>
 
 ***NOTE*** that `surfdata.txt` is an ASCII file converted from `surfdata.nc` which actually read by ELM, and editable in juypter notebook text editor. 
 
@@ -140,20 +141,24 @@ To, `129.9990416468083`, a value nearly representing peat (130 kg m-3 at maximum
 **STEP 3. Re-Run the model of ***`1 year transient simulation`*** using OLMT** <br>
 
 
-- In one of Terminal (for running ELM docker container), Type the following command, OR, copy/paste it:
+- In Terminal for running ELM docker container, Type the following command, OR, copy/paste it, and hit enter/return. NOTE the command line is appended one more option ` --case_prefix=MySoilOM` so that this demo won't erase any previous same-site simulations.
 
 ```
-docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --case_prefix=MySoilOM
 ```
 
 <br>
 
 OR, by pressing `UP-ARROW` key one time (to get the same command as used before), as following:
 
-<img width="754" alt="Screen Shot 2022-08-30 at 3 13 23 PM" src="https://user-images.githubusercontent.com/1952960/187523793-73102d58-2c92-477c-bb52-e70e0bc892b6.png">
+<br>
 
+<img width="768" alt="Screen Shot 2022-10-10 at 9 19 11 PM" src="https://user-images.githubusercontent.com/1952960/194976349-875ad7cf-248a-49be-802a-e0038f63b695.png">
 
 <br>
+
+<br>
+
 <br>
 
 **STEP 4. Visualizing new ELM output variable, H2OSOI, TSOI, or others.** <br>
@@ -162,7 +167,7 @@ OR, by pressing `UP-ARROW` key one time (to get the same command as used before)
 
 
 - THEN, for an example, if click that `restart the kernel & run all cells` button, ![image](https://user-images.githubusercontent.com/1952960/187474905-b5704c79-174c-4c1d-8467-00bb6a8e7ffd.png)
-, it will run script in all-steps at once, and will plot ```**GPP**``` by default, for individual PFT(s) if exist(s).
+, it will run script in all-steps at once, and will plot ```**GPP**``` by default.
 
 - Scrolling up to move your mouse pointer to cell `[4]`, like
 <br>
