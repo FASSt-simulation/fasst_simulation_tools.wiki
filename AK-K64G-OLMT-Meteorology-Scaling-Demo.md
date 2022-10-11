@@ -72,12 +72,15 @@ What about soil moisture? We can look at soil moisture by changing the variable 
 Above we saw that increasing the temperature of the atmosphere caused the soil to warm and dry, while increasing precipitation rates caused the soil volumetric water content to increase with little impact on temperature. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
 
 ### How do these simulations differ from a CMIP6 future climate scenario?
-(need text here)
-
+In these simulations, we've made changes to the forcing files at the time the model runs by either adding to or multiplying the input timeseries. This method is useful for examining how sensitive the model to changes in different parameters, but these simulations should be viewed as a very simplified simulation of future conditions. Here are a couple reasons why these simulations would be distinct from a more detailed simulation of future conditions, as are made in fully-coupled CMIP6 models:
+1. Temperature and precipitation change are unlikely to be uniform through time, as they are in the simulations in this demo. For example, it is unlikely that temperature will be 5.6°C warmer during all seasons and times of day relative to the baseline. 
+2. Temperature and precipitation changes were assumed to be independent here. For example, if increasing the temperature changes a period from below to above 0°C, snow will still fall regardless of the temperature if the forcing dataset indicates it is snowing (though it may melt faster).
+3. In simulations that are coupled to an atmospheric model, the atmospheric model simulates temperature and precipitation change based on atmospheric physics and radiative balance, and thus provides a forcing time series that is more physically based than the simple scaling done here. In addition, the interactions between the land surface and the atmosphere may change over time, and the atmospheric circulation responsible for driving precipitation and temperature extremes may change. 
 
 ### Your turn - what next?
 A few ideas of things to try:
 1. What are the primary reasons the soil is getting drier in the Kougarok case? You could use the notebook to compare transpiration, soil evaporation, and runoff fluxes across cases, for example.
 2. Each site has distinct predicted temperature and precipitation changes; for example, Council and Teller both have larger increases in temperature than Kougarok, as well as a decrease instead of an increase in winter precipitation. Try simulating one of the other sites, updating the `--site_name`, `--add_temperature`, `--scale_rain`, and `--scale_snow` arguments accordingly.
+3. There is an additional option available to change the CO2 in the model - you can add CO2 using the `--add_co2` and `--startdate_add_co2` arguments as well (note: these CO2 changes will affect vegetation responses and stomatal conductance, but they will have a very minor impact on the radiative balance. This is because the radiative forcing change is calculated by the atmospheric model, and using ELM in the 'offline' mode as we are here has radiative fluxes as a forcing).  <- CHECK THIS, but would be surprised if there were changes to radiative forcing
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
