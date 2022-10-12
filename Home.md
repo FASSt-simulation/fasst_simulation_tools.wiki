@@ -32,7 +32,7 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 *   [Jupyter Lab Container with Google Earth Engine](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Lab-Container-with-Google-Earth-Engine:-for-model-data-evaluation) You can use this alternative Jupyter-Lab environment to analyze ELM output and develop notebooks that can compare model output with GEE remote sensing layers
 
 ### _Advanced simulation options_ (right-click and open each in a new tab)
-*  [Restarting transient year simulations & Changing a parameter value](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Restarting-transient-year-simulations-&-Changing-a-parameter-value)
+*  [https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Restarting-transient-year-simulations-and-Changing-a-parameter-value](Restarting transient year simulations and Changing a parameter value)
 
 * [Modifying soil physical properties in ELM](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2c:-Hydrology-(soil-hydraulic-parameters-via-texture--and-or-OM))
 
