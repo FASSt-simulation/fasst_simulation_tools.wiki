@@ -13,7 +13,7 @@ docker volume create elmwork
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1
 ```
 * below this code is broken down by color to tell you what it is doing and some of the settings you can adjust if you want to:<br> 
-![trasnient run 1 yr](https://user-images.githubusercontent.com/72757494/195190215-50317698-7dde-4c97-a9dc-a5da1683fb09.png)
+![trasnient run 1 yr](https://user-images.githubusercontent.com/72757494/195400982-c26d7d48-caaf-4216-bce4-9c5381695dc7.png) <br>
 
 # Step 3: Examining new transient year data in Jupyter notebook
 * In a new terminal window, copy, paste and run the following following command to start communication between Docker and JupyterLab notebook <br>
