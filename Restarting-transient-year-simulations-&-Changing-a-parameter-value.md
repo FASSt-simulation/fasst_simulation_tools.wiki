@@ -24,7 +24,7 @@ docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/ou
 * When this is code has run successfully, the terminal window will prouvide two URLs, either of which can be copied and pasted into a browser window to open JupyterLab notebook. <br>
 * In JupyterLab notebook, navigate to the scripts folder in the left-hand menu <br>
 * Double click to open the notebook "plot_ELM_variable_v2.ipynb." Remember that you might have to expand the width of of the left-hand menu in order to read the full names of all the notebooks there <br>
-* In the main JupyterLab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the JupyterLab notebook to plot a selected variable from the 1 year transient run
+* In the main JupyterLab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the JupyterLab notebook to plot a selected variable from the 1 year transient run. Note that there are a few dropdown menus in the JupyterLab notebook that allow you to to select output from different simulation runs, look at data for all PFTs combined or individually, and choose specific years of transient data as well as specific output variables here. <br>
 
 # Step 4: Changing parameter value <br>
 Provided steps 1-3 went well, you should have two terminal windows open: one that restarted the ELM transient year run and one that connected to Jupyter Lab notebook to explore the data from that restarted transient year. You should also have a JupyterLab environment open in a browser window.
@@ -51,8 +51,18 @@ Provided steps 1-3 went well, you should have two terminal windows open: one tha
 ````
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --case_prefix=MySLA
 ````
-<br>
+
 # Step 6: Visualizing newly simulated ELM output variables
+* In the browser window that has the JupyterLab environment open, go to the notebook "Plot_ELM_variable_v2.ipynb" again.
+* Click the double arrow button near the run button to restart the kernal and run all cells. This will allow the notebook to restart communication with docker and access the new simulation data you just produced. 
+* This time around in the notebook, you will want to select the output data from the simulation we just ran with a new slatop parameter value. Remember that this will have the prefix "MySLA" since we specified that in the transient restart command.
+* Click around and explore some of the output variables to see how they were impacted by this change by alternating between the output from the original 1 year transient simulation and the new SLA transient run simulation. Make sure that whenever you change a dropdown menu option or a radio button, you do so when the blue progress bar was ABOVE the section of code you are choosing a new option for. If you hit run, the blue sidebar moves down, and the "old" section for the dropdown menu or the radio button shows up again then the code did not run with your new selection in place. Reselect and hit run again. <br>
+* The default output variable to look at is GPP but another interesting one to explore is TLAI (total projected leaf area index).<br>
+* If we put these graphs side by side, we can see how what differed between the two simulations.<br>
+GPP of C3 arctic grasses (green line) was slightly higher with the SLA parameter value change:<br>
+![slatop_gpp_comparison](https://user-images.githubusercontent.com/72757494/195433045-cf7ebec7-7c30-47ef-bdb1-52b4dde3c578.png)<br>
+TLAI of C3 arctic grasses (green line again) was much lower following the SLA parameter value change: <br>
+![slatop_tlai_comparison](https://user-images.githubusercontent.com/72757494/195433095-e31d72a5-2dae-48b1-8870-4b411b2a7b25.png)<br>
 
 
 
