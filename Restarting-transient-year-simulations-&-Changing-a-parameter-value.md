@@ -16,3 +16,12 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 ![trasnient run 1 yr](https://user-images.githubusercontent.com/72757494/195190215-50317698-7dde-4c97-a9dc-a5da1683fb09.png)
 
 # Step 3: Examining new transient year data in Jupyter notebook
+* In a new terminal window, copy, paste and run the following following command to start communication between Docker and JupyterLab notebook <br>
+
+```
+docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
+```
+* When this is code has run successfully, the terminal window will prouvide two URLs, either of which can be copied and pasted into a browser window to open JupyterLab notebook. <br>
+* In JupyterLab notebook, navigate to the scripts folder in the left-hand menu <br>
+* Double click to open the notebook "plot_ELM_variable_v2.ipynb." Remember that you might have to expand the width of of the left-hand menu in order to read the full names of all the notebooks there <br>
+* In the main JupyterLab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the JupyterLab notebook to plot a selected variable from the 1 year transient run
