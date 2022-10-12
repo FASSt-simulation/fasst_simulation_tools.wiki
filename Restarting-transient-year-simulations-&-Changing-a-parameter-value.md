@@ -62,7 +62,24 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 GPP of C3 arctic grasses (green line) was slightly higher with the SLA parameter value change:<br>
 ![slatop_gpp_comparison](https://user-images.githubusercontent.com/72757494/195433045-cf7ebec7-7c30-47ef-bdb1-52b4dde3c578.png)<br>
 TLAI of C3 arctic grasses (green line again) was much lower following the SLA parameter value change: <br>
-![slatop_tlai_comparison](https://user-images.githubusercontent.com/72757494/195433095-e31d72a5-2dae-48b1-8870-4b411b2a7b25.png)<br>
+![slatop_tlai_comparison](https://user-images.githubusercontent.com/72757494/195434570-f3c47a70-e9d0-4d39-b6f4-40af148d315e.png)<br>
+
+# Step 6: Save the modified parameter file so you know what you changed! <br>
+* Back in Docker Desktop, navigate to the Volumes tab in the left-hand menu <br>
+* Open elmwork folder
+* In the list of containers listed under "In Use" one should be have a green container symbol, indicating that it is active <br>
+* Select the "data" tab at the top of the container list. This should give you a folder named Kougarok that you can click to open. You should see a list of files that look like this: <br>
+![image](https://user-images.githubusercontent.com/72757494/195436711-a94e02e7-b3da-40ba-af66-aca0e35e76a3.png)<br>
+* Click on the file named clm_params.nc and three dots should show up on the far right (past the filesize)
+* Click the three dots and select "Save as..."
+* Choose an appropriate location and filename to keep track of your work. You can see how tracking changes to the model and simulation output is an important part of keeping a clean and productive workflow going... the model output is only valuable as long as you know how it was produced!
+
+
+<br>
+<br>
+
+### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
+
 
 
 
