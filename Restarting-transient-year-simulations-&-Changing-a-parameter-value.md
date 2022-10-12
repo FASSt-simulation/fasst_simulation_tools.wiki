@@ -25,3 +25,21 @@ docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/ou
 * In JupyterLab notebook, navigate to the scripts folder in the left-hand menu <br>
 * Double click to open the notebook "plot_ELM_variable_v2.ipynb." Remember that you might have to expand the width of of the left-hand menu in order to read the full names of all the notebooks there <br>
 * In the main JupyterLab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the JupyterLab notebook to plot a selected variable from the 1 year transient run
+
+# Step 4: Changing parameter value <br>
+Provided steps 1-3 went well, you should have two terminal windows open: one that restarted the ELM transient year run and one that connected to Jupyter Lab notebook to explore the data from that restarted transient year. You should also have a JupyterLab environment open in a browser window.
+* In the JupyterLab environment, click the home folder icon at the top of the left-hand menu so that the subfolders inputdata, output scripts, and work are visible<br>
+* Open the work folder<br>
+* Open the kougarok subfolder and double click on the "clm_params.txt" to open it. The workspace on the right should look like this:<br>
+![image](https://user-images.githubusercontent.com/72757494/195403891-2914e0d6-e29a-46b2-a287-d747f0c92edb.png)<br>
+* In the clm_paras.txt file, scroll down to lines 170-173. These have the header "slatop" and are highlighted purple in the image below. This is where the parameter is described (long name), units are given, and the group to which this parameter is applied are given (coordinates, in this case pftname) <br>
+![image](https://user-images.githubusercontent.com/72757494/195405634-fd332828-cc2a-431a-9a1b-7439db736a32.png)<br>
+* Scroll to lines 1104-1129. This is where you can what the pftname coordinate options are. There are 25 pft names given. For arctic simulations, we will be considering broadleaf_deciduous_boreal_shrub (#12 in the list) and c3_arctic_grass (#13 in the list).<br>
+![image](https://user-images.githubusercontent.com/72757494/195411234-bec8bec9-769b-480d-abee-b2ba2dd0cce7.png)
+
+* Now scroll to lines 1327-1329. You will see a list of 25 values for slatop, one for each pft name 
+![image](https://user-images.githubusercontent.com/72757494/195412332-a28dc3bd-bfb0-412c-b02f-59a85dcd0911.png)
+
+* We are going to modify the the 13th value in this list from a value of 0.03 m2 gC leaf-1 to 0.0165 m2 gC leaf-1. This will mean this parameter is changed for all c3_arctic_grass in future simulations. <br>
+![slatop](https://user-images.githubusercontent.com/72757494/195416497-d738aa72-4afc-4c18-ab9c-09ebd555e77a.png)
+
