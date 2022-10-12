@@ -40,6 +40,14 @@ Provided steps 1-3 went well, you should have two terminal windows open: one tha
 * Now scroll to lines 1327-1329. You will see a list of 25 values for slatop, one for each pft name 
 ![image](https://user-images.githubusercontent.com/72757494/195412332-a28dc3bd-bfb0-412c-b02f-59a85dcd0911.png)
 
-* We are going to modify the the 13th value in this list from a value of 0.03 m2 gC leaf-1 to 0.0165 m2 gC leaf-1. This will mean this parameter is changed for all c3_arctic_grass in future simulations. <br>
-![slatop](https://user-images.githubusercontent.com/72757494/195416497-d738aa72-4afc-4c18-ab9c-09ebd555e77a.png)
+* We are going to modify the the 13th value in this list from a value of 0.03 m2 gC leaf-1 to 0.0165 m2 gC leaf-1. DO this by double click the value editing the text directly. This edit means this parameter is changed for all c3_arctic_grass in future simulations. Note that this is a made up value for illustrating the process of changing a parameter. In reality, changing a parameter would be based on established values in literature or field/lab observations. <br>
+![slatop](https://user-images.githubusercontent.com/72757494/195416497-d738aa72-4afc-4c18-ab9c-09ebd555e77a.png)<br>
+* JupyterLab will autopatically save this modified version of clm_params.text. To be safe, though, you can also go to File and select "save text."<br>
+*  The modified modified clm_params.txt will be used to overwrite clm_params.nc when you next run OLMT (OLMT requires .nc files) <br>
+
+# Step 5: Rerunning one year transient simulation with new parameter value <br>
+
+````
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --case_prefix=MySLA
+````
 
