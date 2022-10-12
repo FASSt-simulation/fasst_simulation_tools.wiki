@@ -46,8 +46,13 @@ Provided steps 1-3 went well, you should have two terminal windows open: one tha
 *  The modified modified clm_params.txt will be used to overwrite clm_params.nc when you next run OLMT (OLMT requires .nc files) <br>
 
 # Step 5: Rerunning one year transient simulation with new parameter value <br>
-
+* Now that the parameter value for slatop has been modified, we want to rerun the one year transient simulation with this new parameter in the mix. TO do this, locate the terminal window where you ran the last transient restart in step 2. The last message in the terminal should read "DONE docker ELM runs !")<br>
+* Copy and paste the following command to restart the simulation using the site_fullrun_docker_transient_nyears.sh command. Note that this time we are restarting the simulation, we are specifying a new prefix to be assigned to the output ("MySLA") so this run can be differentiate from the earlier run that used the default prefix ("My").
 ````
 docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --case_prefix=MySLA
 ````
+<br>
+# Step 6: Visualizing newly simulated ELM output variables
+
+
 
