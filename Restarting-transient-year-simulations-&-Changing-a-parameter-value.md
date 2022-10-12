@@ -16,7 +16,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 ![trasnient run 1 yr](https://user-images.githubusercontent.com/72757494/195400982-c26d7d48-caaf-4216-bce4-9c5381695dc7.png) <br>
 
 # Step 3: Examining new transient year data in Jupyter notebook
-* In a new terminal window, copy, paste and run the following following command to start communication between Docker and JupyterLab notebook <br>
+* In a NEW terminal window, copy, paste and run the following following command to start communication between Docker and JupyterLab notebook <br>
 
 ```
 docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
