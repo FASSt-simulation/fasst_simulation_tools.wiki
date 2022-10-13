@@ -41,4 +41,9 @@ The different parts of this code are broken down by color below <br>
 <br>
 <br>
 
+### Step 3. Shutting down Jupyter-Lab and freeing up your terminal <br>
+
+*  When you are finished, click on the File menu in the Jupyter-Lab environment and choose "Shut down." This will stop the web-based environment and free up the terminal window where you started it in Step 1.
+
+
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
