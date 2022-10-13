@@ -32,7 +32,7 @@ Provided steps 1-3 went well, you should have two terminal windows open: one tha
 * Open the work folder<br>
 * Open the kougarok subfolder and double click on the "clm_params.txt" to open it. The workspace on the right should look like this:<br>
 ![image](https://user-images.githubusercontent.com/72757494/195403891-2914e0d6-e29a-46b2-a287-d747f0c92edb.png)<br>
-* In the clm_paras.txt file, scroll down to lines 170-173. These have the header "slatop" and are highlighted purple in the image below. This is where the parameter is described (long name), units are given, and the group to which this parameter is applied are given (coordinates, in this case pftname) <br>
+* In the clm_params.txt file, scroll down to lines 170-173. These have the header "slatop" and are highlighted purple in the image below. This is where the parameter is described (long name), units are given, and the group to which this parameter is applied are given (coordinates, in this case pftname) <br>
 ![image](https://user-images.githubusercontent.com/72757494/195405634-fd332828-cc2a-431a-9a1b-7439db736a32.png)<br>
 * Scroll to lines 1104-1129. This is where you can what the pftname coordinate options are. There are 25 pft names given. For arctic simulations, we will be considering broadleaf_deciduous_boreal_shrub (#12 in the list) and c3_arctic_grass (#13 in the list).<br>
 ![image](https://user-images.githubusercontent.com/72757494/195411234-bec8bec9-769b-480d-abee-b2ba2dd0cce7.png)
