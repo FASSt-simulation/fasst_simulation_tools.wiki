@@ -1,8 +1,7 @@
 Here we are going to walk through how to restart an ELM run so that you can simulate a new transient period. This is useful for assessing the impact a change to parameter values will have on current (transient) year model output.<br>
-Note that this example requires having completed a regular run simulation completed for Kougarok.  Details on how to do run this simulation are available here:[Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT)
 
 # Step 1: Setting up a workspace volume named "elmwork" <br>
-* Provided you have completed a regular run for the Kougarok site, you can go ahead and make a workspace volume by running the following code in a terminal window
+* Make a workspace volume by running the following code in a terminal window
 ```
 docker volume create elmwork
 ```
@@ -21,7 +20,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 ```
 docker run -t -i  -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output/ -v elmwork:/home/jovyan/work/ -p 8888:8888 fasstsimulation/fasst_simulation_tools:elmlab_3.3.2
 ```
-* When this is code has run successfully, the terminal window will prouvide two URLs, either of which can be copied and pasted into a browser window to open JupyterLab notebook. <br>
+* When this is code has run successfully, the terminal window will provide two URLs, either of which can be copied and pasted into a browser window to open JupyterLab notebook. <br>
 * In JupyterLab notebook, navigate to the scripts folder in the left-hand menu <br>
 * Double click to open the notebook "plot_ELM_variable_2D.ipynb." Remember that you might have to expand the width of of the left-hand menu in order to read the full names of all the notebooks there <br>
 * In the main JupyterLab workspace, you should see document titled "An example of reading in and plotting one variable from ELM output" that has the NGEE Arctic logo. From here, you will follow the tutorial instructions in the JupyterLab notebook to plot a selected variable from the 1 year transient run. Note that there are a few dropdown menus in the JupyterLab notebook that allow you to to select output from different simulation runs, look at data for all PFTs combined or individually, and choose specific years of transient data as well as specific output variables here. <br>
@@ -54,7 +53,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 
 # Step 6: Visualizing newly simulated ELM output variables
 * In the browser window that has the JupyterLab environment open, go to the notebook "Plot_ELM_variable_2D.ipynb" again.
-* Click the double arrow button near the run button to restart the kernal and run all cells. This will allow the notebook to restart communication with docker and access the new simulation data you just produced. 
+* Click the circular arrow button near the run button to restart the kernel. This will allow the notebook to restart communication with docker and access the new simulation data you just produced. 
 * This time around in the notebook, you will want to select the output data from the simulation we just ran with a new slatop parameter value. Remember that this will have the prefix "MySLA" since we specified that in the transient restart command.
 * Click around and explore some of the output variables to see how they were impacted by this change by alternating between the output from the original 1 year transient simulation and the new SLA transient run simulation. Make sure that whenever you change a dropdown menu option or a radio button, you do so when the blue progress bar was ABOVE the section of code you are choosing a new option for. If you hit run, the blue sidebar moves down, and the "old" section for the dropdown menu or the radio button shows up again then the code did not run with your new selection in place. Reselect and hit run again. <br>
 * The default output variable to look at is GPP but another interesting one to explore is TLAI (total projected leaf area index).<br>
@@ -68,9 +67,9 @@ TLAI of C3 arctic grasses (green line again) was much lower following the SLA pa
 * Back in Docker Desktop, navigate to the Volumes tab in the left-hand menu <br>
 * Open elmwork folder
 * In the list of containers listed under "In Use" one should be have a green container symbol, indicating that it is active <br>
-* Select the "data" tab at the top of the container list. This should give you a folder named Kougarok that you can click to open. You should see a list of files that look like this: <br>
+* Select the "data" tab at the top of the container list. This should give you a folder named kougarok that you can click to open. You should see a list of files that look like this: <br>
 ![image](https://user-images.githubusercontent.com/72757494/195436711-a94e02e7-b3da-40ba-af66-aca0e35e76a3.png)<br>
-* Click on the file named clm_params.nc and three dots should show up on the far right (past the filesize)
+* Click on the file named clm_params.txt and three dots should show up on the far right (past the filesize)
 * Click the three dots and select "Save as..."
 * Choose an appropriate location and filename to keep track of your work. You can see how tracking changes to the model and simulation output is an important part of keeping a clean and productive workflow going... the model output is only valuable as long as you know how it was produced!
 
