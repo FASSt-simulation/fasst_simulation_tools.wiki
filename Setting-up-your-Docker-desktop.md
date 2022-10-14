@@ -37,6 +37,7 @@ _**Windows users:**_ your username & address should show up instead of vsi <br>
 _**Mac users:**_ your username & address should show up instead of sserbin <br>
 ![Capture](https://user-images.githubusercontent.com/3067369/194062334-976f2dc1-f6ab-446f-8cde-033e1bfddf76.png)
 
+_Note: If a directory containing your user directory is already in the list, there is no need to add the additional directory, and in fact Docker will ignore the new addition. For example, if /Users is in the list, then there is no need to add /Users/username because in that case Docker would have already been given access to directories within /Users._
 
 *    Hit the "X" on the top bar across from Settings to go back to the main Docker screen <br>
 ![Screen Shot 2022-09-30 at 8 49 42 AM](https://user-images.githubusercontent.com/3067369/193273334-3a04be9c-b01d-4cc4-9bf2-35d81ede93d5.png)
