@@ -30,7 +30,7 @@ _**Windows users:**_ you will need to do this by right-clicking on the docker ap
 _**Windows users:**_ this will probably look like **"C:\Users\username"** where "username" is your local username on the computer <br> 
 _**Mac users:**_ this will probably look like **"/Users/username"** where "username" is your local username on the computer <br>
 _**All users:**_ If you don't want to share your whole drive, you can also add only specific folders, e.g. "/Users/username/scratch"<br>
-
+* Hit the button "Apply and restart" in the bottom right hand corner of the window
 *    When you are done, the Resources file sharing table should look like one of the images below <br>
 _**Windows users:**_ your username & address should show up instead of vsi <br>
 ![Capture](https://user-images.githubusercontent.com/72757494/188006845-9ad8396c-8fb5-4570-9942-151a4e49d024.PNG) <br>
