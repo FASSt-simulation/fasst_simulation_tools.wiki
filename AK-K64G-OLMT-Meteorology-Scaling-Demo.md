@@ -14,7 +14,7 @@ Mean annual temperature is projected to shift by up to +8.5°C at the NGEE sites
 | Council   |5.0/8.4                  | 17/28           |11/-29           |
 | Kougarok  |5.4/5.6                  | 21/20           |11/12            |
 | Teller    |5.2/8.5                  | 21/32           |-1/-36           |
-| Utqiagvik |X.X/X.X                  | YY/YY           |ZZ/ZZ            |
+| Utqiagvik |7.6/12.0                 | 28/42           |58/94            |
 
 We can use options in OLMT as to see how ELM simulations would change under using these different temperature and precipitation conditions.
 
