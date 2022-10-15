@@ -64,7 +64,7 @@ What about soil moisture? We can look at soil moisture by changing the variable 
 
 #### Comparing cases 2 and 0: impact of scaling precipitation only
 
-(need text here)
+What impact does the projected precipitation change have at the Kougarok site? 
 
 #### Comparing cases 3 and 0: joint impact of temperature and precipitation changes
 Above we saw that increasing the temperature of the atmosphere caused the soil to warm and dry, while increasing precipitation rates caused the soil volumetric water content to increase with little impact on temperature. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
