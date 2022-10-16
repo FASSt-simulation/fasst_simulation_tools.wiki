@@ -1,5 +1,4 @@
-# Draft - note: these results seem to suffer quite badly if the spinup isn't long enough. Trying again with 200/600/10
-Might also take a little bit longer of a transient run.
+# Draft
 
 ELM requires time series of nitrogen (N) and phosphorus (P) deposition from the atmosphere, in addition to the meteorological time series. Atmospheric deposition of N and P is an important source of these nutrients to vegetation, and in this example, we'll demonstrate how OLMT can be used to look at sensitivity of ELM to changes in these deposition rates.
 
@@ -10,28 +9,54 @@ ELM requires time series of nitrogen (N) and phosphorus (P) deposition from the 
 First, we run a case with no changes to the N and P deposition data to use as a comparison with the other cases. If you have already run a case for Kougarok using [these instructions](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT). If you're not sure if you've run this case, you could always run the following to ensure you have the control case:
 
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --transient_years=10
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600
 ``` 
 
 #### Case 1: Double N deposition
 In the first case, we double only N deposition, leaving P deposition unchanged. The perturbation starts 5 years into the transient run, e.g., on 1855-01-01:
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --transient_years=10 --scale_ndep=2.0 --startdate_scale_ndep=18550101 --case_prefix=double_Ndep
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --scale_ndep=2.0 --startdate_scale_ndep=18550101 --case_prefix=double_Ndep
 ``` 
 
 #### Case 2: Double P deposition
 In the second case, we double only P deposition, leaving N deposition unchanged. The perturbation starts 5 years into the transient run, e.g., on 1855-01-01:
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --transient_years=10 --scale_pdep=2.0 --startdate_scale_pdep=18550101 --case_prefix=double_Pdep
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --scale_pdep=2.0 --startdate_scale_pdep=18550101 --case_prefix=double_Pdep
 ```
 
 #### Case 3: Double both N and P deposition
 In the final case, we double both N and P deposition, showing the combined effects of doubling both deposition rates. The perturbation starts 5 years into the transient run, e.g., on 1855-01-01:
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --transient_years=10 --scale_pdep=2.0 --startdate_scale_pdep=18550101 --scale_ndep=2.0 --startdate_scale_ndep=18550101 --case_prefix=double_NPdep
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=200 --final_spinup_years=600 --scale_pdep=2.0 --startdate_scale_pdep=18550101 --scale_ndep=2.0 --startdate_scale_ndep=18550101 --case_prefix=double_NPdep
 ```
 
-#### Visualizing results:
+### Results:
+
+In the `elmlab_3.3.2` docker image, there is a script that allows us to compare results from two different simulations: `plot_ELM_compare_cases.ipynb`. You'll need an `elmlab_3.3.2` container running; you may already have one (check in docker desktop). If there isn't one running, you can start one using the instructions here: [Analyzing ELM Output in Jupyter Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab).
+
+#### Comparing case 1 and case 0: impact of doubling nitrogen deposition
+
+Let's take a look at the impact that the impacts doubling nitrogen deposition rates had on ecosystem biogeochemistry. In the second cell of the `plot_ELM_compare_cases.ipynb` notebook, you'll see there is a place to select the cases we'd like to compare. Let's choose the base case (either OLMT_AK-K64G* or base_AK-K64G if you ran case 0 above) and the future temperature case (double_N_AK-K64G*):       
+<img width="808" alt="Screen Shot 2022-10-15 at 6 37 22 PM" src="https://user-images.githubusercontent.com/17805542/196013059-da9fee74-a792-43b1-b06f-31d0126079b2.png">
+<br>
+In the next cell, we select the variable and time period we wish to look at across the two cases. Let's start with total ecosystem nitrogen (TOTECOSYSN):<br>
+<img width="874" alt="Screen Shot 2022-10-15 at 6 39 23 PM" src="https://user-images.githubusercontent.com/17805542/196013069-99b4865a-28a1-47ea-be58-36d2850bde34.png">
+<br>
+In the last cell, you should get a plot that looks like this:<br>
+<img width="600" alt="Screen Shot 2022-10-10 at 12 24 06 PM" src="https://user-images.githubusercontent.com/17805542/194930678-99f7e612-ea96-4ff8-929d-c4c09a799f1e.png"><br>
+<br>
+This plot shows the soil temperature by depth for the control case (top row), the perturbed/experimental case (middle row), and the difference between the experimental and control cases (bottom row). The cases are identical until 1855, when the temperature perturbation is applied. After 1855, soil temperature is usually higher in the experimental case than the control case, with the largest changes seen at shallow depths.
+
+What about soil moisture? We can look at soil moisture by changing the variable we are comparing from TSOI to H2OSOI, and running the rest of the notebook again. You should get a plot like this, that shows the upper soil drying slightly after the temperature perturbation occurs: <br>
+<img width="600" alt="Screen Shot 2022-10-10 at 12 43 27 PM" src="https://user-images.githubusercontent.com/17805542/194933060-fa7d5553-7c52-4e70-a067-48ae95d92e3a.png">
+
+#### Comparing cases 2 and 0: impact of scaling precipitation only
+
+What impact does the projected precipitation change have at the Kougarok site? 
+
+#### Comparing cases 3 and 0: joint impact of temperature and precipitation changes
+Above we saw that increasing the temperature of the atmosphere caused the soil to warm and dry, while increasing precipitation rates caused the soil volumetric water content to increase with little impact on temperature. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
+
 
 
 #### Your turn:
