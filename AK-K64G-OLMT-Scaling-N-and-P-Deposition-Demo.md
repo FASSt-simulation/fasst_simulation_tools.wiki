@@ -46,7 +46,13 @@ If you continue by running all of the cells, the last cell will produce a plot l
 <img width="469" alt="Screen Shot 2022-10-15 at 6 39 12 PM" src="https://user-images.githubusercontent.com/17805542/196013266-e57fef6f-c4b7-4a42-97d5-2717ba90ee0e.png">
 <br>
 <br>
-This plot shows the soil temperature by depth for the control case (top row), the perturbed/experimental case (middle row), and the difference between the experimental and control cases (bottom row). The cases are identical until 1855, when the temperature perturbation is applied. After 1855, soil temperature is usually higher in the experimental case than the control case, with the largest changes seen at shallow depths.
+This plot shows the total nitrogen content of the ecosystem - the left plot shows values for each of the cases, while the right plot shows the difference. The cases are identical until 1855, but after N deposition is doubled, ecosystem N content increases more rapidly in the experimental case than the control case. The difference is shown in the right panel: from this panel, we can see that the change in total N due to the perturbation is rather modest.
+
+Does the change in nitrogen deposition cause changes in ecosystem carbon stocks? We can investigate by going up to the cell where we selected variables, and look at TOTECOSYSC: <br>
+<img width="886" alt="Screen Shot 2022-10-15 at 6 40 09 PM" src="https://user-images.githubusercontent.com/17805542/196016094-2fbe759d-942a-4671-8463-c164c181f9f6.png">
+
+Working through each cell, the bottom cell produces a plot like this:<br>
+<img width="462" alt="Screen Shot 2022-10-15 at 6 40 02 PM" src="https://user-images.githubusercontent.com/17805542/196016101-2408eff3-b958-4f9e-8a45-b556e10f6379.png">
 
 What about soil moisture? We can look at soil moisture by changing the variable we are comparing from TSOI to H2OSOI, and running the rest of the notebook again. You should get a plot like this, that shows the upper soil drying slightly after the temperature perturbation occurs: <br>
 <img width="600" alt="Screen Shot 2022-10-10 at 12 43 27 PM" src="https://user-images.githubusercontent.com/17805542/194933060-fa7d5553-7c52-4e70-a067-48ae95d92e3a.png">
