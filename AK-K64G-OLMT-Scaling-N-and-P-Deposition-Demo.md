@@ -69,5 +69,7 @@ Above we saw that increasing the temperature of the atmosphere caused the soil t
 ### Your turn:
 1. In this case we've increased N and P deposition, but what about if N and P deposition were lower? Try running cases where N and P deposition were halved instead of doubled. Be sure to also change the `--case_prefix` argument or you will lose your work!
 
+2. Is the sensitivity to changes in P and N deposition the same across sites? Try a similar series of simulations, but by changing the `--site_name` argument to `teller`, `council`, or `beo`.
+
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
