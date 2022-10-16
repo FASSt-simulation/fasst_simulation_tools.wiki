@@ -57,7 +57,21 @@ Working through each cell, the bottom cell produces a plot like this:<br>
 
 The left plot again shows the total ecosystem carbon pools for both cases - ecosystem carbon increases more rapidly in the experimental case than in the control case. The right plot shows the difference between the two - again, the increase appears fairly modest, but doubling nitrogen deposition causes ~10% greater carbon pool growth relative to the control case.
 
+Take a look at some of the other nitrogen and carbon pools throughout the model - there are a lot of them, as these pools are tracked through soils, leaves, litter, total vegetation mass!
+
 #### Comparing cases 2 and 0: impact of doubling phosphorus deposition only
+
+What if we double phosphorus deposition rates instead of nitrogen deposition rates? To do this, we have to change the cases we specify as the experimental case. In the top cell, we'll need to specify the 'double_P' case as the experimental case: 
+<br>
+<img width="649" alt="Screen Shot 2022-10-16 at 2 29 18 PM" src="https://user-images.githubusercontent.com/17805542/196056744-6e2e1b21-f111-4ba8-bd5d-8aeb470576b2.png"><br>
+
+As above, let's take a look at some of the total ecosystem pools, starting with total ecosystem phosphorus:
+<img width="1123" alt="Screen Shot 2022-10-16 at 2 21 36 PM" src="https://user-images.githubusercontent.com/17805542/196056802-2c335528-c3a4-42c3-98a5-4db6d2e5088e.png"> <br>
+
+Working through the notebook to the last cell will produce line plots of total ecosystem phosphorus:
+<img width="537" alt="Screen Shot 2022-10-16 at 2 23 30 PM" src="https://user-images.githubusercontent.com/17805542/196056829-a004b9e2-4e39-420d-b699-9469098683b8.png">
+
+
 
 
 #### Comparing cases 3 and 0: doubling both phosphorus and nitrogen deposition
