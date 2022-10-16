@@ -71,8 +71,10 @@ As above, let's take a look at some of the total ecosystem pools, starting with 
 Working through the notebook to the last cell will produce line plots of total ecosystem phosphorus:
 <img width="537" alt="Screen Shot 2022-10-16 at 2 23 30 PM" src="https://user-images.githubusercontent.com/17805542/196056829-a004b9e2-4e39-420d-b699-9469098683b8.png">
 
+In both cases, we see a linear increase in total ecosystem phosphorus over time, with the rate of P increase notably increasing in the experimental case when the phosphorus deposition rate doubles in 1855. However, the monotonic increase in both cases with no variations suggests that this case is not sufficiently spun up, and therefore, the phosphorus pools may not be at equilibrium (see point #3 in the last section of this demo!)
 
-
+What about the total ecosystem carbon pool? If we go back and select the TOTECOSYSC variable, the last cell in the notebook should produce a plot similar to this:
+<img width="568" alt="Screen Shot 2022-10-16 at 2 21 44 PM" src="https://user-images.githubusercontent.com/17805542/196057127-6d67059f-afd5-48b1-9907-4ad8ff2e285f.png">
 
 #### Comparing cases 3 and 0: doubling both phosphorus and nitrogen deposition
 
