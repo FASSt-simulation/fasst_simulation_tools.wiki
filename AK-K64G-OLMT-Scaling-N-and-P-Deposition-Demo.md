@@ -57,18 +57,17 @@ Working through each cell, the bottom cell produces a plot like this:<br>
 
 The left plot again shows the total ecosystem carbon pools for both cases - ecosystem carbon increases more rapidly in the experimental case than in the control case. The right plot shows the difference between the two - again, the increase appears fairly modest, but doubling nitrogen deposition causes ~10% greater carbon pool growth relative to the control case.
 
-#### Comparing cases 2 and 0: impact of scaling precipitation only
+#### Comparing cases 2 and 0: impact of doubling phosphorus deposition only
 
-What impact does the projected precipitation change have at the Kougarok site? 
 
-#### Comparing cases 3 and 0: joint impact of temperature and precipitation changes
+#### Comparing cases 3 and 0: doubling both phosphorus and nitrogen deposition
+
 Above we saw that increasing the temperature of the atmosphere caused the soil to warm and dry, while increasing precipitation rates caused the soil volumetric water content to increase with little impact on temperature. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
 
 
 
-#### Your turn:
+### Your turn:
 1. In this case we've increased N and P deposition, but what about if N and P deposition were lower? Try running cases where N and P deposition were halved instead of doubled. Be sure to also change the `--case_prefix` argument or you will lose your work!
 
-### Analyzing results:
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
