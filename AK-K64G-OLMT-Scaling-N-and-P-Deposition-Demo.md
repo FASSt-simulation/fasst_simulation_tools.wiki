@@ -42,8 +42,9 @@ Let's take a look at the impact that the impacts doubling nitrogen deposition ra
 In the next cell, we select the variable and time period we wish to look at across the two cases. Let's start with total ecosystem nitrogen (TOTECOSYSN):<br>
 <img width="874" alt="Screen Shot 2022-10-15 at 6 39 23 PM" src="https://user-images.githubusercontent.com/17805542/196013069-99b4865a-28a1-47ea-be58-36d2850bde34.png">
 <br>
-In the last cell, you should get a plot that looks like this:<br>
-<img width="600" alt="Screen Shot 2022-10-10 at 12 24 06 PM" src="https://user-images.githubusercontent.com/17805542/194930678-99f7e612-ea96-4ff8-929d-c4c09a799f1e.png"><br>
+If you continue by running all of the cells, the last cell will produce a plot like this:<br>
+<img width="469" alt="Screen Shot 2022-10-15 at 6 39 12 PM" src="https://user-images.githubusercontent.com/17805542/196013266-e57fef6f-c4b7-4a42-97d5-2717ba90ee0e.png">
+<br>
 <br>
 This plot shows the soil temperature by depth for the control case (top row), the perturbed/experimental case (middle row), and the difference between the experimental and control cases (bottom row). The cases are identical until 1855, when the temperature perturbation is applied. After 1855, soil temperature is usually higher in the experimental case than the control case, with the largest changes seen at shallow depths.
 
