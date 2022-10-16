@@ -62,7 +62,7 @@ The left plot again shows the total ecosystem carbon pools for both cases - ecos
 
 #### Comparing cases 3 and 0: doubling both phosphorus and nitrogen deposition
 
-Above we saw that increasing the temperature of the atmosphere caused the soil to warm and dry, while increasing precipitation rates caused the soil volumetric water content to increase with little impact on temperature. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
+Above we saw that doubling the nitrogen deposition rate caused increases in ecosystem carbon and nitrogen pools, while doubling the phosphorus deposition rate had only a small impact. Which of these effects is stronger, and does ELM predict the soil to become wetter or drier under future conditions? Take a look at plots for soil water content and temperature for the 'future_TP' case relative to case 0.
 
 
 
