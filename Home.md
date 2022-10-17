@@ -26,13 +26,14 @@ This page includes a series of demonstration activities that we will be working 
 We will be using a series of Jupyter-Lab notebooks to dig through model output together. These are available here:
 [Analyzing Output in Jupyter-Lab](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Analyzing-ELM-Output-in-Jupyter-Lab)
 
-# 4. Additional resources and advanced simulation options
-***Section still under development***
-*   [Using a host directory instead of a Docker volume to store model data and/or ELM output](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
-*   [Jupyter Lab Container with Google Earth Engine](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Lab-Container-with-Google-Earth-Engine:-for-model-data-evaluation) You can use this alternative Jupyter-Lab environment to analyze ELM output and develop notebooks that can compare model output with GEE remote sensing layers
-
-### _Advanced simulation options_ (right-click and open each in a new tab)
+# 4. Hands on Demo: How to restart a simulation and change a parameter
 *  [Restarting transient year simulations and Changing a parameter value](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Restarting-transient-year-simulations-and-Changing-a-parameter-value)
+
+# 5. Additional resources and advanced simulation options (right-click and open each in a new tab)
+***Section still under development, some of these tools are works in progress***
+*   [Using a host directory instead of a Docker volume to store model data and/or ELM output](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
+
+*   [Jupyter Lab Container with Google Earth Engine](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Jupyter-Lab-Container-with-Google-Earth-Engine:-for-model-data-evaluation) You can use this alternative Jupyter-Lab environment to analyze ELM output and develop notebooks that can compare model output with GEE remote sensing layers
 
 * [Modifying soil physical properties in ELM](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/AK-K64G-Demo-Quick-Start-Guide-2c:-Hydrology-(soil-hydraulic-parameters-via-texture--and-or-OM))
 
