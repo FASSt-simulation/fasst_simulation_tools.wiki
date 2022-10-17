@@ -87,5 +87,7 @@ Above we saw that doubling the nitrogen deposition rate caused increases in ecos
 
 2. Is the sensitivity to changes in P and N deposition the same across sites? Try a similar series of simulations, but by changing the `--site_name` argument to `teller`, `council`, or `beo`.
 
+3. Try running a 5x longer spinup (note: this will take a while!) - you'll need to change the `--ad_spinup_years` and `--final_spinup_years` arguments to the `/scripts/OLMT_docker_example.sh` script in the `docker run` calls above.
+
 
 ### [Return to Home](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki)
