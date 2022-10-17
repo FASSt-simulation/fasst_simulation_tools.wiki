@@ -29,7 +29,7 @@ We will be using a series of Jupyter-Lab notebooks to dig through model output t
 # 4. Hands on Demo: How to restart a simulation and change a parameter
 *  [Restarting transient year simulations and Changing a parameter value](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Restarting-transient-year-simulations-and-Changing-a-parameter-value)
 
-# 5. Additional resources and advanced simulation options (right-click and open each in a new tab)
+# 5. Additional resources
 ***Section still under development, some of these tools are works in progress***
 *   [Using a host directory instead of a Docker volume to store model data and/or ELM output](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Downloading-met-data-to-user-computer-instead-of-docker)
 
