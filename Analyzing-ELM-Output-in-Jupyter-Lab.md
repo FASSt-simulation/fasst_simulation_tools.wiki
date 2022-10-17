@@ -39,7 +39,6 @@ The different parts of this code are broken down by color below <br>
 
 *   Have fun exploring these graphs and don't forget to ask any questions you make have on the [Slack Channel](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1h48ihv5g-37Bf717HbDtaZ7Ca5PRDOA)! 
 <br>
-<br>
 
 ### Step 3. Shutting down Jupyter-Lab and freeing up your terminal <br>
 
