@@ -10,7 +10,14 @@ docker pull fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
 
 ### Using the GEE notebook to explore model-data comparisons and benchmarking
 
-_Shawn to add instructions here_
+```
+docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
+```
+
+Or you may want to also include the "elmwork" directory, e.g. 
+```
+docker run -p 8888:8888 -v elmdata:/home/jovyan/inputdata -v elmoutput:/home/jovyan/output -v elmwork:/work fasstsimulation/fasst_simulation_tools:elmlab_gee_3.3.2
+```
 
 
 <br>
