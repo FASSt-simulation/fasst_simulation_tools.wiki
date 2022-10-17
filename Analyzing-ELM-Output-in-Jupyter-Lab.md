@@ -40,6 +40,8 @@ The different parts of this code are broken down by color below <br>
 *   Have fun exploring these graphs and don't forget to ask any questions you make have on the [Slack Channel](https://join.slack.com/t/ngeearcticmod-h6x4175/shared_invite/zt-1h48ihv5g-37Bf717HbDtaZ7Ca5PRDOA)! 
 <br>
 
+*  You can save a csv file of a particular variable by using the `to_dataframe.to_csv()` method in python - assuming your variable is contained in an array called `vardata`, you can use `vardata.to_dataframe().to_csv("output_filename.csv")`
+
 ### Step 3. Shutting down Jupyter-Lab and freeing up your terminal <br>
 
 *  When you are finished, click on the File menu in the Jupyter-Lab environment and choose "Shut down." This will stop the web-based environment and free up the terminal window where you started it in Step 1.
