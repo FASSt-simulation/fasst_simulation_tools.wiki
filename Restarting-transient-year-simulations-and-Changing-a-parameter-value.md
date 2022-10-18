@@ -24,7 +24,7 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 The above command is to run for one of four sites, kougarok. The command for other sites, are as following. <br>
 NOTE: you have to run a quick run as shown in [Option 1. quick run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-1-quick-run-10-mins-per-site). 
 <br>
-PLEASE note that 2 extra options appending: ` --site_name=* --init_ncfile=/output/cime_run_dirs/quick_run_AK-*_ICB1850CNPRDCTCBC.elm.r.????-01-01-00000.nc`. You must be sure `site_name` is consistent with `init_ncfile` which MUST be existed. Also `case_prefix` is `quick_run`, which can be edited as your own. 
+PLEASE note that 2 extra options appending: ` --site_name=* --init_ncfile=/output/cime_run_dirs/quick_run_AK-*_ICB1850CNPRDCTCBC.elm.r.????-01-01-00000.nc`. You must be sure `site_name` is consistent with `init_ncfile` which MUST be existed. Also ` --case_prefix=quick_run` for spinup stages while ` --case_prefix=Myrun` for later transient stage, which can be edited as your own. 
 
 
 
