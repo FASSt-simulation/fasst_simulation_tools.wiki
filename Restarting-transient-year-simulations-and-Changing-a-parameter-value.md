@@ -14,6 +14,84 @@ docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v el
 * below this code is broken down by color to tell you what it is doing and some of the settings you can adjust if you want to:<br> 
 ![trasnient run 1 yr](https://user-images.githubusercontent.com/72757494/195400982-c26d7d48-caaf-4216-bce4-9c5381695dc7.png) <br>
 
+
+<br>
+
+<br>
+
+The above command is to run for one of four sites, kougarok. The command for other sites, are as following. <br>
+NOTE: you have to run a quick run as shown in [Option 1. quick run](https://github.com/FASSt-simulation/fasst_simulation_tools/wiki/Running-ELM-for-NGEE-Arctic-Field-Sites-using-OLMT#option-1-quick-run-10-mins-per-site). 
+<br>
+PLEASE note that 2 extra options appending: ` --site_name=* --init_ncfile=/output/cime_run_dirs/quick_run_AK-*_ICB1850CNPRDCTCBC.elm.r.????-01-01-00000.nc`. You must be sure `site_name` is consistent with `init_ncfile` which MUST be existed. Also `case_prefix` is `quick_run`, which can be edited as your own. 
+
+
+
+<br>
+<br>
+
+**Site** `beo`: <br>
+
+```
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --site_name=beo --init_ncfile=/output/cime_run_dirs/quick_run_AK-BEOG_ICB1850CNPRDCTCBC.elm.r.0041-01-01-00000.nc
+```
+
+<br>
+<br>
+
+**Site** `teller`: <br>
+
+MUST do a quick run first:
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=teller --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run
+```
+
+THEN, <br>
+
+
+```
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --site_name=teller --init_ncfile=/output/cime_run_dirs/quick_run_AK-TLG_ICB1850CNPRDCTCBC.elm.r.0041-01-01-00000.nc
+```
+
+
+**Site** `council`: <br>
+
+MUST do a quick run first:
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=council --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run
+```
+
+THEN, <br>
+
+```
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --site_name=council --init_ncfile=/output/cime_run_dirs/quick_run_AK-CLG_ICB1850CNPRDCTCBC.elm.r.0041-01-01-00000.nc
+```
+
+<br>
+<br>
+
+**Site** `kougarok`: <br>
+
+If you want to try your own for this site, then do a quick run first:
+
+```
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /scripts/OLMT_docker_example.sh --site_name=kougarok --ad_spinup_years=20 --final_spinup_years=30 --transient_years=5 --case_prefix=quick_run
+```
+
+THEN, <br>
+
+
+```
+docker run -t -i --hostname=docker --user=modeluser -v elmdata:/inputdata/ -v elmoutput:/output/ -v elmwork:/tmp/ fasstsimulation/elm-builds:elm_v2-for-ngee_multiarch /bin/bash /tools/OLMT/examples/site_fullrun_docker_transient_nyears.sh --transient_years=1 --site_name=kougarok --init_ncfile=/output/cime_run_dirs/quick_run_AK-K64G_ICB1850CNPRDCTCBC.elm.r.0041-01-01-00000.nc
+```
+
+<br>
+
+<br>
+
+<br>
+
+
+
 # Step 3: Examining new transient year data in Jupyter notebook
 * In a NEW terminal window, copy, paste and run the following following command to start communication between Docker and JupyterLab notebook <br>
 
