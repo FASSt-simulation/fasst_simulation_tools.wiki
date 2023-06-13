@@ -6,12 +6,12 @@ This advanced demo illustrates how to execute a single-pixel ELM v2 simulation a
 First, you will need to download the ELM container designed to run ensembles. You can copy and paste the following code into your terminal window
 
 ```
-docker pull serbinsh/ngeearctic_elm_containers:elm_v2-for-ngee-serial_multiarch
+docker pull fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch
 ```
 
 To perform a quick ensemble, you can copy and paste the following code into your terminal window
 ```
-docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output serbinsh/ngeearctic_elm_containers:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=6 --num_groups=3
+docker run -t -i --hostname=docker --user modeluser -v elmdata:/inputdata -v elmoutput:/output fasstsimulation/elm-builds:elm_v2-for-ngee-serial_multiarch /scripts/OLMT_ens_docker_example.sh --site_name=kougarok --ad_spinup_years=10 --final_spinup_years=20 --transient_years=5 --num_ens=6 --num_groups=3
 ```
 
 This will execute an ensemble with the following options: <br>
